@@ -1,0 +1,272 @@
+<noinclude>{{French Grammar Header}}</noinclude> 
+
+==Subject pronouns==
+A pronoun replaces a noun in a sentence. Often used to prevent repeating the noun. French has six different types of subject pronouns: the 1st, 2nd, and 3rd person singular and the 1st, 2nd, and 3rd person plural.
+
+{| {{French Table|Grammar|Subject Pronouns|Les pronoms soumis|61|4}}
+|rowspan="2"|1st person||singular||je||I
+|-
+|plural||nous||we
+|-
+|rowspan="2"|2nd person||singular||tu||you
+|-
+|plural||vous*||you
+|-
+|rowspan="2"|3rd person||singular||il, elle, on**||he, she, one
+|-
+|plural||ils, elles***||they (masculine)<br>they (feminine)
+|}
+
+'''Notes:'''
+
+<nowiki>*</nowiki> When referring to more than one person in the 2nd person, “vous” must be used. When referring to a single person, “vous” or “tu” may be used depending on the situation. ''Tu'' is informal and used only with well-known acquaintances. In case of unknown persons you have to use the polite form ''Vous''. A good example, to explain that is the following: If two business acquaintances meet another, they say ''Vous''. If they later fall in love, they say ''Tu''. When unsure, it is better to say "vous."  Also, grammatically, even the singular form of "vous" behaves as though it were a plural, so even if you are addressing only one person, you would still use verbal grammar consistent with addressing multiple people, similar to English (as in "you are", "you [all] are", "they are.") Nevertheless, the adjectives or past participles are declined according to the true number of the referring pronoun.
+
+Examples, addressing '''one''' person: 
+*Tu chant'''es''' - you sing (informal)
+*Vous chant'''ez''' - you sing (polite) - (also, to address many persons) 
+*Tu '''es''' grand - You are tall (informal)
+*Vous '''êtes''' grand - You are tall (polite, male)
+*Vous '''êtes''' grand'''e''' - You are tall (polite, female)
+
+Examples, addressing '''many''' persons:
+*Vous '''êtes''' grand'''s''' - You are tall (formal or polite, male, many persons)
+*Vous '''êtes''' grand'''es''' - You are tall (formal or polite, female, many persons)
+
+<nowiki>**</nowiki> - ''il'' denotes masculine nouns, ''elle'' denotes feminine nouns, and ''on'' is for indeterminate subjects (see below).
+
+<nowiki>***</nowiki> - While the third person plural "they" has no gender in English, the French equivalents "ils" and "elles" do. However, when pronounced, they normally sound the same as "il" and "elle", so distinguishing the difference requires understanding of the various conjugations of the verbs following the pronoun. ''Ils'' is used with all-male or mixed groups, ''elles'' is only used when all members of the group are female.
+Examples:
+*'''Jack''' et '''Philippe''' parlent - Jack and Philippe speak<br>'''Ils''' parlent - They speak (all-male group) 
+*'''Jack''' et '''Lucy''' parlent - Jack and Lucy speak<br>'''Ils''' parlent - They speak (mixed group)
+*'''Lucy''' et '''Dina''' parlent - Lucy and Dina speak<br>'''Elles''' parlent - They speak (all female group)
+
+==The pronoun ''on''==
+French pronouns carry meanings that do not exist in English pronouns. The French third person "on" has several meanings, but most closely matches the English "one", except that it is not so formal, and is more common. It has a number of uses:
+* It is used in the same ways as the English personal pronoun ''one'':
+** It is used in expressing generalities: « C'est en forgeant qu&#39;'''on''' devient forgeron. » ("It is by blacksmithing that '''one''' becomes a blacksmith.")
+** It is the implicit subject for an infinitive that has no other implicit subject: « penser qu&#39;'''on''' a raison » ("to think that '''one''' is right," i.e. "to think '''oneself''' right").
+* Because of French's limited passive voice, it is often used as an empty subject when the agent is unknown or unimportant: « '''On''' me l'a donné. » ("''<nowiki>[On]</nowiki>'' gave it to me" ''or'' "I was given it" ''or'' "It was given to me.")
+* It is used as a less formal substitute for the subject pronoun ''nous'' (''we''). In this case, note that even though ''on'' always takes a third-person singular verb, it takes plural adjectives (« On est américains », "We're American"). Also, note that the other forms of ''nous'' (direct object, indirect object, and disjunctive) are not replaced by forms of ''on'' unless ''on'' is the subject as well. (Hence, « Ils '''nous''' l'ont donné », "They gave it to us," but « On se l'est donné », "We gave it to ourselves.")
+* It is ''not'' the number 1, and therefore is ''not'' used to mean "one of them." In French as in English, numbers can be used as pronouns &mdash; « Deux sont entr&eacute;s et un est ressorti », "Two went in and one came back out" &mdash; but the number 1 is ''un(e)'', not ''on''.
+
+''On'' does not have ordinary direct- and indirect-object pronouns, only the reflexive pronoun ''se''. Similarly, its disjunctive-pronoun form, ''soi'', is only used when ''on'' is the subject and ''soi'' refers to the same entity. The pronoun ''quelqu'un'' ("someone") can fill some of the roles of ''on'', in the same way that ''one'' and ''someone'' are sometimes interchangeable in English.
+
+== Stress Pronouns ''moi, toi, lui, elle, soi, nous, vous, eux, elles'' ==
+
+=== '''Meanings''' ===
+
+* moi - me
+* toi - you
+* lui - him
+* elle - her
+* soi - one
+* nous - us
+* vous - you (plural/formal)
+* eux - them (masculine)
+* elles - them (feminine)
+
+=== Usage ===
+
+* after avec or chez
+** avec moi - with me
+** avec lui - with him
+** chez soi - at one's place
+** chez eux - at their place
+
+==Object Pronouns ''me, te, se, nous'', and ''vous''==
+===Meanings===
+*''me'' - me, to me 
+*''te'' - you, to you (singular, informal) 
+*''se'' - to him/her (or ''himself/herself/itself'' - reflexive)
+*''nous'' - us, to us
+*''vous'' - you, to you (plural, formal)
+*''se'' - to them (or ''themselves'' - reflexive)
+
+===Place in sentences===
+*These pronouns are placed before the verb that they modify
+**Je te vois. - I see you.
+**Je veux te voir. - I want to see you.
+*If a perfect tense is used, these pronouns go before the auxiliary verb.
+**Je t'ai vu. - I saw you.
+===Direct object replacement===
+*Il me voit. -  He sees me.
+*Il te voit. - He sees you.
+*Il nous voit. - He sees us.
+*Il vous voit. - He sees you.
+===Indirect Object Replacement===
+*Il m'appelle. - He calls me.
+*Il te le lance. - He throws it to you.
+*Il nous le lance. - He throws it to us.
+*Il vous le lance. - He throws it to you.
+
+==''l', le, la'', and ''les''==
+''l', le, la'', and ''les'' are pronouns which are used as direct objects and hence are called ''direct object pronouns''. A direct object is a noun that receives the action of a verb.
+*Il lance ''la balle''. - He throws ''the ball''.
+In the above sentence ''la balle'' is the direct object. 
+
+You have learned earlier that names and regular nouns can be replaced by the subject pronouns (''je, tu''...). Similarly, direct objects, such as "la balle", can be replaced by pronouns.
+*''le'' - replaces a masculine singular direct object
+*''la'' - replaces a feminine singular direct object
+*''l''' - replaces ''le'' and ''la'' if they come before a vowel
+*''les'' - replaces plural direct objects, both masculine and feminine
+
+The direct object pronouns come before the verb they are linked to.
+*Il ''la'' lance. - He throws it.
+*Il ''les'' lance. - He throws them.
+
+==''Note''==
+
+When direct object pronouns are being used with the passé composé tense with verbs that do not represent movement (i.e. use the auxiliary AVOIR in a conjugated form before the past participle), some endings are added to the past participle.
+
+{| class="wikitable" border="1" bgcolor="#FFFFCC" cellpadding="2"
+|''' Object '''||''' Endings '''
+|-
+|Masculine Singular||None
+|-
+|Feminine Singular||e
+|-
+|Masculine Plural||s
+|-
+|Feminine Plural||es
+|}
+
+Examples: J'ai lu ces livres - I read these books -> Je les ai "lus"
+
+==''lui'' and ''leur''==
+Indirect objects are prepositional phrases with the object of the preposition. An indirect object is a noun that receives the action of a verb.
+*Il lance la balle à Jacques. - He throws the ball to Jack.
+*Il lance la balle à Marie. - He throws the ball to Mary.
+*Il lance la balle à Jacques et Marie. - He throws the ball to Jack and Mary.
+
+''Lui'' and ''leur'' are indirect object pronouns. They replace nouns referring to people and mean ''to him/her'' and ''to them'' respectively. 
+
+*''lui'' - replaces a singular masculine or feminine indirect object referring to a person
+*''leur'' - replaces a plural masculine or feminine indirect object referring to a person
+
+An example follows:
+
+*Il lui lance la balle. - He throws the ball to him.
+*Il lui lance la balle. - He throws the ball to her.
+*Il leur lance la balle. - He throws the ball to them.
+
+Whether ''lui'' means ''to him'' or ''to her'' is given by context.
+
+In English, "He throws ''him'' the ball" is also said, and means the same thing.
+
+When used with the direct object pronouns ''le, la'', and ''les'', ''lui'' and ''leur'' come after those pronouns.
+
+*Il la lui lance. - He throws it to him.
+
+Note that while ''le, la'', and ''les'' are used to replace people or inanimate objects, ''lui'' and ''leur'' are not used to replace innanimate objects and things.
+
+Also note that unlike ''le'' and ''la'', which are shortened to ''l''' when followed by a vowel, ''lui'' is never shortened
+
+==''y''==
+===Indirect object pronoun - ''to it, to them''===
+The French pronoun ''y'' is used to replace an object of a prepositional phrase introduced by à.
+*Je réponds aux questions. - I respond to the questions.
+*J'y réponds. - I respond to them.
+Note that ''lui'' and ''leur'', and not ''y'', are used when the object refers to a person or persons.
+
+===Replacement of places - ''there''===
+The French pronoun ''y'' replaces a prepositional phrase referring to a place that begins with any preposition except ''de'' (for which ''en'' is used). ie, 'going' to a place.
+*Mes parents vont en France. - My parents go to France.
+*Mes parents y vont. - My parents go there.
+Note that ''en'', and not ''y'' is used when the object is of the preposition ''de''.
+
+===Idioms===
+*Ça y est! - It's done!
+*J'y suis! - I'm there!
+
+==''en''==
+===Replacement of a partitive construction===
+*The pronoun ''en'' replaces a noun with a partitive article (l'article partitif: du, de la, de, des) at the front. In this case ''En'' goes always with the singular, even if there are many items addressed.
+**Je veux du pain. => J'en veux. - I want some bread. => I want some.
+
+===Replacement of quantified nouns===
+If the quantity of the object is specified, "en" is used for the replacement of the noun.
+
+Example: Il a acheté deux pommes.  => Il '''en''' a acheté deux.
+
+Note that no agreement is needed between the past participle (le participe passé) and the object (complément d'objet direct).
+
+===Replacement of phrases with ''de''===
+*The pronoun ''en'' replaces prepositional phrases beginning with ''de'' if the object of the preposition is referring to a thing or place, ie. coming 'from' a place.
+**Je viens de Paris. - I come from Paris.
+**J' en viens. - I come from it.
+*Note that stress pronouns, and not ''en'' are used if the object refers to a person or persons.
+
+==Pronoun order==
+===Order chart===
+If a sentence uses no infinitive, the pronouns are embedded as follows:
+{| class="wikitable"
+! Subject <br> Pronoun<br>(or noun)||Neg||Direct or <br> Indirect||Direct Obj <br> Pronouns||Indirect <br> Objects||  ||  ||  ||Neg|| 
+|-
+| je <br> tu <br> il (elle) <br> nous <br> vous <br> ils (elles)||ne||me <br> te <br> nous <br> vous <br> se (reflexive)||le <br> la <br> l' <br> les||lui <br> leur||y||en||conjugated <br> verb||pas <br> plus <br>etc...||past<br>participle
+|}
+
+If a sentence uses an infinitive, the pronouns are embedded as follows:
+{| class="wikitable"
+! Subject <br> Pronoun<br>(or noun)||Neg||  ||Neg||  ||Direct or <br> Indirect||Direct Obj <br> Pronouns||Indirect <br> Objects||  ||  ||  
+|-
+| je <br> tu <br> il (elle) <br> nous <br> vous <br> ils (elles)|| ne|| conjugated <br> verb|| pas <br> plus <br>etc...||past<br>participle||me <br> te <br> nous <br> vous <br> se (reflexive)|| le <br> la <br> l' <br> les|| lui <br> leur|| y|| en||infinitive
+|}
+
+===Order rules===
+*When a sentence uses the indirect object pronouns ''me'', ''te'', ''nous'', and ''vous'' with the direct object pronouns ''le'', ''la'', and ''les'', ''me'', ''te'', ''nous'', and ''vous'' go first.
+** Il me le donne. - He gives it to me.
+*When a sentence uses the indirect object pronouns ''lui'' and ''leur'' with the direct object pronouns ''le'', ''la'', and ''l''', ''le'', ''la'', and ''les'' go first.
+** Il le lui donne. - He gives it to him/her.
+*When ''y'' is used in the same sentence as other pronouns, ''y'' goes after all of them with the exception of ''en''.
+**Il m'emmène à Paris. - He takes me to Paris.
+**Il m''''y''' emmène. - He takes me there.
+*''Y'' in conjunction with ''en'' is only used in a few cases.
+**Il y en a. - There exist several ones.
+**Est-ce qu'il y a des pommes? (Oui,) il y en a. (Non,) il n'y en a (pas/plus). - Are there any apples (left)? Yes, there are. No, there aren't.
+*When there are two pronouns in a sentence, ''en'' always goes last.
+
+==L'impératif==
+When expressing positive commands, there are several rules one must remember when using object pronouns. These are:
+*The pronouns are attached to the verb with a hyphen.
+**Retrouve-la. - Find it.
+*Me and Te become moi and toi.
+**Donnez-moi les clés. - Give me the keys.
+*''Le'', ''la'', and ''les'' precede all other object pronouns.
+**Donnez-le-moi. - Give it to me.
+*For the second person singular form, an "s" is added if the object (in the pronoun form) begins with a vowel or "y".
+**Va au tableau. - Go to the blackboard.  BUT  Vas-y. - Go (there). 
+**Vas-y. - Come on.
+**Achète des pommes. - Buy some apples. BUT Achètes-en. - Buy some.
+
+==Possessive pronouns== 
+Possessive pronouns replace possessive article + noun sets.
+
+{| {{French Table|Grammar|Possessive Pronouns|Les pronoms possesifs|0|6}}
+|mon copain<br>my friend||ton copain<br>your friend||son copain<br>his/her friend||notre copain<br>our friend||votre copain<br>your friend||leur copain<br>their friend
+|-
+!le mien<br>mine||le tien<br>yours||le sien<br>his/hers||le nôtre<br>ours||le vôtre<br>yours||le leur<br>theirs
+|-
+|mes copains<br>my friends||tes copains<br>your friends||ses copains<br>his/her friends||nos copains<br>our friends||vos copains<br>your friends||leurs copains<br>their friends
+|-
+!les miens<br>mine||les tiens<br>yours||les siens<br>his/hers||les nôtres<br>ours||les vôtres<br>yours||les leurs<br>theirs
+|-
+|ma copine<br>my friend||ta copine<br>your friend||sa copine<br>his/her friend||notre copine<br>our friend||votre copine<br>your friend||leur copine<br>their friend
+|-
+!la mienne<br>mine||la tienne<br>yours||la sienne<br>his/hers||la nôtre<br>ours||la vôtre<br>yours||la leur<br>theirs
+|-
+|mes copines<br>my friends||tes copines<br>your friends||ses copines<br>his/her friends||nos copines<br>our friends||vos copines<br>your friends||leurs copines<br>their friends
+|-
+!les miennes<br>mine||les tiennes<br>yours||les siennes<br>his/hers||les nôtres<br>ours||les vôtres<br>yours||les leurs<br>theirs
+|}
+
+*Vous avez votre voiture? - You have your car?
+*Oui, nous avons la nôtre. - Yes, we have ours.
+
+À + a stress pronoun is used when the noun replaced is also the subject of the sentence. This usually occurs in sentences with être.
+*Elle est à toi cette voiture? - Is this car yours?
+*Oui, elle est à moi. - Yes, it is mine.
+
+{{Wikipedia|French Pronouns}}
+<noinclude>{{French Grammar Footer}}</noinclude>
+
+[[es:Francés/Gramática/El pronombre]]

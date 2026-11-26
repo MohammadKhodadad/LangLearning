@@ -1,0 +1,49 @@
+<noinclude>{{French/Vocabulary/Basic/Header}}</noinclude>
+
+
+==Juice: Le jus==
+[[File:Orange juice without any fruits2.jpg|thumbnail|right|Le jus d'orange]]
+*Fruit juice: le jus de fruit
+*Orange juice: le jus d'orange
+*Apple juice: le jus de pomme
+*Tomato juice: le jus tomate
+*Grape juice: le jus de raisin
+*Pineapple juice: le jus d'ananas
+*Lemonade: la limonade
+
+==Dairy products: Les produits laitiers==
+*Milk: le lait
+*Cheese: le fromage
+*Ice Cream: la glace
+*Yogurt: le yaourt
+*Butter: le beurre
+
+==Hot beverages: Les boissons chaudes==
+*Coffee: le café
+*Hot Chocolate: le chocolat chaud
+*Tea: le thé
+*cappuccino: le cappuccino
+
+==Alcoholic beverage: Les boissons alcoolisées==
+*Beer: la bière
+*Wine: le vin
+*Champagne: le champagne
+*Red Wine: le vin rouge
+*White Wine: le vin blanc
+
+==Miscellaneous==
+*A glass (of wine): Une verre (de vin)
+*A bottle: une bouteille
+*A cup: une tasse
+*to drink (verb): boire
+*to take (verb): prendre ''(also means "to have" a drink / some food)''
+
+==See also==
+
+*[[French/Lessons/Food and drink]]
+
+==Sources==
+
+*[[w:en:drink]]
+
+<noinclude>{{French/Vocabulary/Basic}}</noinclude>

@@ -1,0 +1,144 @@
+<noinclude>{{French/Vocabulary/Basic/Header}}</noinclude>
+
+== Nouns ==
+{|class="wikitable sortable"
+!English!!French!!class="unsortable"|IPA
+|-
+| family || la famille || {{French/IPA|/la famij/}}
+|-
+| father || père || {{French/IPA|/pɛʁ/}}
+|-
+| dad, daddy || papa || {{French/IPA|/papa/}}
+|-
+| mother || mère || {{French/IPA|/mɛʁ/}}
+|-
+| mom, mommy, mum || maman || {{French/IPA|/mɑmɑ̃/}}
+|-
+| parents / relatives || les parents || {{French/IPA|/lɛ paʁɑ̃/}}
+|-
+| sister || sœur || {{French/IPA|/sɶʁ/}}
+|-
+| brother || frère || {{French/IPA|/fʁɛʁ/}}
+|-
+| siblings || la fratrie || {{French/IPA|/la fʁa.tʁi/}}
+|-
+| children || les enfants || {{French/IPA|/lɛ‿zɑ̃fɑ̃/}}
+|-
+| baby || le bébé || {{French/IPA|/lə bebe/}}
+|-
+| son || fils || {{French/IPA|/fis/}}
+|-
+| daughter || fille || {{French/IPA|/fij/}}
+|-
+| husband || mari || {{French/IPA|/maʁi/}}
+|-
+| husband / male spouse || époux || {{French/IPA|/epu/}}
+|-
+| wife || femme || {{French/IPA|/fam/}}
+|-
+| wife / female spouse || épouse || {{French/IPA|/epuz/}}
+|-
+| grandmother || grand-mère || {{French/IPA|/gʁɑ̃mɛʁ/}}
+|-
+| grandfather || grand-père || {{French/IPA|/gʁɑ̃pɛʁ/}}
+|-
+| grandson || petit-fils || {{French/IPA|/pə.ti.fis/}}
+|-
+| granddaughter || petite-fille || {{French/IPA|/pə.tit.fij}}
+|-
+| uncle || oncle || {{French/IPA|/ɔ̃kl/}}
+|-
+| aunt || tante || {{French/IPA|/tɑ̃t/}}
+|-
+| nephew || neveu || {{French/IPA|/nəvø/}}
+|-
+| niece || nièce || {{French/IPA|/njɛs/}}
+|-
+| cousin (male) || cousin || {{French/IPA|/kuzɛ̃/}}
+|-
+| cousin (female) || cousine || {{French/IPA|/kuzin/}}
+|-
+| stepdaughter || belle-fille || {{French/IPA|/bɛl.fij/}}
+|-
+| stepfather / father-in-law || beau-père || {{French/IPA|/bo.pɛʁ/}}
+|-
+| stepmother / mother-in-law || belle-mère || {{French/IPA|/bɛl.mɛʁ/}}
+|-
+| stepbrother / brother-in-law || beau-frère || {{French/IPA|/bo.fʁɛʁ/}}
+|-
+| stepsister / sister-in-law || belle-sɶur || {{French/IPA|/bɛl.sɶʁ/}}
+|-
+| stepson || beau-fils || {{French/IPA|/bo.fis/}}
+|-
+| half-brother || demi-frère || {{French/IPA|/dəmi.fʁɛʁ/}}
+|-
+| half-sister || demi-sɶur || {{French/IPA|/dəmisɶʁ/}}
+|-
+| son-in-law || gendre (beau-fils) || {{French/IPA|/ʒɑ̃dʁ/ (/bo.fis/)}}
+|-
+| daughter-in-law || bru (belle-fille) || {{French/IPA|/bʁy/ (/bɛl.fij/)}}
+|-
+| godfather || parrain || {{French/IPA|/paʁɛ̃/}}
+|-
+| godmother || marraine || {{French/IPA|/maʁɛn/}}
+|-
+| godson || filleul || {{French/IPA|/fijɶl/}}
+|-
+| goddaughter || filleule || {{French/IPA|/fijɶl/}}
+|}
+
+== Adjectives ==
+{|class="wikitable sortable"
+!English!!French!!class="unsortable"|IPA
+|-
+| married || marié(e) || {{French/IPA|/maʁje/}}
+|-
+| single || célibataire || {{French/IPA|/selibatɛʁ/}}
+|-
+| divorced || divorcé(e) || {{French/IPA|/divɔʁse/}}
+|-
+| separated || séparé(e) || {{French/IPA|/sepaʁe/}}
+|-
+| widowed || veuf/veuve || {{French/IPA|/vɶf/, /vɶv/}}
+|-
+| kind || sympa ||
+|-
+| cute || mignon(ne) ||
+|-
+| funny || rigolo ||
+|-
+| happy || heureux (-euse) ||
+|}
+== Verbs ==
+{|class="wikitable sortable"
+!English!!French!!class="unsortable"|IPA
+|-
+| to marry || marier, épouser || {{French/IPA|/maʁje/, /epuze/}}
+|-
+| to separate ||se séparer || {{French/IPA|/sepaʁe/}}
+|-
+| to divorce || divorcer || {{French/IPA|/divɔʁse/}}
+|-
+| to adopt || adopter || {{French/IPA|/adɔpte/}}
+|}
+
+== Relationships ==
+
+{|class="wikitable sortable"
+!English!!French!!class="unsortable"|IPA
+|-
+| to have a good relationship with (someone) || avoir un bon rapport avec (quelqu'un) || 
+|-
+| to get on well with (someone) || s'entendre bien avec (quelqu'un) || 
+|-
+| to get on poorly with (someone) || s'entendre mal avec (quelqu'un) || 
+|-
+| he annoys me || il m'énerve || 
+|-
+| he drives me crazy || il me rends fou || 
+|-
+| to love (someone) || aimer (quelqu'un) ||
+|}
+
+
+<noinclude>{{French/Vocabulary/Basic}}</noinclude>

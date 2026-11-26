@@ -1,0 +1,179 @@
+import os
+import tempfile
+import unittest
+import httpx
+from pathlib import Path
+from unittest.mock import AsyncMock, patch
+from uuid import uuid4
+
+from fastapi.testclient import TestClient
+
+from backend.app.main import MODELS, app
+from backend.app.providers import ProviderError
+from backend.tests.test_conversation import FakeProvider
+
+
+class ApiTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.environment = patch.dict(os.environ, {
+            "DATABASE_PATH": str(Path(self.temp.name) / "api.sqlite3"),
+            "AUTH_ADMIN_EMAIL": "", "AUTH_ADMIN_SETUP_TOKEN": "", "AUTH_COOKIE_SECURE": "false",
+        })
+        self.environment.start()
+        self.client = TestClient(app).__enter__()
+        self.provider = FakeProvider()
+        app.state.conversation.provider = self.provider
+        self.client.headers["X-Parlons-Request"] = "1"
+        response = self.client.post("/api/auth/signup", json={
+            "email": "learner@example.com", "password": "Test-password-for-account",
+        })
+        self.assertEqual(response.status_code, 200, response.text)
+        self.client.headers["X-CSRF-Token"] = response.json()["csrf_token"]
+
+    def tearDown(self):
+        self.client.__exit__(None, None, None)
+        self.environment.stop()
+        self.temp.cleanup()
+
+    def start(self):
+        response = self.client.post("/api/sessions", json={
+            "request_id": str(uuid4()),
+            "lesson_id": "fr-a1-01-guided",
+            "model": MODELS[0],
+        })
+        self.assertEqual(response.status_code, 200, response.text)
+        return response.json()
+
+    def test_api_restores_model_and_keeps_feedback_before_continue(self):
+        current = self.start()
+        result = self.client.post(f"/api/sessions/{current['id']}/attempts/text", json={
+            "request_id": str(uuid4()), "turn": 0, "text": "Bonjour, je m'appelle Jo.",
+        })
+        self.assertEqual(result.status_code, 200, result.text)
+        self.assertEqual(len(result.json()["messages"]), 1)
+        self.assertNotIn("receipts", result.json())
+        restored = self.client.get(f"/api/sessions/{current['id']}").json()
+        self.assertEqual(restored["model"], MODELS[0])
+        self.assertIsNotNone(restored["attempts"][0]["feedback"])
+
+    def test_a2_catalog_and_saved_language_focus_are_available(self):
+        catalog = self.client.get("/api/curriculum").json()
+        a2 = [lesson for lesson in catalog["lessons"] if lesson["cefr"] == "A2"]
+        self.assertEqual(len(a2), 75)
+        for lesson_id in ("fr-a2-01-guided", "fr-a2-10-challenge", "fr-a2-25-challenge"):
+            response = self.client.post("/api/sessions", json={
+                "request_id": str(uuid4()), "lesson_id": lesson_id, "model": MODELS[0],
+            })
+            self.assertEqual(response.status_code, 200, response.text)
+            current = response.json()
+            restored = self.client.get(f"/api/sessions/{current['id']}").json()
+            self.assertEqual(restored["lesson"], current["lesson"])
+            self.assertTrue(restored["lesson"]["grammar"])
+            self.assertTrue(restored["lesson"]["vocabulary"])
+            result = self.client.post(f"/api/sessions/{current['id']}/attempts/text", json={
+                "request_id": str(uuid4()), "turn": 0, "text": "Je suis libre samedi.",
+            })
+            self.assertEqual(result.status_code, 200, result.text)
+            self.assertEqual(len(result.json()["messages"]), 1)
+            self.assertTrue(result.json()["attempts"][0]["feedback"])
+
+    def test_rejects_unknown_model_and_cross_origin_posts(self):
+        invalid = self.client.post("/api/sessions", json={
+            "request_id": str(uuid4()), "lesson_id": "fr-a1-01-guided", "model": "not-allowed",
+        })
+        self.assertEqual(invalid.status_code, 422)
+        cross_origin = self.client.post("/api/sessions", headers={"origin": "https://example.com"}, json={})
+        self.assertEqual(cross_origin.status_code, 403)
+
+    def test_invalid_uploads_are_explicit_and_never_transcribed(self):
+        current = self.start()
+        endpoint = f"/api/sessions/{current['id']}/attempts/audio"
+        data = {"request_id": str(uuid4()), "turn": "0"}
+        invalid = self.client.post(endpoint, data=data, files={"audio": ("bad.txt", b"test", "text/plain")})
+        self.assertEqual(invalid.status_code, 415)
+        empty = self.client.post(endpoint, data=data, files={"audio": ("empty.webm", b"", "audio/webm")})
+        self.assertEqual(empty.status_code, 422)
+        oversized = self.client.post(endpoint, data=data, files={"audio": ("large.webm", b"x" * (10 * 1024 * 1024 + 1), "audio/webm")})
+        self.assertEqual(oversized.status_code, 413)
+        self.assertEqual(self.provider.transcription_count, 0)
+
+    def test_provider_failure_returns_recoverable_error_and_saved_attempt(self):
+        current = self.start()
+        self.provider.fail_feedback = True
+        result = self.client.post(f"/api/sessions/{current['id']}/attempts/text", json={
+            "request_id": str(uuid4()), "turn": 0, "text": "Bonjour.",
+        })
+        self.assertEqual(result.status_code, 502)
+        stored = self.client.get(f"/api/sessions/{current['id']}").json()
+        self.assertEqual(stored["attempts"][0]["text"], "Bonjour.")
+        self.assertIsNone(stored["attempts"][0]["feedback"])
+
+    def test_audio_stream_uses_saved_message_and_closes_provider_response(self):
+        current = self.start()
+        upstream = httpx.Response(200, content=b"test-audio", headers={"content-type": "audio/mpeg"})
+        with patch.object(
+            app.state.provider, "open_speech_stream",
+            new=AsyncMock(return_value=upstream),
+        ) as stream:
+            response = self.client.get(
+                f"/api/sessions/{current['id']}/audio/{current['messages'][0]['id']}"
+            )
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.content, b"test-audio")
+        stream.assert_awaited_once_with(current["messages"][0]["text"])
+        self.assertTrue(upstream.is_closed)
+
+    def test_audio_stream_provider_failure_is_reported_before_playback(self):
+        current = self.start()
+        with patch.object(
+            app.state.provider, "open_speech_stream",
+            new=AsyncMock(side_effect=ProviderError("Speech unavailable")),
+        ):
+            response = self.client.get(
+                f"/api/sessions/{current['id']}/audio/{current['messages'][0]['id']}"
+            )
+        self.assertEqual(response.status_code, 502)
+        self.assertEqual(response.json()["detail"], "Speech unavailable")
+
+    def test_topic_start_accepts_a_topic_without_advancing_curriculum(self):
+        response = self.client.post("/api/topic-sessions", json={
+            "request_id": str(uuid4()), "model": MODELS[0], "topic": "  Food and travel  ",
+            "cefr": "B1",
+        })
+        self.assertEqual(response.status_code, 200, response.text)
+        current = response.json()
+        self.assertEqual(current["lesson"]["title"], "Food and travel")
+        self.assertEqual(current["lesson"]["cefr"], "B1")
+        self.assertEqual(current["lesson"]["type"], "Topic practice")
+        self.assertNotIn(
+            current["lesson"]["id"],
+            [lesson["id"] for lesson in self.client.get("/api/curriculum").json()["lessons"]],
+        )
+        for invalid in [{"topic": " "}, {"topic": "Food", "cefr": "D3"}]:
+            response = self.client.post("/api/topic-sessions", json={
+                "request_id": str(uuid4()), "model": MODELS[0], **invalid,
+            })
+            self.assertEqual(response.status_code, 422)
+
+    def test_adjustment_api_validates_input_and_replaces_opening(self):
+        current = self.start()
+        endpoint = f"/api/sessions/{current['id']}/messages/{current['messages'][0]['id']}/regenerate"
+        response = self.client.post(endpoint, json={
+            "request_id": str(uuid4()), "history_version": 0,
+            "settings": {"difficulty": "easier", "guidance": "Use shorter questions."},
+        })
+        self.assertEqual(response.status_code, 200, response.text)
+        adjusted = response.json()
+        self.assertEqual(adjusted["history_version"], 1)
+        self.assertEqual(adjusted["coach_settings"]["difficulty"], "easier")
+        self.assertEqual(len(adjusted["messages"]), 1)
+        invalid = self.client.post(
+            f"/api/sessions/{current['id']}/messages/{adjusted['messages'][0]['id']}/regenerate",
+            json={"request_id": str(uuid4()), "history_version": 1, "settings": {"difficulty": "unlimited"}},
+        )
+        self.assertEqual(invalid.status_code, 422)
+
+
+if __name__ == "__main__":
+    unittest.main()

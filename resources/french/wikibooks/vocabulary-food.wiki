@@ -1,0 +1,45 @@
+<noinclude>{{French/Vocabulary/Basic/Header}}</noinclude>
+== How to say you're hungry part 1==
+* J'ai faim - I am hungry
+* Tu as faim - Are you hungry?
+* Qu'est-ce que tu veux ? - What do you want?
+* Tu veux ? - You want?
+
+=== Conversation ===
+Zakhair: Je sors, tu as faim ?<br>
+James: Oui.<br>
+Zakhair: Qu'est-ce que tu veux ? Des fraises ?<br>
+James: Non, une pomme.<br>
+
+===  Food (Masculine) ===
+[[File:Salami sandwich.jpg|thumbnail|right|Un sandwich]]
+* un hamburger - a hamburger
+* un hot dog - a hot dog
+* un steak - a steak
+* un sandwich - a sandwich
+* un poisson - a fish
+* un bonbon - a sweet
+* un œuf - an egg
+* un ananas - a pineapple
+* un melon - a melon
+* un raisin - a grape
+
+* le chocolat - the chocolate
+* le pain - the bread
+* le fromage - the cheese
+* le fruit - the fruit
+
+=== Food (Feminine)===
+* Une [[Cookbook:Crêpe|crêpe]]
+* Une omelette - an omelette
+* Une glace - an ice cream
+* Une frite - a chip(UK)/ French fry(USA)
+* Une salade - a salad
+* Une fraîse - a strawberry
+* Une pêche - a peach
+* Une framboise - a raspberry
+* Une banane - a banana
+
+* des pâtes - some pasta '' "pâte" is always feminine plural ''
+
+{{BookCat}}

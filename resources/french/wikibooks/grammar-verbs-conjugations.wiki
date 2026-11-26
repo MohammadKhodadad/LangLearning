@@ -1,0 +1,805 @@
+<noinclude>{{French/Grammar/Header}}</noinclude>
+
+French conjugation is the creation of derived forms of a [[w:French verbs|French verb]] from its [[w:principal parts|principal parts]] by [[w:inflection|inflection]]. French verbs are conventionally divided into three conjugations (''conjugaisons'') with the following grouping:
+* 1st group: verbs ending in ''-er''.
+* 2nd group: verbs ending in ''-ir'', with the gerund ending in ''-issant''.
+* 3rd group:
+** 1st section: verbs ending in ''-ir'', with the gerund ending in ''-ant''.
+** 2nd section: verbs ending in ''-oir''.
+** 3rd section: verbs ending in ''-re''.
+
+The first two groups follow a [[w:regular verbs|regular]] conjugation, whereas the third group follows an [[w:irregular verb|irregular]] one. The third group is considered a closed-class conjugation form,<ref>''Le nouveau Bescherelle: L'art de conjuger'', 1972, pp.&nbsp;10</ref> meaning that most new verbs introduced to the French language are of the first group ''(téléviser, atomiser, radiographier)'', with the remaining ones being of the second group.
+
+It is noteworthy that the verb ''aller'' is the only verb ending in -er belonging to the third group.
+
+==Auxiliary verbs==
+There are two [[w:auxiliary verb|auxiliary]] verbs in French: ''avoir'' (to have) and ''être'' (to be), used to conjugate compound tenses according to these rules:
+
+*[[w:Transitive verb|Transitive verb]]s (direct or indirect) in the [[w:active voice|active voice]] are conjugated with the verb ''avoir''.
+*[[w:Intransitive verb|Intransitive verb]]s are conjugated with either ''avoir'' or ''être''.
+*[[w:Reflexive verb|Reflexive verb]]s (or "pronominal verbs") are conjugated with ''être''.
+*Verbs in the [[w:passive voice|passive voice]] are conjugated with ''être''.
+
+Compound tenses are conjugated with an auxiliary followed by the past participle, ex: ''j'ai fait'' (I did), ''je suis tombé'' (I fell). When ''être'' is used, the participle is [[w:inflection|inflected]] according to the [[w:grammatical gender|gender]] and [[w:grammatical number|number]] of the subject. The participle is inflected with the use of the verb ''avoir'' according to the direct object, but only if the direct object precedes the participle, ex:
+* ''il a marché, elle a marché, nous avons marché'' (he walked, she walked, we walked)
+* ''il est tombé, elle est tombée, nous sommes tombés, elles sont tombées'' (he fell, she fell, we fell, they (fem.) fell)
+* ''Il a achet'''é''' une voiture. Voilà la voiture qu'il a achet'''ée'''.'' (He bought a car. Here is the car he bought)
+
+As stand-alone verbs, the conjugation of the two auxiliaries is listed in the table below:
+
+===''Avoir''===
+This verb has different stems for different tenses. These are imperfect ''av-'' {{IPA|/av/}}; present subjunctive ''ai-'' {{IPA|/ɛ/}}; future and conditional ''aur-'' {{IPA|/ɔʁ/}}; simple past and past subjunctive ''e-'' (not pronounced: ''eus, eusse'' are pronounced as bare inflections {{IPA|/y, ys/}}). Although the stem changes, the inflections of these tenses are as a regular ''-oir'' verb.
+
+However, in the simple present, not only are there stem changes, but the inflections are irregular as well: 
+
+{| class="wikitable"
+|+''Avoir'' "to have"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''j'''' || ai {{IPA|/ɛ/}} || eus {{IPA|/y/}} || avais {{IPA|/avɛ/}} || aurai {{IPA|/ɔʀe/}} || aie {{IPA|/ɛ/}} || eusse {{IPA|/ys/}} || aurais {{IPA|/ɔʀɛ/}} ||
+|-
+| '''tu''' || as {{IPA|/a/}} || eus || avais || auras || aies || eusses || aurais || aie*
+|-
+| '''il/elle''' || a {{IPA|/a/}} || eut || avait || aura || ait || eût || aurait ||
+|-
+| '''nous''' || avons {{IPA|/avɔ̃/}} || eûmes || avions || aurons || ayons || eussions || aurions || ayons*
+|-
+| '''vous'''|| avez {{IPA|/ave/}} || eûtes || aviez || aurez || ayez || eussiez || auriez || ayez*
+|-
+| '''ils/elles''' || ont {{IPA|/ɔ̃/}} || eurent || avaient || auront || aient || eussent || auraient ||
+|}
+
+<nowiki>*</nowiki> Notice that the imperative form uses the subjunctive conjugation.
+
+Non-finite forms:
+* Infinitive: avoir {{IPA|/avwaʁ/}}
+* Present participle: ayant {{IPA|/ejɑ̃/}}
+* Gerundive: en ayant {{IPA|/an ejɑ̃/}}
+* Verbal adjective: ayant(s) {{IPA|/ejɑ̃/}}, ayante(s) {{IPA|/ejɑ̃t/}}
+* Past participle: eu(e)(s) {{IPA|/y/}}
+
+Auxiliary verb: ''avoir''
+
+==== Expressing age ====
+''Avoir'' is also used to express age.
+
+{|{{French/Table|columns=3}}
+| Quel age as-tu ? || How old are you? || lit: What age do you have?
+|-
+| J'ai trente ans. || I'm thirty (years old) || lit: I have thirty years.
+|}
+
+====Interrogatives====
+Besides using avoir ''affirmatively'', you can also use it ''interrogatively''. A small complication arises,
+in that without some help, the result does not sound very good. The use of an ''euphonic'' (pleasing to the ear) is
+used with vowels before the pronoun. Thus, the letter ''-t-'' is placed between the verb and the pronoun:
+
+Ai-je? (Have I?)<br />
+As-tu? (Have you?) informal<br />
+A-t-il? (Has he?)<br />
+A-t-elle? (Has she?)<br />
+Avons nous? (Have we?)<br />
+Avez vous? (Have you?) formal<br />
+Ont ils? (Have they?) masculine<br />
+Ont elles? (Have they?) feminine<br />
+
+The use of ''liaison'' fulfils the euphonic for ""ont".
+
+===''Être''===
+This verb has different stems for different tenses. These are all pronounced differently: imperfect ''ét-'' {{IPA|/et/}};  present subjunctive ''soi-'' {{IPA|/swa/}}; future and conditional ''ser-'' {{IPA|/s(ə)ʀ/}}; simple past and past subjunctive in ''f-'' {{IPA|/f/}}. The inflections of these tenses are as a regular ''-oir'' verb (that is, as an ''-re'' verb but with the vowel ''u'' {{IPA|/y/}} in the ''f-'' forms). For example, subjunctive ''soyons, soyez'' is pronounced with the ''y'' sound ({{IPA|/swajɔ̃, swaje/}}) of other ''-re'' and ''-oir'' verbs.
+
+However, in the simple present, not only are there stem changes, but the inflections are irregular as well: 
+
+{| class="wikitable"
+|+''Être'' "to be"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || suis {{IPA|/sɥi/}} || fus {{IPA|/fy/}} || étais {{IPA|/etɛ/}} || serai {{IPA|/s(ə)ʀe/}} || sois {{IPA|/swa/}} || fusse {{IPA|/fys/}} || serais {{IPA|/s(ə)ʀɛ/}} ||
+|-
+| '''tu''' || es {{IPA|/ɛ/}} || fus || étais || seras || sois || fusses || serais ||sois*
+|-
+| '''il/elle''' || est {{IPA|/ɛ/}} || fut || était || sera || soit || fût || serait ||
+|-
+| '''nous''' || sommes {{IPA|/sɔm/}} || fûmes || étions || serons || soyons || fussions || serions || soyons*
+|-
+| '''vous'''|| êtes {{IPA|/ɛt/}} || fûtes || étiez || serez || soyez || fussiez || seriez || soyez*
+|-
+| '''ils/elles''' || sont {{IPA|/sɔ̃/}} || furent || étaient || seront || soient || fussent || seraient ||
+|}
+
+<nowiki>*</nowiki> Notice that the imperative form uses the subjunctive conjugation.
+
+The non-finite forms use the stem ''êt-'' {{IPA|/ɛt/}} (before a consonant)/''ét-'' {{IPA|/ɛt/}} (before a vowel):
+* Infinitive: être
+* Present participle: étant
+* Gerundive: en étant
+* Verbal adjective: étant(e)(s)
+* Past participle: été(e)(s)
+
+Auxiliary verb: ''avoir''
+
+==First group verbs (''-er'' verbs)==
+French verbs ending in ''-er,'' which comprise the largest class, inflect somewhat differently than other verbs. Between the stem and the inflectional endings that are common across most verbs, there may be a vowel, which in the case of the ''-er'' verbs is a silent ''-e-'' (in the simple present singular), ''-é'' or ''-ai'' {{IPA|/e/}} (in the past participle and the ''je'' form of the simple past), and ''-a-'' {{IPA|/a/}} (in the rest of simple past singular and in the past subjunctive). In addition, the orthographic ''-t'' found in the ''-ir'' and ''-re'' verbs in the singular verb  of the simple present and past is not found in this conjugation, so that the final consonants are ''-, -s,e -'' rather than ''-s, -s, -t.'' 
+
+===''Parler''===
+{| class="wikitable"
+|+The verb ''parler'' "to speak", in French orthography and [[w:International Phonetic Alphabet|IPA]] transcription
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Simple Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || parl<span style="color:green;">e</span> <br />{{IPA|/paʀl/}} || parl<span style="color:green;">ai</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|e}}</span>{{IPA|/}} || parl<span style="color:green;">ais</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|ɛ}}</span>{{IPA|/}} || parl<span style="color:green;">erai</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|əʀe}}</span>{{IPA|/}} || parl<span style="color:green;">e</span> <br />{{IPA|/paʀl/}} || parl<span style="color:green;">asse</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|as}}</span>{{IPA|/}} || parl<span style="color:green;">erais</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|əʀɛ}}</span>{{IPA|/}} ||
+|-
+| '''tu''' || parl<span style="color:green;">es</span> <br />{{IPA|/paʀl/}} || parl<span style="color:green;">as</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|a}}</span>{{IPA|/}} || parl<span style="color:green;">ais</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|ɛ}}</span>{{IPA|/}} || parl<span style="color:green;">eras</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|əʀa}}</span>{{IPA|/}} || parl<span style="color:green;">es</span> <br />{{IPA|/paʀl/}} || parl<span style="color:green;">asses</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|as}}</span>{{IPA|/}} || parl<span style="color:green;">erais</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|əʀɛ}}</span>{{IPA|/}} || parl<span style="color:green;">e</span> <br />{{IPA|/paʀl/}}
+|-
+| '''il''' || parl<span style="color:green;">e</span> <br />{{IPA|/paʀl/}} || parl<span style="color:green;">a</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|a}}</span>{{IPA|/}} || parl<span style="color:green;">ait</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|ɛ}}</span>{{IPA|/}} || parl<span style="color:green;">era</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|əʀa}}</span>{{IPA|/}} || parl<span style="color:green;">e</span> <br />{{IPA|/paʀl/}} || parl<span style="color:green;">ât</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|ɑ}}</span>{{IPA|/}} || parl<span style="color:green;">erait</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|əʀɛ}}</span>{{IPA|/}} ||
+|-
+| '''nous''' || parl<span style="color:green;">ons</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|ɔ̃}}</span>{{IPA|/}} || parl<span style="color:green;">âmes</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|ɑm}}</span>{{IPA|/}} || parl<span style="color:green;">ions</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|jɔ̃}}</span>{{IPA|/}} || parl<span style="color:green;">erons</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|əʀɔ̃}}</span>{{IPA|/}} || parl<span style="color:green;">ions</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|jɔ̃}}</span>{{IPA|/}} || parl<span style="color:green;">assions</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|asjɔ̃}}</span>{{IPA|/}} || parl<span style="color:green;">erions</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|əʀjɔ̃}}</span>{{IPA|/}} || parl<span style="color:green;">ons</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|ɔ̃}}</span>{{IPA|/}}
+|-
+| '''vous''' || parl<span style="color:green;">ez</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|e}}</span>{{IPA|/}} || parl<span style="color:green;">âtes</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|ɑt}}</span>{{IPA|/}} || parl<span style="color:green;">iez</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|je}}</span>{{IPA|/}} || parl<span style="color:green;">erez</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|əʀe}}</span>{{IPA|/}} || parl<span style="color:green;">iez</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|je}}</span>{{IPA|/}} || parl<span style="color:green;">assiez</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|asje}}</span>{{IPA|/}} || parl<span style="color:green;">eriez</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|əʀje}}</span>{{IPA|/}} || parl<span style="color:green;">ez</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|e}}</span>{{IPA|/}}
+|-
+| '''ils''' || parl<span style="color:green;">ent</span> <br />{{IPA|/paʀl/}} || parl<span style="color:green;">èrent</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|ɛːʀ}}</span>{{IPA|/}} || parl<span style="color:green;">aient</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|ɛ}}</span>{{IPA|/}} || parl<span style="color:green;">eront</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|əʀɔ̃}}</span>{{IPA|/}} || parl<span style="color:green;">ent</span> <br />{{IPA|/paʀl/}} || parl<span style="color:green;">assent</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|as}}</span>{{IPA|/}} || parl<span style="color:green;">eraient</span> <br />{{IPA|/paʀl}}<span style="color:green;">{{IPA|əʀɛ}}</span>{{IPA|/}} ||
+|}
+
+Non-finite forms:
+* Infinitive: parl<span style="color:green;">er</span> {{IPA|/paʀl}}<span style="color:green;">{{IPA|e}}</span>{{IPA|/}}
+* Present participle: parl<span style="color:green;">ant</span> {{IPA|/paʀl}}<span style="color:green;">{{IPA|ɑ̃}}</span>{{IPA|/}}
+* Gerundive: en parl<span style="color:green;">ant</span> {{IPA|/ɑ̃ paʀl}}<span style="color:green;">{{IPA|ɑ̃}}</span>{{IPA|/}}
+* Verbal adjective: parl<span style="color:green;">ant(s)</span> {{IPA|/paʀl}}<span style="color:green;">{{IPA|ɑ̃}}</span>{{IPA|/}}, parl<span style="color:green;">ante(s)</span> {{IPA|/paʀl}}<span style="color:green;">{{IPA|ɑ̃t}}</span>{{IPA|/}}
+* Past participle: parl<span style="color:green;">é(e)(s)</span> {{IPA|/paʀl}}<span style="color:green;">{{IPA|e}}</span>{{IPA|/}}
+
+Auxiliary verb: ''avoir''
+(''arriver'', ''entrer'', ''monter'', ''passer'', ''rester'', ''rentrer'', ''retourner'', and ''tomber'' use ''être'')
+
+Exceptional contexts:
+* When the first-person singular present tense form of the indicative or subjunctive is found in inversion, the writer must change the final ''e'' to either ''é'' or ''è'', in order to link the two words : « Parlé-je ? », {{IPA|/paʀlɛʒ/}}, "Am I speaking?" (This is a very rare construction, however.)
+* When the second-person singular form of the imperative is followed by its object ''y'' or ''en'', a final ''s'' is added: « Parles-en ! », {{IPA|[paʀlzɑ̃]}}, "Talk about it!"
+
+Exceptional verbs:
+* The verb ''aller'', though it ends in ''-er'' is completely irregular and belongs to the third group.
+* In ''-cer'' verbs, the ''c'' becomes a ''ç'' before endings that start with ''a'' or ''o'', to indicate that it is still pronounced /s/; similarly, in ''-ger'' verbs, the ''g'' becomes ''ge'' before such endings, to indicate that it is pronounced /ʒ/.
+* In ''-oyer'' and ''-uyer'' verbs, the ''y'' becomes an ''i'' before endings that start with a silent ''e''; in ''-ayer'' verbs, the writer may or may not change the ''y'' to an ''i'' before such endings. Additionally, the future and conditional forms of ''envoyer'' start with ''enverr-'' rather than ''envoyer-''; and similarly with ''renvoyer''.
+* In ''-é.er'' verbs, the ''é'' becomes an ''è'' before silent endings, and optionally in the future and conditional tenses.
+* In ''-e.er'' verbs other than most ''-eler'' and ''-eter'' verbs, the ''e'' becomes an ''è'' before endings that start with a silent ''e'' (including the future and conditional endings).
+* In most ''-eler'' and ''-eter'' verbs, the writer must either change the ''e'' to an ''è'' before endings that start with a silent ''e'', or change the ''l'' or ''t'' to ''ll'' or ''tt''. In the rest of these verbs, only one or the other form is allowed.
+*The verbal adjective of following verbs is irregular: adhérer - adhérent(e)(s); coïncider - coïncident(e)(s); confluer - confluent(e)(s); affluer - affluent(e)(s); converger - convergent(e)(s); déterger - détergent(e)(s); différer - différent(e)(s); exceller - excellent(e)(s); diverger - divergent(e)(s); négliger, négligent(e)(s); précéder - précédent(e)(s); violer - violent(e)(s); influer - influent(e)(s); communiquer - communicant(e)(s); suffoquer - suffocant(e)(s); provoquer -  provocant(e)(s); naviguer - navigant(e)(s); déléguer - délégant(e)(s); fatiguer - fatigant(e)(s); intriguer - intrigant(e)(s).
+
+==Second group verbs (''-ir'' verbs / gerund ending in -issant)==
+The ''-ir'' verbs differ from the ''-er'' verbs in the following points:
+* The vowel of the inflections is always ''-i-,'' for example ''-isse'' in the past subjunctive rather than the ''-asse'' of the ''-er'' verbs.
+* A few of the singular inflections themselves change, though this is purely orthographic and does not affect the pronunciation: in the simple present and past, these are ''-s, -s, -t'' rather than ''-, -s, -.'' (The change in pronunciation is due to the change of vowel from ''e, ai, a'' to ''-i-.'')
+* In the simple present, imperfect, the present subjunctive, and the gerund, a suffix ''-iss-'' {{IPA|/is/}} appears between the root and the inflectional endings. In the simple present singular, this suffix has disappeared and the endings are ''-is, -is, -it.''
+
+===''Choisir''===
+{| class="wikitable"
+|+The verb ''choisir'' "to choose", in French orthography and [[w:International Phonetic Alphabet|IPA]] transcription
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''<u>Subjunctive</u>'''
+! style="text-align: center;" | '''<u>Conditional</u>'''
+! style="text-align: center;" | '''<u>Imperative</u>'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Simple Future''' || '''<u>Present</u>''' || '''<u>Imperfect</u>''' || '''<u>Present</u>''' || '''<u>Present</u>'''
+|-
+| '''je''' || choisis <br>{{IPA|/ʃwazi/}} || choisis <br>{{IPA|/ʃwazi/}} || choisissais <br>{{IPA|/ʃwazisɛ/}} || choisirai <br>{{IPA|/ʃwaziʀe/}} ||<u>choisisse <br>{{IPA|/ʃwazis/}}</u>||<u>choisisse <br>{{IPA|/ʃwazis/}}</u>||<u>choisirais <br>{{IPA|/ʃwaziʀɛ/}}</u>|| 
+|-
+| '''tu''' || choisis <br>{{IPA|/ʃwazi/}} || choisis <br>{{IPA|/ʃwazi/}} || choisissais <br>{{IPA|/ʃwazisɛ/}} || choisiras <br>{{IPA|/ʃwaziʀa/}} || choisisses <br>{{IPA|/ʃwazis/}} || choisisses <br>{{IPA|/ʃwazis/}} || choisirais <br>{{IPA|/ʃwaziʀɛ/}} || choisis <br>{{IPA|/ʃwazi/}}
+|-
+| '''il''' || choisit <br>{{IPA|/ʃwazi/}} || choisit <br>{{IPA|/ʃwazi/}} || choisissait <br>{{IPA|/ʃwazisɛ/}} || choisira <br>{{IPA|/ʃwaziʀa/}} || choisisse <br>{{IPA|/ʃwazis/}} || choisît <br>{{IPA|/ʃwazi/}} || choisirait <br>{{IPA|/ʃwaziʀɛ/}} || 
+|-
+| '''nous''' || choisissons <br>{{IPA|/ʃwazisɔ̃/}} || choisîmes <br>{{IPA|/ʃwazim/}} || choisissions <br>{{IPA|/ʃwazisjɔ̃/}} || choisirons <br>{{IPA|/ʃwaziʀɔ̃/}} || choisissions <br>{{IPA|/ʃwazisjɔ̃/}} || choisissions <br>{{IPA|/ʃwazisjɔ̃/}} || choisirions <br>{{IPA|/ʃwaziʀjɔ̃/}} || choisissons <br>{{IPA|/ʃwazisɔ̃/}}
+|-
+| '''vous''' || choisissez <br>{{IPA|/ʃwazise/}} || choisîtes <br>{{IPA|/ʃwazit/}} || choisissiez <br>{{IPA|/ʃwazisje/}} || choisirez <br>{{IPA|/ʃwaziʀe/}} || choisissiez <br>{{IPA|/ʃwazisje/}} || choisissiez <br>{{IPA|/ʃwazisje/}} || choisiriez <br>{{IPA|/ʃwaziʀje/}} || choisissez <br>{{IPA|/ʃwazise/}}
+|-
+| '''ils''' || choisissent <br>{{IPA|/ʃwazis/}} || choisirent <br>{{IPA|/ʃwaziʀ/}} || choisissaient <br>{{IPA|/ʃwazisɛ/}} || choisiront <br>{{IPA|/ʃwaziʀɔ̃/}} || choisissent <br>{{IPA|/ʃwazis/}} || choisissent <br>{{IPA|/ʃwazis/}} || choisiraient <br>{{IPA|/ʃwaziʀɛ/}} || 
+|}
+
+Non-finite forms:
+* Infinitive: choisir {{IPA|/ʃwaziʀ/}}
+* Present participle: choisissant {{IPA|/ʃwazisɑ̃/}}
+* Gerundive: en choisissant {{IPA|/ɑ̃ ʃwazisɑ̃/}}
+* Verbal adjective: choisissant(s) {{IPA|/ʃwazisɑ̃/}}, choisissante(s) {{IPA|/ʃwazisɑ̃t/}}
+* Past participle: choisi(e)(s) {{IPA|/ʃwazi/}}
+
+Auxiliary verb: ''avoir'' (''partir'' uses ''être'')
+
+;''haïr''
+The verb ''haïr'' loses its dieresis in the singular of the simple present tense (the ''i'' loses its trema, reflecting the pronunciation of the initial syllable as a single vowel {{IPA|/ɛ/}} rather than the hiatus {{IPA|/ai/}}): ''je hais, tu hais, il hait'' but ''nous haïssons, vous haïssez, ils haïssent'' {{IPA|/ʒə ɛ, ty ɛ, il ɛ, nu aisɔ̃, vu aise, il ais/}}. ''Hais'' is as usual used for the imperative. In all other forms, the root is {{IPA|/ai/}} (imperfect and present & past subjunctive {{IPA|/ais/}}-, future and conditional {{IPA|/aiʀ/}}-).
+
+==Third Group==
+===First Section (''-ir'' verbs / gerund ending in ''-ant'')===
+
+;''dormir, mentir, partir, sentir, servir, sortir'' 
+The verbs ''dormir, mentir, partir, sentir, servir'' and their derivatives do not take the ''-iss-'' infix. The effect of this is that they conjugate as ''-re'' verbs rather than ''-ir'' verbs, apart from the past participle which is still ''-i.'' ''Sortir'' and its derivatives are similar in their usual meanings of "to go out" ''etc.,'' though in their legal senses they conjugate regularly as ''-ir'' verbs: ''les lois sortissent leurs effets'' (laws produce their effects); ''ce qui ressortit à…'' (what is under the jurisdiction of…). ''Partir'' serves as an example: 
+
+====''Partir''====
+{| class="wikitable"
+|+ ''Partir'' "to leave"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Simple Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || pars {{IPA|/paʀ/}} || partis {{IPA|/paʀti/}} || partais {{IPA|/paʀtɛ/}} || partirai {{IPA|/paʀtiʀe/}} || parte {{IPA|/paʀt/}} || partisse {{IPA|/paʀtis/}} || partirais {{IPA|/paʀtiʀɛ/}} || 
+|-
+| '''tu''' || pars || partis || partais || partiras || partes || partisses || partirais || pars
+|-
+| '''il''' || part || partit || partait || partira || parte || partît || partirait || 
+|-
+| '''nous''' || partons || partîmes || partions || partirons || partions || partissions || partirions  || partons
+|-
+| '''vous'''|| partez || partîtes || partiez || partirez || partiez || partissiez || partiriez || partez
+|-
+| '''ils''' || partent || partirent || partaient || partiront || partent || partissent || partiraient || 
+|}
+
+Non-finite forms:
+* Infinitive: partir
+* Present participle: partant
+* Gerundive: en partant
+* Verbal adjective: partant(e)(s)
+* Past participle: parti(e)(s)
+
+Similarly, ''dormir, mentir, sortir, sentir, servir'' are ''je dors, mens, sors, sens, sers'' {{IPA|/ʒ(ə) dɔʀ, mɑ̃, sɔʀ, sɑ̃, sɛʀ/}} ''etc.'' 
+
+;''couvrir, offrir, ouvrir, souffrir''
+The verbs ''couvrir, offrir, ouvrir, souffrir'' and their derivatives are similar, but orthographically they differ slightly: they take the simple present endings of the ''-er'' verbs. In addition, their past participles end in ''-ert.'' ''Ouvrir'' will serve as an example: 
+
+====''Ouvrir''====
+{| class="wikitable"
+|+''Ouvrir'' "to open"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || ouvre {{IPA|/uvʀ/}} || ouvris || ouvrais || ouvrirai || ouvre || ouvrisse || ouvrirais || 
+|-
+| '''tu''' || ouvres || ouvris || ouvrais || ouvriras || ouvres || ouvrisses || ouvrirais || ouvre
+|-
+| '''il''' || ouvre || ouvrit || ouvrait || ouvrira || ouvre || ouvrît || ouvrirait || 
+|-
+| '''nous''' || ouvrons || ouvrîmes || ouvrions || ouvrirons || ouvrions || ouvrissions || ouvririons  || ouvrons
+|-
+| '''vous'''|| ouvrez || ouvrîtes || ouvriez || ouvrirez || ouvriez || ouvrissiez || ouvririez || ouvrez
+|-
+| '''ils''' || ouvrent || ouvrirent || ouvraient || ouvriront || ouvrent || ouvrissent || ouvriraient || 
+|}
+
+Non-finite forms:
+* Infinitive: ouvrir
+* Present participle: ouvrant
+* Gerundive: en ouvrant
+* Verbal adjective: ouvrant(e)(s)
+* Past participle: ouvert(s) {{IPA|/uvɛʀ/}}, ouverte(s) {{IPA|/uvɛʀt/}}
+
+====''Venir''====
+;''venir, tenir''
+The common verbs ''venir'' "to come" and ''tenir'' "to hold", as well as their derivatives,<ref>''Maintenir, advenir, contrevenir, convenir, devenir, intervenir, parvenir, provenir, revenir, se souvenir, survenir''</ref> change their stem vowel to a diphthong or nasal in much of their conjugations. ''Venir'' will serve as an example; for ''tenir,'' simply change the ''v'' to a ''t.''
+
+{| class="wikitable"
+|+''Venir'' "to come"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' ||  '''Present'''
+|-
+| '''je''' || viens <br>{{IPA|/vjɛ̃/}}|| vins <br>{{IPA|/vɛ̃/}} || venais<br>{{IPA|/v(ə)nɛ/}} || viendrai <br>{{IPA|/vjɛ̃dʀe/}} || vienne <br>{{IPA|/vjɛn/}} || vinsse <br>{{IPA|/vɛ̃s/}} || viendrais <br>{{IPA|/vjɛ̃dʀɛ/}} || 
+|-
+| '''tu''' || viens <br>{{IPA|/vjɛ̃/}} || vins <br>{{IPA|/vɛ̃/}} || venais<br>{{IPA|/v(ə)nɛ/}} || viendras<br>{{IPA|/vjɛ̃dʀa/}} || viennes <br>{{IPA|/vjɛn/}} || vinsses <br>{{IPA|/vɛ̃s/}} || viendrais<br>{{IPA|/vjɛ̃dʀɛ/}} || viens <br>{{IPA|/vjɛ̃/}}
+|-
+| '''il''' || vient <br>{{IPA|/vjɛ̃/}} || vint <br>{{IPA|/vɛ̃/}} || venait<br>{{IPA|/v(ə)nɛ/}} || viendra<br>{{IPA|/vjɛ̃dʀa/}} || vienne <br>{{IPA|/vjɛn/}} ||vînt <br>{{IPA|/vɛ̃/}} || viendrait<br>{{IPA|/vjɛ̃dʀɛ/}} ||
+|-
+| '''nous''' || venons<br>{{IPA|/v(ə)nɔ̃/}} || vînmes <br>{{IPA|/vɛ̃m/}} || venions<br>{{IPA|/v(ə)njɔ̃/}} || viendrons<br>{{IPA|/vjɛ̃dʀɔ̃/}} || venions<br>{{IPA|/v(ə)njɔ̃/}} || vinssions <br>{{IPA|/vjɛ̃sjɔ̃/}} || viendrions<br>{{IPA|/vjɛ̃dʀijɔ̃/}} || venons<br>{{IPA|/v(ə)nɔ̃/}}
+|-
+| '''vous'''|| venez<br>{{IPA|/v(ə)ne/}} || vîntes <br>{{IPA|/vɛ̃t/}} || veniez<br>{{IPA|/v(ə)nje/}} || viendrez<br>{{IPA|/vjɛ̃dʀe/}} || veniez<br>{{IPA|/v(ə)nje/}} || vinssiez <br>{{IPA|/vjɛ̃sje/}} || viendriez<br>{{IPA|/vjɛ̃dʀije/}} || venez<br>{{IPA|/v(ə)ne/}}
+|-
+| '''ils''' || viennent <br>{{IPA|/vjɛn/}} || vinrent <br>{{IPA|/vɛ̃ʀ/}} || venaient<br>{{IPA|/v(ə)nɛ/}} || viendront<br>{{IPA|/vjɛ̃dʀɔ̃/}} || viennent<br>{{IPA|/vjɛn/}} || vinssent <br>{{IPA|/vɛ̃s/}} || viendraient<br>{{IPA|/vjɛ̃dʀɛ/}} || 
+|}
+
+Non-finite forms:
+* Infinitive: venir {{IPA|/v(ə)niʀ/}}
+* Present participle: venant {{IPA|/v(ə)nɑ̃/}}
+* Gerundive: en venant 
+* Verbal adjective: venant(e)(s)
+* Past participle: venu(e)(s) {{IPA|/v(ə)ny/}}
+
+Auxiliary verb: ''être''
+
+;''acquérir, cueillir, saillir''
+
+===Second section (''-oir'' verbs)===
+Verbs ending in ''-oir'' tend to have stem changes, which makes them more irregular than the other conjugations. Many have stems ending in ''-v,'' which drops before a consonant or the vowel ''u.'' Others have stems ending in ''-l,'' which undergoes changes similar to the plural of French nouns ending in ''-l.'' In addition, the vowel of the stem tends to become ''oi'' {{IPA|/wa/}} or ''eu'' {{IPA|/ø, œ/}} when there is no vowel in the inflectional ending (much of the simple present and present subjunctive). They also differ from other verbs in that the vowel of both the simple past and the past participle is ''-u'' {{IPA|/y/}}.
+
+The verbs ''voir'' "to see" and ''seoir'' "to suit" and their derivatives ''(prévoir, asseoir)'' inflect as ''-ir'' verbs, not as ''-oir'' verbs, as they have the vowel ''-i-'' in the past simple and subjunctive: ''je vis, j'assis, etc.''
+
+====''Pouvoir''====
+{| class="wikitable"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || peux, puis<sup>*</sup> || pus || pouvais || pourrai || puisse || pusse || pourrais ||
+|-
+| '''tu''' || peux || pus || pouvais || pourras || puisses || pusses || pourrais || peux
+|-
+| '''il''' || peut || put || pouvait || pourra || puisse || pût || pourrait ||
+|-
+| '''nous''' || pouvons || pûmes || pouvions || pourrons || puissions || pussions || pourrions || pouvons
+|-
+| '''vous'''|| pouvez || pûtes || pouviez || pourrez || puissiez || pussiez || pourriez || pouvez
+|-
+| '''ils''' || peuvent || purent || pouvaient || pourront || puissent || pussent || pourraient || 
+|}
+<sup>*</sup>In case of questions puis is used exclusively: puis-je venir? Can I come? The usage of puis in other cases is mannered.
+
+Non-finite forms:
+* Infinitive: pouvoir
+* Present participle: pouvant
+* Gerundive: en pouvant
+* Verbal adjective: pouvant(e)(s)
+* Past participle: pu(e)(s)
+
+Auxiliary verb: ''avoir''
+
+====''Recevoir''====
+{| class="wikitable"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || reçois || reçus || recevais || recevrai || reçoive || reçusse || recevrais ||
+|-
+| '''tu''' || reçois || reçus || recevais || recevras || reçoives || reçusses || recevrais || reçois
+|-
+| '''il''' || reçoit || reçut || recevait || recevra || reçoive || reçût || recevrait ||
+|-
+| '''nous''' || recevons || reçûmes || recevions || recevrons || recevions || reçussions || recevrions || recevons
+|-
+| '''vous'''|| recevez || reçûtes || receviez || recevrez || receviez || reçussiez || recevriez || recevez
+|-
+| '''ils''' || reçoivent || reçurent || recevaient || recevront || reçoivent || reçussent || recevraient || 
+|}
+
+Non-finite forms:
+* Infinitive: recevoir
+* Present participle: recevant
+* Gerundive: en recevant
+* Verbal adjective: recevant(e)(s)
+* Past participle: reçu(e)(s)
+
+Auxiliary verb: ''avoir''
+
+* Other verbs conjugated along the same model: ''concevoir, décevoir, percevoir, apercevoir.''
+
+====''Savoir''====
+{| class="wikitable"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || sais || sus || savais || saurai || sache || susse || saurais ||
+|-
+| '''tu''' || sais || sus || savais || sauras || saches || susses || saurais || sache*
+|-
+| '''il''' || sait || sut || savait || saura || sache ||sût || saurait ||
+|-
+| '''nous''' || savons || sûmes || savions || saurons || sachions || sussions || saurions || sachons*
+|-
+| '''vous'''|| savez || sûtes || saviez || saurez || sachiez || sussiez || sauriez || sachez*
+|-
+| '''ils''' || savent || surent || savaient || sauront || sachent || sussent || sauraient ||
+|}
+''*'' Notice that the imperative form uses the present subjunctive stem.
+
+Non-finite forms:
+* Infinitive: savoir
+* Present participle: sachant
+* Gerundive: en sachant
+* Verbal adjective: sachant(e)(s)
+* Past participle: su(e)(s)
+
+Auxiliary verb: ''avoir''
+
+====''Vouloir''====
+{| class="wikitable"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || veux || voulus || voulais || voudrai || veuille || voulusse || voudrais || 
+|-
+| '''tu''' || veux || voulus || voulais || voudras || veuilles || voulusses || voudrais || veuille
+|-
+| '''il''' || veut || voulut || voulait || voudra || veuille || voulût || voudrait || 
+|-
+| '''nous''' || voulons || voulûmes || voulions || voudrons || voulions || voulussions || voudrions || veuillons
+|-
+| '''vous'''|| voulez || voulûtes || vouliez || voudrez || vouliez || voulussiez || voudriez || veuillez
+|-
+| '''ils''' || veulent || voulurent || voulaient || voudront || veuillent || voulussent || voudraient || 
+|}
+
+Non-finite forms:
+* Infinitive: vouloir
+* Present participle: voulant
+* Gerundive: en voulant
+* Verbal adjective: voulant(e)(s)
+* Past participle: voulu(e)(s)
+
+Auxiliary verb: ''avoir''
+
+===Third Section (''-re'' verbs)===
+Orthographically, the ''-re'' verbs have the inflectional endings of the ''-ir'' verbs (singular ''-s, -s, -t'' in the simple present and past). However, unlike the ''-ir'' verbs, there is no suffix ''-iss-'' between the root and the inflection, except in the past subjunctive, which is identical to the ''-ir'' verbs. In addition, the vowel of the past participle is ''-u'' {{IPA|/y/}} rather than ''-i.'' 
+
+====''Attendre''====
+Means "to wait".
+
+{| class="wikitable"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''j’''' || attends <br>{{IPA|/atɑ̃/}} || attendis <br>{{IPA|/atɑ̃di/}} || attendais <br>{{IPA|/atɑ̃dɛ/}} || attendrai <br>{{IPA|/atɑ̃dʀe/}} || attende <br>{{IPA|/atɑ̃d/}} || attendisse <br>{{IPA|/atɑ̃dis/}} || attendrais <br>{{IPA|/atɑ̃dʀɛ/}} || 
+|-
+| '''tu''' || attends <br>{{IPA|/atɑ̃/}} || attendis <br>{{IPA|/atɑ̃di/}} || attendais <br>{{IPA|/atɑ̃dɛ/}} || attendras <br>{{IPA|/atɑ̃dʀa/}} || attendes <br>{{IPA|/atɑ̃d/}} || attendisses <br>{{IPA|/atɑ̃dis/}} || attendrais <br>{{IPA|/atɑ̃dʀɛ/}} || attends <br>{{IPA|/atɑ̃/}}
+|-
+| '''il''' || attend <br>{{IPA|/atɑ̃/}} || attendit <br>{{IPA|/atɑ̃di/}} || attendait <br>{{IPA|/atɑ̃dɛ/}} || attendra <br>{{IPA|/atɑ̃dʀa/}} || attende <br>{{IPA|/atɑ̃d/}} || attendît <br>{{IPA|/atɑ̃di/}} || attendrait <br>{{IPA|/atɑ̃dʀɛ/}} || 
+|-
+| '''nous''' || attendons <br>{{IPA|/atɑ̃dɔ̃/}} || attendîmes <br>{{IPA|/atɑ̃dim/}} || attendions <br>{{IPA|/atɑ̃djɔ̃/}} || attendrons <br>{{IPA|/atɑ̃dʀɔ̃/}} || attendions <br>{{IPA|/atɑ̃djɔ̃/}} || attendissions <br>{{IPA|/atɑ̃disjɔ̃/}} || attendrions <br>{{IPA|/atɑ̃dʀijɔ̃/}} || attendons <br>{{IPA|/atɑ̃dɔ̃/}}
+|-
+| '''vous'''|| attendez <br>{{IPA|/atɑ̃de/}} || attendîtes <br>{{IPA|/atɑ̃dit/}} || attendiez <br>{{IPA|/atɑ̃dje/}} || attendrez <br>{{IPA|/atɑ̃dʀe/}} || attendiez <br>{{IPA|/atɑ̃dje/}} || attendissiez <br>{{IPA|/atɑ̃disje/}} || attendriez <br>{{IPA|/atɑ̃dʀije/}} || attendez <br>{{IPA|/atɑ̃de/}}
+|-
+| '''ils''' || attendent <br>{{IPA|/atɑ̃d/}} || attendirent <br>{{IPA|/atɑ̃diʀ/}} || attendaient <br>{{IPA|/atɑ̃dɛ/}} || attendront <br>{{IPA|/atɑ̃dʀɔ̃/}} || attendent <br>{{IPA|/atɑ̃d/}} || attendissent <br>{{IPA|/atɑ̃dis/}} || attendraient <br>{{IPA|/atɑ̃dʀɛ/}} || 
+|}
+
+Non-finite forms:
+*Infinitive: attendre {{IPA|/atɑ̃dʀ/}}
+*Present participle: attendant {{IPA|/atɑ̃dɑ̃/}}
+*Gerundive: en attendant {{IPA|/an atɑ̃dɑ̃/}}
+*Verbal adjective: attendant(s) {{IPA|/atɑ̃dɑ̃/}}, attendante(s) {{IPA|/atɑ̃dɑ̃t/}}
+*Past participle: attendu(e)(s) {{IPA|/atɑ̃dy/}}
+
+Auxiliary verb: ''avoir''
+(''descendre'' uses ''être'')
+
+*If the verb stem ends with a ''t'' or ''d'' (as in ''atten'''d''''' or ''ba'''t'''),'' the ''-t'' inflection of the third person simple present drops, as here. However, elsewhere it is retained: ''rompre'' → ''il romp'''t'''.''
+*Battre, mettre and all verbs on -aindre or -eindre are irregular
+
+====''Dire''====
+to say, talk
+{| class="wikitable"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || dis || dis || disais || dirai || dise || disse || dirais ||
+|-
+| '''tu''' || dis || dis || disais || diras || dises || disses || dirais ||dis
+|-
+| '''il''' || dit || dit || disait || dira || dise ||dît ||dirait ||
+|-
+| '''nous''' || disons || dîmes || disions || dirons || disions || dissions || dirions || disons
+|-
+| '''vous'''|| dites || dîtes || disiez || direz || disiez || dissiez || diriez || dites
+|-
+| '''ils''' || disent || dirent || disaient || diront || disent || dissent || diraient || 
+|}
+
+Non-finite forms:
+* Infinitive: dire
+* Present participle: disant
+* Gerundive: en disant
+* Verbal adjective: disant(e)(s)
+* Past participle: dit(e)(s)
+
+Auxiliary verb: ''avoir''
+
+====''Prendre''====
+to take
+{| class="wikitable"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || prends || pris || prenais || prendrai || prenne || prisse || prendrais ||
+|-
+| '''tu''' || prends || pris || prenais || prendras || prennes || prisses || prendrais || prends
+|-
+| '''il''' || prend || prit || prenait || prendra || prenne ||prît ||prendrait ||
+|-
+| '''nous''' || prenons || prîmes || prenions || prendrons || prenions || prissions || prendrions || prenons
+|-
+| '''vous'''|| prenez || prîtes || preniez || prendrez || preniez || prissiez || prendriez || prenez
+|-
+| '''ils''' || prennent || prirent || prenaient || prendront || prennent || prissent || prendraient ||
+|}
+
+Non-finite forms:
+* Infinitive: prendre
+* Present participle: prenant
+* Gerundive: en prenant
+* Verbal adjective: prenant(e)(s)
+* Past participle: pris(e)(s)
+
+Auxiliary verb: ''avoir''
+*''apprendre'', ''comprendre'', ''entreprendre'', ''reprendre'', and ''surprendre'' follow the same pattern
+
+====''Faire''====
+to do, make
+{| class="wikitable"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || fais || fis || faisais || ferai || fasse || fisse || ferais ||
+|-
+| '''tu''' || fais || fis || faisais || feras || fasses || fisses || ferais || fais
+|-
+| '''il''' || fait || fit || faisait || fera || fasse || fît || ferait ||
+|-
+| '''nous''' || faisons || fîmes || faisions || ferons || fassions || fissions || ferions || faisons
+|-
+| '''vous'''|| faites || fîtes || faisiez || ferez || fassiez || fissiez || feriez || faites
+|-
+| '''ils''' || font || firent || faisaient || feront || fassent || fissent || feraient ||
+|}
+
+Non-finite forms:
+* Infinitive: faire
+* Present participle: faisant
+* Gerundive: en faisant
+* Verbal adjective: faisant(e)(s)
+* Past participle: fait(e)(s)
+
+Auxiliary verb: ''avoir''
+*''défaire'', ''refaire'', and ''satisfaire'' follow the same pattern.
+
+====''Naître''====
+to be born
+{| class="wikitable"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || nais || naquis || naissais || naîtrai || naisse || naquisse || naîtrais ||
+|-
+| '''tu''' || nais || naquis || naissais || naîtras || naisses || naquisses || naîtrais || nais
+|-
+| '''il''' || naît || naquit || naissait || naîtra || naisse || naquît || naîtrait ||
+|-
+| '''nous''' || naissons || naquîmes || naissions || naîtrons || naissions || naquissions || naîtrions || naissons
+|-
+| '''vous'''|| naissez || naquîtes || naissiez || naîtrez || naissiez || naquissiez || naîtriez || naissez
+|-
+| '''ils''' || naissent || naquirent || naissaient || naîtront || naissent || naquissent || naîtraient || 
+|}
+
+Non-finite forms:
+* Infinitive: naître
+* Present participle: naissant
+* Gerundive: en naissant
+* Verbal adjective: naisant(e)(s)
+* Past participle: né(e)(s)
+
+Auxiliary verb: ''être''
+
+===''Aller''===
+The verb ''aller'' "to go" has the unique quality of having a first group ending with an irregular conjugation. It belongs to none of the three sections of the third group, and is often categorized on its own.
+The verb has different stems for different tenses. These are all pronounced differently: past ''all-'' {{IPA|/al/}} (simple past, imperfect, past subjunctive);  present subjunctive ''aill-'' {{IPA|/aj/}}; conditional and future ''ir-'' {{IPA|/iʀ/}}. The inflections of these tenses are completely regular, and pronounced as in any other ''-er'' verb. However, in the simple present, not only are there stem changes, but the inflections are irregular as well: 
+
+{| class="wikitable"
+|+ ''Aller'' "to go"
+! rowspan="3" colspan="1" | &nbsp;
+|-
+! colspan="4" style="text-align: center;" | '''Indicative'''
+! colspan="2" style="text-align: center;" | '''Subjunctive'''
+! style="text-align: center;" | '''Conditional'''
+! style="text-align: center;" | '''Imperative'''
+|-
+| '''Present''' || '''Simple Past''' || '''Imperfect''' || '''Future''' || '''Present''' || '''Imperfect''' || '''Present''' || '''Present'''
+|-
+| '''je''' || vais {{IPA|/vɛ/}} || allai {{IPA|/ale/}} || allais {{IPA|/alɛ/}} || irai {{IPA|/iʀe/}} || aille {{IPA|/aj/}} || allasse {{IPA|/alas/}} || irais {{IPA|/iʀɛ/}} || 
+|-
+| '''tu''' || vas {{IPA|/va/}} || allas || allais || iras || ailles || allasses || irais || va
+|-
+| '''il''' || va {{IPA|/va/}} || alla || allait || ira || aille || allât || irait || 
+|-
+| '''nous''' || allons {{IPA|/alɔ̃/}}|| allâmes || allions || irons || allions || allassions || irions || allons
+|-
+| '''vous'''|| allez {{IPA|/ale/}} || allâtes || alliez || irez || alliez || allassiez || iriez || allez
+|-
+| '''ils''' || vont {{IPA|/vɔ̃/}} || allèrent || allaient || iront || aillent || allassent || iraient || 
+|}
+
+The non-finite forms are all based on ''all-'' {{IPA|/al/}}:
+* Infinitive: aller
+* Present participle: allant
+* Gerundive: en allant
+* Verbal adjective: allant(e)(s)
+* Past participle: allé(e)(s)
+
+Auxiliary verb: ''être''
+
+==Inflectional endings of the three verb groups==
+
+{| class="wikitable"
+
+! rowspan="3" colspan="1" | &nbsp;
+|-
+
+! style="text-align: center;" | '''1st group'''
+! style="text-align: center;" | '''2nd group'''
+! colspan="2" style="text-align: center;" | '''3rd group'''
+! style="text-align: center;" | &nbsp;
+! style="text-align: center;" | '''1st group'''
+! style="text-align: center;" | '''2nd group'''
+! colspan="2" style="text-align: center;" | '''3rd group'''
+|-
+! colspan="4" style="text-align: center;" | '''Indicatif ''(Présent)'''''
+! style="text-align: center;" | &nbsp;
+! colspan="4" style="text-align: center;" | '''Subjonctif ''(Présent)'''''
+|-
+| '''je''' || e<sup>1</sup> || is || s (x<sup>3</sup>) || e<sup>5</sup> || &nbsp; || e || isse || colspan="2" style="text-align: center;"  | e 
+|-
+| '''tu''' || es || is || s (x<sup>3</sup>) || es<sup>5</sup> || &nbsp; || es || isses || colspan="2" style="text-align: center;"  | es 
+|-
+| '''il''' || e || it || t (d<sup>4</sup>) || e<sup>5</sup> || &nbsp; || e || isse || colspan="2" style="text-align: center;"  | e 
+|-
+| '''nous''' || ons || issons || ons || ons || &nbsp; || ions || issions || colspan="2" style="text-align: center;"  | ions 
+|-
+| '''vous''' || ez || issez || ez || ez || &nbsp; || iez || issiez || colspan="2" style="text-align: center;"  | iez 
+|-
+| '''ils''' || ent || issent || ent (nt<sup>2</sup>) || ent || &nbsp; || ent || issent || colspan="2" style="text-align: center;"  | ent 
+|-
+| &nbsp; || colspan="9" style="text-align: center;"  | &nbsp; 
+|-
+
+! style="text-align: center;" | &nbsp;
+! colspan="4" style="text-align: center;" | '''Indicatif ''(Imparfait)'''''
+! style="text-align: center;" | &nbsp;
+! colspan="4" style="text-align: center;" | '''Subjonctif ''(Imparfait)'''''
+|-
+| '''je''' || ais || issais || colspan="2" style="text-align: center;"  | ais || &nbsp; || asse || isse<sup>6</sup> || isse<sup>6</sup> || usse<sup>6</sup> 
+|-
+| '''tu''' || ais || issais || colspan="2" style="text-align: center;"  | ais || &nbsp; || asses || isses || isses || usses 
+|-
+| '''il''' || ait || issait || colspan="2" style="text-align: center;"  | ait || &nbsp; || ât || ît || ît || ût 
+|-
+| '''nous''' || ions || issions || colspan="2" style="text-align: center;"  | ions || &nbsp; || assions || issions || issions || ussions 
+|-
+| '''vous''' || iez || issiez || colspan="2" style="text-align: center;"  | iez || &nbsp; || assiez || issiez || issiez || ussiez 
+|-
+| '''ils''' || aient || issaient || colspan="2" style="text-align: center;"  | aient || &nbsp; || assent || issent || issent || ussent 
+|-
+| &nbsp; || colspan="9" style="text-align: center;"  | &nbsp; 
+|-
+
+! style="text-align: center;" | &nbsp;
+! colspan="4" style="text-align: center;" | '''Indicatif ''(Passé simple)'''''
+! style="text-align: center;" | &nbsp;
+! colspan="4" style="text-align: center;" | '''Impératif ''(Présent)'''''
+|-
+| '''je''' || ai || is || is<sup>6</sup> || us<sup>6</sup> || &nbsp; || colspan="4" style="text-align: center;"  | &nbsp;
+|-
+| '''tu''' || as || is || is || us || &nbsp; || e || is || s || e<sup>5</sup> 
+|-
+| '''il''' || a || it || it || ut || &nbsp; || colspan="4" style="text-align: center;"  | &nbsp;
+|-
+| '''nous''' || âmes || îmes || îmes || ûmes || &nbsp; || ons || issons || ons || ons 
+|-
+| '''vous''' || âtes || îtes || îtes || ûtes || &nbsp; || ez || issez || ez || ez 
+|-
+| '''ils''' || èrent || irent || irent || urent || &nbsp; || colspan="4" style="text-align: center;"  | &nbsp;
+|-
+| &nbsp; || colspan="9" style="text-align: center;"  | &nbsp; 
+|-
+
+! style="text-align: center;" | &nbsp;
+! colspan="4" style="text-align: center;" | '''Indicatif ''(Futur simple)'''''
+! style="text-align: center;" | &nbsp;
+! colspan="4" style="text-align: center;" | '''Conditionnel ''(Présent)'''''
+|-
+| '''je''' || erai || irai || colspan="2" style="text-align: center;"  | rai || &nbsp; || erais || irais || colspan="2" style="text-align: center;"  | rais 
+|-
+| '''tu''' || eras || iras || colspan="2" style="text-align: center;"  | ras || &nbsp; || erais || irais || colspan="2" style="text-align: center;"  | rais 
+|-
+| '''il''' || era || ira || colspan="2" style="text-align: center;"  | ra || &nbsp; || erait || irait || colspan="2" style="text-align: center;"  | rait 
+|-
+| '''nous''' || erons || irons || colspan="2" style="text-align: center;"  | rons || &nbsp; || erions || irions || colspan="2" style="text-align: center;"  | rions 
+|-
+| '''vous''' || erez || irez || colspan="2" style="text-align: center;"  | rez || &nbsp; || eriez || iriez || colspan="2" style="text-align: center;"  | riez 
+|-
+| '''ils''' || eront || iront || colspan="2" style="text-align: center;"  | ront || &nbsp; || eraient || iraient || colspan="2" style="text-align: center;"  | raient 
+|}
+
+# In an interrogative sentence, the final ''e'' is written ''é'', and is pronounced as an open ''è'' {{IPA|[ɛ]}}. Additionally, the ''e'' in ''je'' becomes silent. For example: je marche {{IPA|[ʒə maʁʃ]}} (I walk), marché-je? {{IPA|[maʁʃɛːʒ]}} (do I walk?) 
+# The following verbs have the ending ''-ont'': ''ils sont ''(they are), ''ils ont ''(they have), ''ils font ''(they do), '' ils vont ''(they go).
+# only in ''je/tu peux'' (I/you can), ''je/tu veux'' (I/you want), and ''je/tu vaux'' (I am/you are 'worth').
+# Verbs in ''-dre'' have a final ''d'' for the 3rd singular person, except for those ending in ''-indre'' and ''-soudre'' which take a final ''t''.
+# The only verbs having this ending are: ''assaillir'' (assail), ''couvrir'' (cover), ''cueillir'' (pluck), ''défaillir'' (default), ''offrir'' (offer), ''ouvrir'' (open), ''souffrir'' (suffer), ''tressaillir'' (shiver), and in the imperative only, ''avoir'' (have), ''savoir'' (know), and ''vouloir'' (want).
+# Except for ''je vins'' (I came), ''je tins'' (I held), etc..., ''que je vinsse'' (that I come), ''que je tinsse'' (that I hold), etc...
+
+==References==
+{{Reflist}}
+*''Larousse de la conjugaison,'' 1980.
+*[http://www.french-verb-conjugation.org/2012/03/incliner-conjugation.html Sample french verb conjugation whole-translated in english for all tenses]
+
+<noinclude>{{French/Grammar}}</noinclude>

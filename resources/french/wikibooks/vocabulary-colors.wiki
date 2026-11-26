@@ -1,0 +1,38 @@
+<noinclude>{{French/Vocabulary/Basic/Header}}</noinclude>
+
+==Colors (Colours)==
+
+<div id='french-colors'>
+{| {{French/Table|Vocabulary|The Colors|les couleurs|audio=French Vocabulary - Colors.ogg|columns=5}}
+! French || IPA || English || French Example || English Example
+|-
+| blanc {{fr/sec|(m)}}<br />blanche {{fr/sec|(f)}} || {{fr/IPA|/blɑ̃/|audio=Fr-blanc.ogg}}<br />{{fr/IPA|/blɑ̃ʃ/}} || style='border-left: solid 5px white;' | white || Ce lait est blanc. || This milk is white.
+|-
+| gris {{fr/sec|(m)}}<br />grise {{fr/sec|(f)}} || {{fr/IPA|/ɡʁi/|audio=Fr-gris.ogg}}<br />{{fr/IPA|/ɡʁiz/}} || style='border-left: solid 5px gray;' | gray (grey) || Ces nuages d'orage sont gris. || These storm clouds are gray.
+|-
+| noir {{fr/sec|(m)}}<br />noire {{fr/sec|(f)}} || {{fr/IPA|/nwaʁ/|audio=Fr-Noir.oga}}<br />{{fr/IPA|/nwaʁ/}} || style='border-left: solid 5px black;' | black || Ce chat est noir.|| This cat is black.
+|-
+| rouge || {{fr/IPA|/ʁuʒ/|audio=Fr-rouge.ogg}} || style='border-left: solid 5px red;' | red || Le sang est rouge. || Blood is red.
+|-
+| orange || {{fr/IPA|/ɔ.ʁɑ̃ʒ/|audio=Fr-orange.ogg}} || style='border-left: solid 5px orange;' | orange || J'ai mangé une orange. || I ate an orange.
+|-
+| jaune || {{fr/IPA|/ʒon/|audio=Fr-jaune.ogg}} || style='border-left: solid 5px yellow;' | yellow || Le citron est un fruit jaune. || Lemon is a yellow fruit.
+|-
+| vert {{fr/sec|(m)}}<br />verte {{fr/sec|(f)}} || {{fr/IPA|[vɛːʁ]|audio=Fr-vert.ogg}}<br />{{fr/IPA|/vεʁt/}} || style='border-left: solid 5px green;' | green || La pelouse est verte || The lawn is green.
+|-
+| bleu {{fr/sec|(m)}}<br />bleue {{fr/sec|(f)}} || {{fr/IPA|/blø/|audio=Fr-bleu.ogg}}<br />{{fr/IPA|/blø/}} || style='border-left: solid 5px blue;' | blue || Le ciel est bleu. || The sky is blue.
+|-
+| indigo || {{fr/IPA|/ɛ̃diɡo/|audio=Fr-indigo.ogg}}<br />{{fr/IPA|/blø/}} || style='border-left: solid 5px #4b0082;' | indigo || L'indigo est la sixième couleur de l'arc-en-ciel. || Indigo is the sixth color of the rainbow.
+|-
+| violet {{fr/sec|(m)}}<br />violette {{fr/sec|(f)}} || {{fr/IPA|/vjɔ.lɛ/|audio=Fr-violet.ogg}}<br />{{fr/IPA|/vjɔˈlɛt/|audio=Fr-violette.ogg}} || style='border-left: solid 5px violet;' | violet(purple) || Les fleurs étaient violettes. || The flowers were violet.
+|-
+| marron || {{fr/IPA|/ma.ʁɔ̃/|audio=Fr-marron.ogg}} || style='border-left: solid 5px brown;' | brown || Il a une cravate marron. || He's got a brown tie.
+|-
+| brun {{fr/sec|(m)}}<br />brune {{fr/sec|(f)}} || {{fr/IPA|/bʁœ̃/|audio=Fr-brun.ogg}}<br />{{fr/IPA|/bʁyn/}} || style='border-left: solid 5px brown;' | brown {{fr/sec|(hair)}} || Elle a des cheveux bruns. || She has brown hair.
+|-
+| rose || {{fr/IPA|/ʁoz/|audio=Fr-rose.ogg}} || style='border-left: solid 5px #ff66cc;' | pink || Le cochon était rose. || The pig was pink
+|}</div>
+
+* All colors are adjectives.
+
+<noinclude>{{French/Vocabulary/Basic}}</noinclude>

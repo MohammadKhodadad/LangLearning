@@ -1,0 +1,554 @@
+{
+  "retrieved_at": "2026-11-26T18:41:01.919717+00:00",
+  "purpose": "Offline reference material for original lessons, not educator-reviewed course content.",
+  "lexique": {
+    "source_url": "https://www.lexique.org/databases/Lexique/Lexique415.zip",
+    "website": "https://www.lexique.org/",
+    "source_sha256": "4919964adc4e45ef17c93bdc816152bc8f0857e4c29654299b517e366fd93166",
+    "attribution": "Boris New, Christophe Pallier and the Lexique contributors",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Original TSV bytes recompressed; spreadsheet and macOS metadata omitted.",
+    "rows": 189863,
+    "unique_lemmas": 65166,
+    "path": "lexique-4.15.tsv.gz"
+  },
+  "dictionary": {
+    "source_url": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl.gz",
+    "website": "https://kaikki.org/dictionary/French/",
+    "source_sha256": "224fce45865bad43c4f43f11d0f6fc84e044ffda8407c549609639cfc7d38cc7",
+    "attribution": "English Wiktionary contributors; extracted by Tatu Ylonen's Wiktextract/Kaikki.org",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "copyright_policy": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+    "modifications": "Selected frequent lemmas and A2 seeds. Kept glosses, tags, forms, IPA and unreferenced usage examples marked as examples. Omitted quotations, audio, etymologies, categories, proper names and form-of-only senses except for explicit A2 seeds, whose base-word links are preserved.",
+    "path": "wiktionary-common-fr.jsonl.gz",
+    "entries": 4900,
+    "unique_words": 3932,
+    "verb_entries": 1026,
+    "examples": 4347,
+    "selection": "Top 4000 Lexique lemmas by lemma frequency plus locally authored A2 seed words; not official CEFR labels.",
+    "seed_words": 243,
+    "missing_seed_words": []
+  },
+  "wikibooks": [
+    {
+      "title": "French/Grammar/Adjectives",
+      "revision_id": 4473351,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Adjectives",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4473351",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-adjectives.wiki"
+    },
+    {
+      "title": "French/Grammar/Adverbs",
+      "revision_id": 3746383,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Adverbs",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3746383",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-adverbs.wiki"
+    },
+    {
+      "title": "French/Grammar/Articles",
+      "revision_id": 3793569,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Articles",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3793569",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-articles.wiki"
+    },
+    {
+      "title": "French/Grammar/Moods/Imperative",
+      "revision_id": 3234663,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Moods/Imperative",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3234663",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-moods-imperative.wiki"
+    },
+    {
+      "title": "French/Grammar/Moods/Subjunctive",
+      "revision_id": 3234664,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Moods/Subjunctive",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3234664",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-moods-subjunctive.wiki"
+    },
+    {
+      "title": "French/Grammar/Nouns",
+      "revision_id": 3995604,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Nouns",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3995604",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-nouns.wiki"
+    },
+    {
+      "title": "French/Grammar/Prepositions",
+      "revision_id": 4367409,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Prepositions",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4367409",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-prepositions.wiki"
+    },
+    {
+      "title": "French/Grammar/Pronouns",
+      "revision_id": 3644202,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Pronouns",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3644202",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-pronouns.wiki"
+    },
+    {
+      "title": "French/Grammar/Sentences",
+      "revision_id": 4052626,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Sentences",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4052626",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-sentences.wiki"
+    },
+    {
+      "title": "French/Grammar/Tenses/Future",
+      "revision_id": 4320763,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Tenses/Future",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4320763",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-tenses-future.wiki"
+    },
+    {
+      "title": "French/Grammar/Tenses/Future anterior",
+      "revision_id": 2235858,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Tenses/Future%20anterior",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=2235858",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-tenses-future-anterior.wiki"
+    },
+    {
+      "title": "French/Grammar/Tenses/Imperfect",
+      "revision_id": 3234670,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Tenses/Imperfect",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3234670",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-tenses-imperfect.wiki"
+    },
+    {
+      "title": "French/Grammar/Tenses/Near future",
+      "revision_id": 2443808,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Tenses/Near%20future",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=2443808",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-tenses-near-future.wiki"
+    },
+    {
+      "title": "French/Grammar/Tenses/Pluperfect of the indicative",
+      "revision_id": 1978561,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Tenses/Pluperfect%20of%20the%20indicative",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=1978561",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-tenses-pluperfect-of-the-indicative.wiki"
+    },
+    {
+      "title": "French/Grammar/Tenses/Present conditional",
+      "revision_id": 3367264,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Tenses/Present%20conditional",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3367264",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-tenses-present-conditional.wiki"
+    },
+    {
+      "title": "French/Grammar/Tenses/Present indicative",
+      "revision_id": 3795128,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Tenses/Present%20indicative",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3795128",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-tenses-present-indicative.wiki"
+    },
+    {
+      "title": "French/Grammar/Tenses/Present perfect",
+      "revision_id": 3663895,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Tenses/Present%20perfect",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3663895",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-tenses-present-perfect.wiki"
+    },
+    {
+      "title": "French/Grammar/Tenses/Recent past",
+      "revision_id": 4052623,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Tenses/Recent%20past",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4052623",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-tenses-recent-past.wiki"
+    },
+    {
+      "title": "French/Grammar/Verbs",
+      "revision_id": 4052624,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Verbs",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4052624",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-verbs.wiki"
+    },
+    {
+      "title": "French/Grammar/Verbs/Auxiliary",
+      "revision_id": 3673052,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Verbs/Auxiliary",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3673052",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-verbs-auxiliary.wiki"
+    },
+    {
+      "title": "French/Grammar/Verbs/Conjugations",
+      "revision_id": 4447274,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Verbs/Conjugations",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4447274",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-verbs-conjugations.wiki"
+    },
+    {
+      "title": "French/Grammar/Verbs/Past participle",
+      "revision_id": 3492620,
+      "source_url": "https://en.wikibooks.org/wiki/French/Grammar/Verbs/Past%20participle",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3492620",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/grammar-verbs-past-participle.wiki"
+    },
+    {
+      "title": "French/Vocabulary/Animals",
+      "revision_id": 4600465,
+      "source_url": "https://en.wikibooks.org/wiki/French/Vocabulary/Animals",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4600465",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/vocabulary-animals.wiki"
+    },
+    {
+      "title": "French/Vocabulary/Colors",
+      "revision_id": 3653759,
+      "source_url": "https://en.wikibooks.org/wiki/French/Vocabulary/Colors",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3653759",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/vocabulary-colors.wiki"
+    },
+    {
+      "title": "French/Vocabulary/Countries",
+      "revision_id": 3256212,
+      "source_url": "https://en.wikibooks.org/wiki/French/Vocabulary/Countries",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3256212",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/vocabulary-countries.wiki"
+    },
+    {
+      "title": "French/Vocabulary/Dates, time, and numbers",
+      "revision_id": 4647351,
+      "source_url": "https://en.wikibooks.org/wiki/French/Vocabulary/Dates%2C%20time%2C%20and%20numbers",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4647351",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/vocabulary-dates,-time,-and-numbers.wiki"
+    },
+    {
+      "title": "French/Vocabulary/Drink",
+      "revision_id": 4583806,
+      "source_url": "https://en.wikibooks.org/wiki/French/Vocabulary/Drink",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4583806",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/vocabulary-drink.wiki"
+    },
+    {
+      "title": "French/Vocabulary/Family",
+      "revision_id": 3813246,
+      "source_url": "https://en.wikibooks.org/wiki/French/Vocabulary/Family",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3813246",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/vocabulary-family.wiki"
+    },
+    {
+      "title": "French/Vocabulary/Food",
+      "revision_id": 3813245,
+      "source_url": "https://en.wikibooks.org/wiki/French/Vocabulary/Food",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=3813245",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/vocabulary-food.wiki"
+    },
+    {
+      "title": "French/Vocabulary/Fruit",
+      "revision_id": 4440440,
+      "source_url": "https://en.wikibooks.org/wiki/French/Vocabulary/Fruit",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4440440",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/vocabulary-fruit.wiki"
+    },
+    {
+      "title": "French/Vocabulary/Hotels",
+      "revision_id": 4621154,
+      "source_url": "https://en.wikibooks.org/wiki/French/Vocabulary/Hotels",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4621154",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/vocabulary-hotels.wiki"
+    },
+    {
+      "title": "French/Vocabulary/Phrases",
+      "revision_id": 4052653,
+      "source_url": "https://en.wikibooks.org/wiki/French/Vocabulary/Phrases",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4052653",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/vocabulary-phrases.wiki"
+    },
+    {
+      "title": "French/Vocabulary/Vegetables",
+      "revision_id": 4297945,
+      "source_url": "https://en.wikibooks.org/wiki/French/Vocabulary/Vegetables",
+      "revision_url": "https://en.wikibooks.org/w/index.php?oldid=4297945",
+      "attribution": "Wikibooks contributors; authors available in the linked page history",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "UTF-8 wikitext snapshot; no media downloaded and no template expansion.",
+      "path": "wikibooks/vocabulary-vegetables.wiki"
+    }
+  ],
+  "editorial_seed_sha256": "b1f5327508cb06e88e0a8b60962bba3ffa0af06af337b42455d2e9d6bb87cabe",
+  "files": {
+    "lexique-4.15.tsv.gz": {
+      "sha256": "a9ec5077aa433b871ffea38a3c19fbf5fd25ef81abb25ae0a152d0a6fa93257a",
+      "bytes": 7085196
+    },
+    "lexique-documentation.pdf": {
+      "sha256": "7117da82d36953f06de5343cb75543fa5c6626fc3d872f177a37a9c18dffa1aa",
+      "bytes": 678050
+    },
+    "lexique-upstream-readme.txt": {
+      "sha256": "6bef3a287ec02eeda9615ab9a5cfb6a32c9b781391064b3b9d2521c672628fa7",
+      "bytes": 3038
+    },
+    "LICENSE-CC-BY-SA-4.0.txt": {
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+      "bytes": 20138
+    },
+    "wikibooks/grammar-adjectives.wiki": {
+      "sha256": "28a1ad04813a6d13495444df6c2d4a7fd0465aef0481fbbf99fa7a32f713eb0c",
+      "bytes": 7783
+    },
+    "wikibooks/grammar-adverbs.wiki": {
+      "sha256": "346058c9ef10c82c0a8024e0c733b01819f9eb389fa1b86be09f8eeeabfb33e5",
+      "bytes": 9959
+    },
+    "wikibooks/grammar-articles.wiki": {
+      "sha256": "8f6872f568d88b49a93710f0ebfaf9c8d154c76cb5629beff7f4ba13908de58f",
+      "bytes": 5689
+    },
+    "wikibooks/grammar-moods-imperative.wiki": {
+      "sha256": "57d10f31090de98355477148d9fd55dc8bdd25f87ac6af5e20be15889420f4d1",
+      "bytes": 393
+    },
+    "wikibooks/grammar-moods-subjunctive.wiki": {
+      "sha256": "285c4c0a2d758101aadb4184e07fb66e016059a54b238b9985b9193e7482b883",
+      "bytes": 837
+    },
+    "wikibooks/grammar-nouns.wiki": {
+      "sha256": "8a9c7573cdc7e200d8baf66ca5e1f14814861ef4020af7d1d57c656577ffb260",
+      "bytes": 3507
+    },
+    "wikibooks/grammar-prepositions.wiki": {
+      "sha256": "ae4bde38b2bd90b09c347a4c088b875a15c85411273e3d4b0724e3dd475c2281",
+      "bytes": 6953
+    },
+    "wikibooks/grammar-pronouns.wiki": {
+      "sha256": "29d3c20f638f8cb45a5351835a32c08a2da0a73e217f493ad755120435cd29e6",
+      "bytes": 15751
+    },
+    "wikibooks/grammar-sentences.wiki": {
+      "sha256": "e5b42163a2bc38cf0c5d29ec83c5ee46a86eb32a1105d7ddb7ebc5f9881c59a4",
+      "bytes": 6359
+    },
+    "wikibooks/grammar-tenses-future-anterior.wiki": {
+      "sha256": "9b7cb352a089b6610c49401128741c68cd204773922f46b62fe1c16febc8d25e",
+      "bytes": 780
+    },
+    "wikibooks/grammar-tenses-future.wiki": {
+      "sha256": "cf405b46f5c0feddb45d6fa411d1d4ffd11e1eef423e443d8519618f4ac79b01",
+      "bytes": 2333
+    },
+    "wikibooks/grammar-tenses-imperfect.wiki": {
+      "sha256": "47dfe448abc80311535d5ca805f46da6ed28f7db42c42ee185a36a95098288d3",
+      "bytes": 3259
+    },
+    "wikibooks/grammar-tenses-near-future.wiki": {
+      "sha256": "8ea54f85c2996eca8bbbc590f83de4e4f95b36794dd8836202c86211e0a5e67e",
+      "bytes": 696
+    },
+    "wikibooks/grammar-tenses-pluperfect-of-the-indicative.wiki": {
+      "sha256": "5635822dbca2de1d9289cbed5c13d2dc8108ec9318cbf8a09b7c5c2b8349fe1d",
+      "bytes": 1226
+    },
+    "wikibooks/grammar-tenses-present-conditional.wiki": {
+      "sha256": "d8193d76a958704b3312f525f3edd6662300b97248b6e8a8678cb1d8d69f0c58",
+      "bytes": 2301
+    },
+    "wikibooks/grammar-tenses-present-indicative.wiki": {
+      "sha256": "2c7ac767fcb6cca13fb99619fecc5d40c87c7b014feba719e528360738f82380",
+      "bytes": 9973
+    },
+    "wikibooks/grammar-tenses-present-perfect.wiki": {
+      "sha256": "c5d569e06c24e0aeb29830515ecb00ec83cd4c6e2234a9805878373fbb16f9e7",
+      "bytes": 11138
+    },
+    "wikibooks/grammar-tenses-recent-past.wiki": {
+      "sha256": "4373d369d4810e7efa1ca76a40a6a0674e85baeabd4f2066d0e31a58197484da",
+      "bytes": 613
+    },
+    "wikibooks/grammar-verbs-auxiliary.wiki": {
+      "sha256": "1ab360d2a9d1055db6567364cf00c373f2277a6d716879d56338b6b9a77f619c",
+      "bytes": 1047
+    },
+    "wikibooks/grammar-verbs-conjugations.wiki": {
+      "sha256": "82a667febeef79285e4cf8856866bb6b04f8aa8fadb75bc09cc7a50a9afc3f7d",
+      "bytes": 51382
+    },
+    "wikibooks/grammar-verbs-past-participle.wiki": {
+      "sha256": "d976dc868309b74aac22daeb1ee8fc7a9c2cf5eaecbed58bd5c2b9a2f87b6c09",
+      "bytes": 2526
+    },
+    "wikibooks/grammar-verbs.wiki": {
+      "sha256": "242dc0363fd101895ff9b8e25b145dbbdd13c8e5f4d37cad85c609010d4940b8",
+      "bytes": 7255
+    },
+    "wikibooks/vocabulary-animals.wiki": {
+      "sha256": "3a27d936fc9d981ada050f0e1f89e78a484b3128544b49cc9264511e3fc69a81",
+      "bytes": 4644
+    },
+    "wikibooks/vocabulary-colors.wiki": {
+      "sha256": "70bd0b9cba5ba1b235d83cf388544b07ae6c635de7516796b4d183d01dd6603d",
+      "bytes": 2937
+    },
+    "wikibooks/vocabulary-countries.wiki": {
+      "sha256": "da6201b331295c3d7b3d6ddce4b59655efc21cd15579b0af1ba44e4bdb1ba888",
+      "bytes": 5263
+    },
+    "wikibooks/vocabulary-dates,-time,-and-numbers.wiki": {
+      "sha256": "d41e3f1e02404ab565a02ab1fa1f470c6716c1ef3c0d10387330bf154c984a99",
+      "bytes": 8760
+    },
+    "wikibooks/vocabulary-drink.wiki": {
+      "sha256": "2c5415bb60ba9db954014ac34097bf3c1479a40d89aa47bda85122c3d6678283",
+      "bytes": 1120
+    },
+    "wikibooks/vocabulary-family.wiki": {
+      "sha256": "9b6f2ffac02e154526651bed939246e917cd3ac66c09e8d47181c0003c18ccba",
+      "bytes": 3875
+    },
+    "wikibooks/vocabulary-food.wiki": {
+      "sha256": "8a0c37efe6c756824b0376a7952e910b2ee5fbdb0f34a6d810377ff99e419b6a",
+      "bytes": 1156
+    },
+    "wikibooks/vocabulary-fruit.wiki": {
+      "sha256": "eaa9e17bef772620b5ea8a99d468f4248cf1962078adce6e665f3d7427073a7c",
+      "bytes": 3980
+    },
+    "wikibooks/vocabulary-hotels.wiki": {
+      "sha256": "06299ab01b5f583a21bbb5c01d3712e554c8551081ec013eca9a3ec2bd993659",
+      "bytes": 8098
+    },
+    "wikibooks/vocabulary-phrases.wiki": {
+      "sha256": "a8f676d095395a05be6e21304ee99a282dae368a7b1546f0579d1927f3ce4aed",
+      "bytes": 6980
+    },
+    "wikibooks/vocabulary-vegetables.wiki": {
+      "sha256": "686ea0aaa90f52cd32143c49d3bc8fd2c180caed8749a219b64219b3f00f3635",
+      "bytes": 1117
+    },
+    "wiktionary-common-fr.jsonl.gz": {
+      "sha256": "523e7ebbbfec2cfddce1d9116a9e93f893f23f3ea7170a51fbcd45c51ca50553",
+      "bytes": 867859
+    }
+  }
+}

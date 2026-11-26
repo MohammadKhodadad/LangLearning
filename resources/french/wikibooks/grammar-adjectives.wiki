@@ -1,0 +1,272 @@
+<noinclude>{{French Grammar Header}}</noinclude>
+
+Just like articles, French adjectives also have to match the nouns that they modify in gender and plurality.
+
+==Regular formation==
+===Spelling===
+Most adjective changes occur in the following manner:
+*Feminine: add an -e to the masculine form
+**un garçon intéressant --> une fille intéressant'''e'''
+**un ami amusant --> une amie amusant'''e'''
+**un camion lent --> une voiture lent'''e'''
+*Plural: add an -s to the singular form
+**un garçon intéressant --> des garçons intéressant'''s'''
+**une fille intéressante --> des filles intéressante'''s'''
+
+===Pronunciation===
+Generally, the final consonant is pronounced only when it comes before an -e. Most adjectives, such as those above, are affected by this rule.
+*Masculine Pronunciation: ''intéressan'', ''amusan'', ''len''
+*Feminine Pronunciation: ''intéressan'''t''''', ''amusan'''t''''', ''len'''t'''''
+
+==Irregular formation==
+===Irregular plural formation===
+{| class="wikitable"
+! colspan="4" |  
+! colspan="3" | Examples
+!  
+|- 
+! 
+! M Sing.
+! -->
+! M. Pl.
+! Masc. Singular
+! -->
+! Masc. Plural
+! Notes
+|-
+! rowspan = 2 | No change
+| -s
+| rowspan = 2 | 
+| -s
+| un plafond bas <br> un gros porc
+| rowspan = 2 | 
+| des plafonds bas <br> des gros porcs
+|-
+| -x
+| -x
+| un homme généreux <br> un garçon furieux
+| des hommes généreux <br> des garçons furieux
+|-
+! rowspan = 2 | Add x
+| -eau
+| rowspan = 2 |
+| -eaux
+| un nouveau jeu
+| rowspan = 2|
+| des nouveaux jeux
+| 
+|-
+| -al|| -aux|| un vent hivernal || des vents hivernaux || '''Exceptions:''' fatal (fatals), <br>final (finals) & naval (navals)
+|-
+|}
+
+===Irregular feminine formation===
+
+{| class="wikitable"
+! colspan="4" | 
+! colspan="3" | Examples
+!  
+|-
+!  
+! Masc. 
+! -->
+! Fem.  
+! Masculine
+! -->
+! Feminine
+! Notes
+|-
+! No change
+| -e 
+| rowspan = 15 |
+| -e 
+| colspan="3" | égoïste, populaire, sociable, timide, <br> énergique, dynamique, sympathique
+| * When the masc. form ends in an -e, there is no change. <br> * The final consonant is pronounced on the masc. form.
+|-
+! rowspan=6| Final <br>Consonant<br> Doubled
+| -el
+| -elle
+| cruel 
+| rowspan= 14 | 
+| cruelle
+| rowspan = 6 | When an adjective has one of these endings, the ending of<br> the feminine form is doubled. There is no change of <br> pronunciation when changing from -el to -elle. <br> -il is pronounced "ee" (as in keen), while -ille is similar, with a final y<sup>uh</sup> (pronounced like "ee" in keen with a "yuh" on the end: IPA /ij/).<br> -on is pronounced ''oh<sup>(n)</sup>'' and -onne is pronounced ''ohn''.<br> -en is pronounced ''a<sup>(n)</sup>'' and -enne is pronounced ''ehn''. <br> -os is pronounced ''oh'' and -osse is pronounced ''ohs''. <br> -as is pronounced ''ah'' and -asse is pronounced ''ahs''.
+|- 
+| -il
+| -ille
+| gentil
+| gentille
+|-
+| -on
+| -onne
+| bon <br> breton
+| bonne <br> bretonne
+|-
+| -en
+| -enne
+| ancien <br> parisien
+| ancienne <br> parisienne
+|-
+| -os
+| -osse
+| gros
+| grosse
+|-
+| -as
+| -asse
+| bas
+| basse
+|-
+! -c <br> change
+| -c
+| -che
+| blanc <br> franc
+| blanche <br> franche
+| 
+|-
+! -eur <br> change
+| -eur
+| -euse
+| accrocheur <br> prometteur
+| accrocheuse <br> prometteuse
+| 
+|-
+! -eux <br> change
+| -eux
+| -euse
+| furieux <br> généreux
+| furieuse <br> généreuse
+| -eux is pronounced ''ew'' (like dew) and -euse is pronounced ''ews''.
+|-
+! -g <br> change
+| -g
+| -gue
+| long <br> 
+| longue <br> 
+| 
+|-
+! -if <br> change
+| -if
+| -ive
+| sportif <br> actif
+| sportive <br> active
+|  
+|-
+! er <br> change
+| -er
+| -ère
+| étranger <br> cher
+| étrangère <br> chère
+| -er is pronounced ''ay'' and -ère is pronounced ''ehr'', though exceptions such as "cher" exist in which both forms are pronounced with ''ehr''.
+|-
+! -et <br> change
+| -et
+| -ète
+| inquiet <br> complet
+| inquiète <br> complète
+| -et is pronounced ''ay'' and -ète is pronounced ''eht''.
+|-
+! -ou <br> change
+| -ou / -ol
+| -olle
+| fou, fol <br> mou, mol
+| folle <br> molle
+| -ol forms occur before a vowel or mute h.
+|}
+
+==Special rules==
+===Adjectives that precede nouns===
+====List====
+Adjectives that are used frequently before nouns. These are: 
+*affreux (affreuse)
+*autre
+*beau (belle)
+*bon(ne) +
+*court(e) +
+*dernier (dernière) +
+*gentil (gentille)
+*grand(e) +
+*gros(se) +
+*haut(e)
+*jeune +
+*joli(e)
+*large
+*long(ue)
+*mauvais(e)
+*méchant(e) +
+*meilleur(e)
+*nouveau (nouvelle)
+*pauvre
+*petit(e)
+*vieux (vieille)
+*vilain(e)
++ sometimes placed after a noun, and may change in meaning
+
+When these adjectives appear before an indefinite plural noun, they will change the article associated with it:<ref>{{Citation |last=Price |first=Glanville |title=A Comprehensive French Grammar |edition=6 |year=2008 |publisher=Blackwell |isbn=978-1-4051-5385-0 |page=35}}</ref>
+* <u>des</u> garçons courageux / <u>de</u> beaux garçons
+
+====Changes in meaning====
+When "grand" goes before a noun, it means "great". However, when it goes after the noun, it means "tall".
+
+Likewise, when "pauvre" goes before a noun, it means "unfortunate". When it comes after the noun, it means financially "poor".
+
+This rule works most of the time, but be careful, "pauvre" can mean "financially poor" even when used before the nouns.
+
+===Beau, nouveau, and vieux===
+These three adjectives behave differently when placed before a singular masculine noun starting with a vowel or silent h:
+{| class="wikitable"
+! 
+! Masc. Sing. Cons.
+! Masc. Sing Vowel
+! Masc. Plural
+! Fem. Sing. (all)
+! Fem. Plural
+|-
+! Beau
+| un beau garçon||un bel individu||de beaux garçons||une belle fillette||de belles fillettes
+|-
+! Nouveau
+| un nouveau camion||un nouvel ordre||de nouveaux ordres||une nouvelle idée||de nouvelles idées
+|-
+! Vieux
+| un vieux camion||un vieil ordre||de vieux camions||une vieille idée||de vieilles idées
+|}
+
+==Possessive adjectives==
+
+A possessive adjective tells us ''who'' owns/possesses something. So, you might say, "my house", "their family" or "his dogs". The same is done in French. However unlike English, in French we use different possessive adjectives dependent not only the person who owns the object (my car vs your car etc.) but also dependent on the '''gender''' and '''number'''. E.g. If I only have one dog, I would say, "mon chien" but if I have lots of dogs, I would say, "mes chiens".
+
+Furthermore in English, we say "her car" when the owner of the car is a woman and "his car" when the owner is a man. In French, they say "sa voiture" even if the owner is a male. It is not the owner who determines the gender of the possessive adjective but the object owned.
+The following possessive adjectives are in the order of: masculine object, feminine object, plural (several of the object).
+
+First person singular - mon, ma, mes<br>
+Second person singular (informal) - ton, ta, tes<br>
+Third person singular - son, sa, ses<br>
+
+First person plural - notre, notre, nos<br>
+Second person plural (and polite form) - votre, votre, vos<br>
+Third person plural - leur, leur, leurs<br>
+
+Note: Exception. When a feminine noun starts with a vowel or silent 'h', you should utilize "Mon" instead of "Ma". 
+Example: 
+ Mon ami = ok 
+ Ma amie = error! 
+ Mon amie = ok.
+
+== Demonstrative adjectives ==
+
+Demonstrative adjectives identifies a specific object relative to the speaker. In English, demonstrative adjectives are words like, "this" and "these".
+
+There are four adjectives that demonstrate a specific object in French:
+
+* '''Ce''' garçon (masculine) - ''this/that'' boy
+* '''Cet''' ami (masculine before vowel or silent h) - ''this/that'' friend
+* '''Cette''' fille (feminine) - ''this/that'' girl
+* '''Ces''' enfants (plural) - ''these/those'' children
+
+==References==
+{{reflist}}
+
+<noinclude>{{French Grammar Footer}}</noinclude>
+
+[[es:Francés/Gramática/El adjetivo]]
+[[ja:フランス語/文法/形容詞]]

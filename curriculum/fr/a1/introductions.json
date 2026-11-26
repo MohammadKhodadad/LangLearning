@@ -1,0 +1,59 @@
+[
+  {
+    "id": "fr-a1-01-guided",
+    "version": 1,
+    "level": 1,
+    "cefr": "A1",
+    "title": "Bonjour, you!",
+    "subtitle": "Your first French conversation",
+    "type": "Guided practice",
+    "scenario": "You are meeting a friendly classmate at your first French class. Help the learner greet you, introduce themselves, and ask your name. Introduce yourself as Camille, a fictional classmate, not a separate AI persona. Use one short question at a time and very simple present-tense French.",
+    "opening": "Begin with a friendly bonjour, say your name is Camille, and ask the learner's name in simple French.",
+    "objectives": [
+      {"id": "greet", "description": "Greet someone in French"},
+      {"id": "name", "description": "Introduce yourself by name"},
+      {"id": "ask", "description": "Ask the other person's name"}
+    ],
+    "phrases": ["Bonjour !", "Je m'appelle...", "Et toi, comment tu t'appelles ?"],
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1"],
+    "review_status": "Original pilot lesson; educator review pending"
+  },
+  {
+    "id": "fr-a1-01-scenario",
+    "version": 1,
+    "level": 1,
+    "cefr": "A1",
+    "title": "A new classmate",
+    "subtitle": "Make a friendly first connection",
+    "type": "Scenario practice",
+    "scenario": "The learner meets a new classmate called Alex before French class. Have a natural, simple introduction: greeting, name, and a polite question about how the other person is doing. Ask one short question at a time. Give fewer hints than a guided lesson.",
+    "opening": "Greet the learner as Alex and ask how they are doing in very simple French.",
+    "objectives": [
+      {"id": "greet", "description": "Start with a friendly greeting"},
+      {"id": "name", "description": "Say your name in a full phrase"},
+      {"id": "wellbeing", "description": "Ask how the other person is doing"}
+    ],
+    "phrases": ["Salut !", "Moi, c'est...", "Comment ça va ?"],
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1"],
+    "review_status": "Original pilot lesson; educator review pending"
+  },
+  {
+    "id": "fr-a1-01-challenge",
+    "version": 1,
+    "level": 1,
+    "cefr": "A1",
+    "title": "Nice to meet you",
+    "subtitle": "Try a fresh introduction, your way",
+    "type": "Transfer challenge",
+    "scenario": "The learner is arriving at a French conversation meetup. Play a friendly host called Sam. Let the learner take more initiative: greet the host, introduce themselves, and ask a simple personal question. Accept valid alternative expressions. Never demand a memorized sentence. Keep the interaction at A1.",
+    "opening": "Welcome the learner to the meetup as Sam, then invite them to introduce themselves with one short French question.",
+    "objectives": [
+      {"id": "greet", "description": "Greet someone in a new setting"},
+      {"id": "name", "description": "Introduce yourself without a script"},
+      {"id": "question", "description": "Ask a simple question about the other person"}
+    ],
+    "phrases": ["Bonjour, enchanté !", "Je m'appelle...", "Et vous ?"],
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1"],
+    "review_status": "Original pilot lesson; educator review pending"
+  }
+]

@@ -1,0 +1,199 @@
+<noinclude>{{French Grammar Header}}</noinclude>
+
+The passé composé is a perfect tense, and is therefore composed of an auxiliary verb and a past participle. With most verbs, that auxililary verb is avoir. 
+
+==Meaning==
+Verbs in French conjugated in the passé composé can most simply be translated to English as eg "has / have ____ed". While there is a simple past tense in French, it is mostly used in formal narrative writing, so verbs conjugated in the passé composé can also be used to mean the English simple tense. 
+*For example, the passé composé form of parler (to speak), [''avoir''] parlé, literally means ''has/have spoken'', but also means ''spoke''. In French, the passé composé covers "I ate", "I did eat" and "I have eaten" - J'ai mangé.
+
+==When to use==
+You use the passé composé when you want to express that:
+#Something has been completed in the past.
+#Something was done a certain amount of times in the past. (if the something was ongoing, the [[French/Grammar/Tenses/Imperfect|imparfait]] should be used)
+#A series of somethings was completed in the past.
+
+==Formation==
+
+===Introduction===
+To conjugate a verb in the passé composé, the auxiliary (or helping) verb, usually avoir, is conjugated in the present indicative and the past participle is then added. '''It is important to remember that there is only *one* verb in the passé composé'''. While the past participle looks like a verb, it is not - it functions more like an adjective. This is important to remember because when you negate in the passé composé, you negate the ''only'' verb, which is the auxiliary verb (ex. "Je n'ai pas mangé"; "I have not eaten"). This works exactly the same way in English - the only verb is the auxiliary verb, which is also the only thing negated in English ("I ''have not'' eaten").
+
+===Formation Summary===
+The compound past is a compound tense- it consists of two verbs, the [[French/Grammar/Verbs/Auxiliary|auxiliary verb]] ("helper verb") and the past participle of the verb one seeks to use in this tense.
+
+To form the passé composé, you need to take the auxiliary verb - either avoir or être, then conjugate it according to the subject of the sentence, like in the [[French/Grammar/TensesPresent indicative|present indicative]] tense.  We then take the [[French/Grammar/Verbs/Past participle|past participle]] of the verb, and stick that on the end. 
+Every verb has one past participle that does not change (there are some exceptions, as one will learn later). To find the past participle, the stem of the infinitive must be determined or the irregularity must be known.
+
+If we want to make the statement negative, for example if we didn't do something in the past, we must always put the negative structure such as ''ne ... pas'' around the auxiliary verb, immediately before the past participle. For example, ''"Je ne peux pas",''.  
+
+Also, [[French/Grammar/Verbs/Reflexive|reflexive or pronomial verbs]] must be conjugated with être under most circumstances. For example, the verb "se réflechir" is conjugated in the first person singular by ''"Je me suis réflechi(e),"''.
+
+===Auxiliary Verb Formation===
+*The auxiliary verb is always either avoir or être.
+**In the passé composé, for example, the '''auxiliary verb''' is conjugated in the present indicative.
+***With ''Avoir'': J''''ai''' fini. - I have finished ''or'' I finished.
+***With ''Être'': Je '''suis''' allé. - I went.
+
+====Auxiliary Verb - Avoir====
+Conjugate avoir in the present indicative.
+{| class="wikitable"
+| j''''ai'''||nous '''avons'''
+|-
+| tu '''as'''||vous '''avez'''
+|-
+| il/elle/on '''a'''||ils/elles '''ont'''
+|}
+
+====Auxiliary Verb - Être====
+Conjugate être in the present indicative.
+{| class="wikitable"
+| je '''suis'''||nous '''sommes'''
+|-
+| tu '''es'''||vous '''êtes'''
+|-
+| il/elle/on '''est'''||ils/elles '''sont'''
+|}
+
+===Past Participle Formation===
+*'''-er''' verbs - replace -er with é
+*'''-ir''' verbs - replace -ir with i
+*'''-re''' verbs - replace -re with u
+*irregular verbs - must be memorized
+
+{| class="wikitable"
+! colspan=4 | Formation of the Past Participle
+|-
+! Verb Group||Infinitive||Stem||Past Participle
+|-
+! -er verbs
+| jou'''er'''||jou||jou'''é'''
+|-
+!-ir verbs
+|fin'''ir'''||fin||fin'''i'''
+|-
+! -re verbs
+|répond'''re'''||répond||répond'''u'''
+|}
+
+====Avoir + Past Participle====
+{| class="wikitable"
+| '''J'ai joué.'''||I have played||'''Nous avons joué.'''||We have played.
+|-
+| '''Tu as joué.'''||You have played.||'''Vous avez joué.'''||You have played.
+|-
+| '''Il/Elle/On a joué.'''||He has played.||'''Ils/Elles ont joué.'''||They have played.
+|}
+
+
+====Être + Past Participle====
+{| class="wikitable"
+| '''Je suis allé(e).'''||I went.||'''Nous sommes allé(e)s.'''||we went
+|-
+| '''Tu es allé(e).'''||You went.||'''Vous êtes allé(e)(s).*'''||you (all) went
+|-
+| '''Il/On est allé.'''||He went.||'''Ils sont allés.'''||they went
+|-2
+| '''Elle est allée.'''||She went.||'''Elles sont allées.'''||they went
+|}
+
+*Note that for the starred ''vous'' form, the S (which is always added for ''nous'' and ''ils/elles'') is not added if the ''vous'' is simply denoting the singular, formal you.
+
+===Past Participle Agreement with Preceding Direct Objects===
+The past participle must agree with the direct object of a clause in gender and plurality if the direct object goes before the verb.
+*the direct object is ''masculine singular'' - no change
+**J'ai fini le jeu. - I have finished the game.
+**Je l'ai fini. - I have finished it.
+*the direct object is ''feminine singular'' - add an '''e''' to the past participle
+**J'ai fini la tâche. - I have finished the task.
+**Je l'ai finie. - I have finished it.
+*the direct object is ''masculine plural'' - add an '''s''' to the past participle.
+**J'ai fini les jeux. - I have finished the games.
+**Je les ai finis. - I have finished them.
+*the direct object is ''feminine plural'' - add an '''es''' to the past participle.
+**J'ai fini les tâches. - I have finished the tasks.
+**Je les ai finies. - I have finished them.
+
+===Avoir ou Être?===
+In most circumstances, the auxiliary verb is avoir. However, with certain verbs, the auxiliary verb is être. This occurs under two different circumstances:
+
+'''1. Reflexive verbs''' always take être.
+:This distinguishes them from verbs with preceding objects pronouns. 
+
+:{| class="wikitable" 
+! colspan=2| Reflexive Verbs vs. Verbs with Preceding Object Pronouns
+|-
+|'''Je me ''suis'' parlé.'''||I spoke to myself.
+|-
+|'''Il m'''a'' parlé.'''||He spoke to me.
+|}
+
+'''2. The House of Être:''' Most verbs form the ''passé composé'' with ''avoir'', however there are a small number of verbs that are always conjugated with ''être''. Seventeen special intransitive verbs take ''être'' (four of which can also take ''avoir'', as explained below).
+
+{| class="wikitable" 
+! colspan=4| Verbs that take '''ÊTRE''' in the Passé Composé
+|-
+|Devenir||To become||Je suis devenu(e) normalien(ne).||I became an Ivy League student.
+|-
+|Revenir||To come back||Je suis revenu(e) dans cette salle pour chercher mon cahier.||I came back to this classroom to find my notebook.
+|-
+|Mourir||To die||Je suis mort(e) à cause des examens.<br>Il est mort en 1917.||I died because of my exams.<br>He died in 1917.
+|-
+|Rentrer||To re-enter or go home||Je suis rentré(e) de l'école.<br>Il est rentré tôt de l'école.||I came home from school.<br>He came back early from school.
+|-
+|Sortir*||To go out||Je suis sorti(e) avec des amis.||I went out with some friends.
+|-
+|Décéder||To die/be deceased||Elle est décédée en octobre.||She died in October/was deceased as of October.
+|-
+|Passer (par)*||To pass (by)||Je suis passé par la bibliothèque.<br>Il est passé devant la maison.||I passed by the library.<br>It happened in front of the house.
+|-
+|Venir||To come||Je suis venu(e) vous parler.<br>Je suis venu(e) en France.||I came to speak to you.<br>I came to France.
+|-
+|Aller||To go||Je suis allé(e) à la cantine.<br>Je suis allé(e) au cinéma.||I went to the cafeteria.<br>I went to the cinema.
+|-
+|Naître||To be born (*not* a passive verb in French)||Je suis né(e) le 1 janvier.<br>Je suis né(e) en octobre.||I was born on January 1.<br>I was born in October.
+|-
+|Descendre*||To go/take down||Je suis descendu(e) du vélo.<br>Il est descendu du train.||I got down from the bike.<br>He got out of the train.
+|-
+|Entrer||To enter||Je suis entré(e) par la porte.<br>Je suis entré(e) dans ma chambre.||I came in by the door.<br>I entered in my (bed)room.
+|-
+|Retourner||To return||Je suis retourné(e) au café le lendemain.<br>Il est retourné au restaurant.||I went back to the café the next day.<br>He returned to the restaurant.
+|-
+|Tomber||To fall||Je suis tombé(e) de ma chaise.<br>Je suis tombé(e) dans la piscine.||I fell out of my seat.<br>I fell into the pool.
+|-
+|Rester||To stay (*not* to rest)||Je suis resté(e) chez moi samedi soir.<br>Je suis resté(e) à la maison.||I stayed home on Saturday night.<br>I stayed home.
+|-
+|Arriver||To arrive||Je suis arrivé(e) en cours à l'heure.<br>Le train est arrivé.||I arrived in class on time.<br>The train has arrived.
+|-
+|Monter*||To mount, to put up, to go up, to get on||Je suis monté dans la car de l'école.||I got on the school bus.
+|-
+|Partir||To leave||Je suis parti(e) pour étudier en France.<br>Elle est partie travailler.||I left to go study in France.<br>She left to go to work.
+|}
+::A useful mnemonic to help you remember these is "DR.MRS.VANDERTRAMPP". Because all of these verbs except mourir, naître and rester are also verbs of movement (but be careful! not all movement verbs take être!), many also find it useful to draw a house with the verbs being acted out ("The House of Être").
+
+'''2.a. Exceptions'''
+Note that there are four verbs above that are followed by a star (''sortir, descendre, monter, passer''). When a direct object is used with these verbs, the auxiliary verb becomes ''avoir''.
+
+{| class="wikitable" 
+! colspan=3 | Être Verbs that take Avoir when they are followed by a Direct Object
+|-
+|SORTIR (être)||Je suis sorti(e) hier soir.||I went out last night.
+|-
+|SORTIR (avoir)||J'ai sorti le lit de ma chambre.||I took the bed out of my room.
+|-
+|DESCENDRE (être)||Je suis descendu(e) dans l'ascenseur.||I came down in the elevator.
+|-
+|DESCENDRE (avoir)||J'ai descendu le criminel.||I brought down the criminal.
+|-
+|DESCENDRE (avoir)||J'ai descendu le tableau du mur.||I took down the painting from the wall.
+|-
+|MONTER (être)||Je suis monté par l'escalier.||I came up by the stairs.
+|-
+|MONTER (avoir)||Mon chien a monté un autre chien, le cochon.<br>Je suis monté(e) au sommet.||My dog mounted the other dog, the pig.<br>I climbed to the top.
+|-
+|PASSER (être)||Je suis passé par la Tour Eiffel quand je me baladais dans le parc.||I passed by the Eiffel Tower when I was walking in the park.
+|-
+|PASSER (avoir)||J'ai passé mon examen de maths.||I took my math test. (NB: to pass an exam is ''réussir''; to take an exam, use ''passer'')
+|}
+
+<noinclude>{{French Tenses}}</noinclude>
+
+[[es:Francés/Gramática/El verbo/Tiempos/Le passé composé]]

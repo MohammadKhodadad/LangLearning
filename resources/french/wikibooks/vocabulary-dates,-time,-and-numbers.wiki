@@ -1,0 +1,183 @@
+<noinclude>{{French/Vocabulary/Basic/Header}}</noinclude>
+
+==Days of the week==
+{| {{French/Table|Vocabulary|The days of the week|Les jours de la semaine|audio=French Vocabulary - The Days of the Week..ogg|columns=4}}
+! colspan=1| French || Pronunciation || English || Origin
+|-
+| lundi || {{fr/IPA|/lœ̃di/|approx=luh<sup>(n)</sup>-dee}} || Monday || {{French/sec|(Moon)}}
+|-
+| mardi || {{fr/IPA|/maʁdi/|approx=mahr-dee}} || Tuesday || {{French/sec|(Mars)}}
+|-
+| mercredi || {{fr/IPA|/mɛʁkʁədi/|approx=mehr-kruh-dee}} || Wednesday || {{French/sec|(Mercury)}}
+|-
+| jeudi || {{fr/IPA|/ʒødi/|approx=zhew-dee}} || Thursday || {{French/sec|(Jupiter)}}
+|-
+| vendredi || {{fr/IPA|/vɑ̃dʁədi/|approx=vah<sup>(n)</sup>-druh-dee}} || Friday || {{French/sec|(Venus)}}
+|-
+| samedi || {{fr/IPA|/samdi/|approx=sahm-dee}} || Saturday || {{French/sec|(Saturn)}}
+|-
+| dimanche || {{fr/IPA|/dimɑ̃ʃ/|approx=dee-mah<sup>(n)</sup>sh}} || Sunday || {{French/sec|(Dies Solis, Sun's day)}}
+|}
+
+* The days of the week are not capitalized in French.
+* The calendar starts on Monday
+* For phrases relating to the day of the week, see [[French/Vocabulary/Travel/Phrases|the phrasebook]].
+
+==The Months of the Year==
+
+{| {{French/Table|Vocabulary|The months of the year|Les mois de l'année|audio=French Vocabulary - The Months of the Year.ogg|columns=3}}
+! colspan=1| French || Pron. || English 
+|-
+| janvier || {{fr/IPA|/ʒɑ̃vje/|approx=zhah<sup>(n)</sup>-vyay}} || January
+|-
+| février || {{fr/IPA|/fevʁije/|approx=fay-vree-yay}} || February
+|-
+| mars || {{fr/IPA|/maʁs/|approx=mahrs}} || March
+|-
+| avril || {{fr/IPA|/avʁil/|approx=ahv-reel}} || April
+|-
+| mai || {{fr/IPA|/mɛ/|approx=meh}} || May
+|-
+| juin || {{fr/IPA|/ʒɥɛ̃/|approx=zhoo-a<sup>(n)</sup>}} || June
+|-
+| juillet || {{fr/IPA|/ʒɥijɛ/|approx=zhwee-yeh}} || July
+|-
+| août || {{fr/IPA|/ut/|/u/|approx=oot/oo}} || August
+|-
+| septembre || {{fr/IPA|/sɛptɑ̃bʁ/|approx=sehp-tah<sup>(n)</sup>-br}} || September
+|-
+| octobre || {{fr/IPA|/ɔktɔbʁ/|approx=ohk-toh-br}} || October
+|-
+| novembre || {{fr/IPA|/nɔvɑ̃bʁ/|approx=noh-vah<sup>(n)</sup>-br}} || November
+|-
+| décembre || {{fr/IPA|/desɑ̃bʁ/|approx=day-sah<sup>(n)</sup>-br}} || December
+|}
+
+* The months of the year are not capitalized in French.
+* For phrases relating to the months of the year, see [[French/Vocabulary/Travel/Phrases|the phrasebook]]
+
+==The Seasons==
+
+{| {{French/Translations table|Vocabulary|The Seasons|Les Saisons|audio=French Vocabulary - Seasons.ogg}}
+| la saison || {{fr/IPA|/la sɛ.zɔ̃/|approx=lah seh-zoh<sup>(n)</sup>}} || season
+|-
+| le printemps || {{fr/IPA|/lə pʁɛ̃.tɑ̃/|approx=luh pra<sup>(n)</sup>-tah<sup>(n)</sup>|audio=Fr-printemps.ogg}} || Spring
+|-
+| l'été {{fr/sec|(m)}} || {{fr/IPA|/le.te/|approx=lay-tay|audio=Fr-été-fr CA.ogg}} || Summer
+|-
+| l'automne {{fr/sec|(m)}} || {{fr/IPA|/lo.tɔn/|approx=loh-tohn|audio=Fr-automne.ogg}} || Autumn
+|-
+| l'hiver {{fr/sec|(m)}} || {{fr/IPA|/li.vɛʁ/|approx=lee-vehr|audio=Fr-hiver-fr FR-Paris.ogg}} || Winter
+|}
+
+==Les nombres (adjectifs numéraux cardinaux et ordinaux)==
+
+{| {{French Table|Vocabulary|Numbers|Les nombres|337|13}}
+|-
+!colspan=4|Cardinal Numbers 001-019
+!colspan=5|Ordinal Numbers 001-010
+!colspan=4|Cardinal Numbers 020 - 069
+|-
+!#||French||Pron.||English||#||French||Pronunciation||Abbr.||English||#||French||Pronunciation||English
+|-
+|000||zéro||''zairo''||zero||  ||  ||  ||  ||  ||020||vingt||''vahn''||twenty
+|-
+|001||un||''uh<span style="font-size: x-small;">n</span>''||one||1st||premier(ère)||''prem me ay (air)''||1er||first||021||vingt et un||''vahntay uh<span style="font-size: x-small;">n</span>''||twenty-one
+|-
+|002||deux||''deuh''||two||2nd||deuxième||''deuhzee ehm''||2ième||second
+|colspan=4 rowspan=2|Numbers twenty-two to twenty-nine are<br>configured in the form of vingt-[02-09].<br>For example twenty-two is vingt-deux.
+|-
+|003||trois||''trwah''||three||3rd||troisième||''trawhzee ehm''||3ième||third
+|-
+|004||quatre||''catr''||four||4th||quatrième||''catree ehm''||4ième||fourth||030||trente||''trah<span style="font-size: x-small;">n</span>t''||thirty
+|-
+|005||cinq||''sank''||five||5th||cinquième||''sankee ehm''||5ième||fifth||031||trente et un||''trahntay uh<span style="font-size: x-small;">n</span>''||thirty-one
+|-
+|006||six||''seese''||six||6th||sixième||''seesee ehm''||6ième||sixth
+|colspan=4 rowspan=2|Numbers thirty-two to thirty-nine are<br>configured in the form of trente-[02-09].<br>For example thirty-three is trente-trois.
+|-
+|007||sept||''set''||seven||7th||septième||''setee ehm''||7ième||seventh
+|-
+|008||huit||''weet''||eight||8th||huitième||''weetee ehm''||8ième||eighth||040||quarante||''cahrah<span style="font-size: x-small;">n</span>t''||forty
+|-
+|009||neuf||''neuhf''||nine||9th||neuvième||''neuhvee ehm''||9ième||ninth||041||quarante et un||''cahrahntay uh<span style="font-size: x-small;">n</span>''||forty-one
+|-
+|010||dix||''deese''||ten||10th||dixième||''deezee ehm''||10ième||tenth
+|colspan=4 rowspan=2|Numbers forty-two to forty-nine are<br>configured in the form of quarante-[02-09].<br>For example forty-four is quarante-quatre.
+|-
+|011||onze||''oh<span style="font-size: x-small;">n</span>''||eleven||  ||  ||  ||  ||  
+|-
+|012||douze||''dooz''||tweleve||  ||  ||  ||  ||  ||050||cinquante||''sankaunte''||fifty
+|-
+|013||treize||''trehz''||thirteen||  ||  ||  ||  ||  ||051||cinquante et un||''sankauntay uh<span style="font-size: x-small;">n</span>''||fifty-one
+|-
+|014||quatorze||''catorz''||fourteen||  ||  ||  ||  ||  
+|colspan=4 rowspan=2|Numbers fifty-two to fifty-nine are<br>configured in the form of cinquante-[02-09].<br>For example fifty-five is cinquante-cinq.
+|-
+|015||quinze||''canz''||fifteen||  ||  ||  ||  ||  
+|-
+|016||seize||''sehz''||sixteen||  ||  ||  ||  ||  ||060||soixante||''swahsah<span style="font-size: x-small;">n</span>t''||sixty
+|-
+|017||dix-sept||''deeset''||seventeen||  ||  ||  ||  ||  ||061||soixante et un||''swahsahntay uh<span style="font-size: x-small;">n</span>''||sixty-one
+|-
+|018||dix-huit||''deezweet''||eighteen||  ||  ||  ||  ||  
+|colspan=4 rowspan=2|Numbers sixty-two to sixty-nine are<br>configured in the form of soixante-[02-09].<br>For example sixty-six is soixante-six.
+|-
+|019||dix-neuf||''deeznuf''||nineteen||  ||  ||  ||  ||  
+|}
+
+* This pattern changes slightly after the sixties:
+** Numbers seventy to seventy-nine are configured in the form of soixante-[10-19]. For example seventy is soixante-dix (60-10), seventy-three is soixante-treize (60-13), and seventy-seven is soixante-dix-sept (60-10-7).
+** Number eighty is configured in the form of quatre-vingt'''s''' (4 - 20's) || ''catr vahn'' || eighty
+** Numbers eighty-one to ninety-nine are configured in the form of quatre-vingt-[01-19]. For example eighty-one is quatre-vingt-un (4*20-one), ninety is quatre-vingt-dix (4*20-10), and ninety-four is quatre-vingt-quatorze(4*20-14).
+
+*une dizaine (one ten)
+*une douzaine (one dozen)
+
+{| {{French/Table|columns=3}}
+|-
+| cent || 100 || une centaine (one hundred)
+|-
+| [deux - neuf] cents || 200-900 ||
+|-
+| mille || 1.000 || un millier (one thousand)
+|-
+| (un) million || 1.000.000 ||
+|-
+| (un) milliard || 1.000.000.000 ||
+|-
+|}
+
+* The French commonly use '.' instead of ',' to separate thousands.
+* For 70-79, it builds upon "soixante" but past that it builds upon a combination of terms for 80-99.
+* Only the first (21,31,41,51,etc.) have "et un"; but past this it is simply both words consecutively (vingt-six, trente-trois, etc).
+* For 100-199, it looks much like this list already save that "cent" is added before the rest of the number; this continues up to 1000 and onward.
+
+==The Time==
+
+{| {{French/Table|Vocabulary|The Time|L'heure|columns=3}}
+! French || Pron. || English
+|-
+|l'heure (f)||''?''||time, (one) hour, o'clock
+|-
+|une demi-heure||''?''||half-hour (half an hour)
+|-
+|le matin||''?''||morning
+|-
+|le midi||''?''||noon
+|-
+|l'après-midi (m)||''?''||afternoon
+|-
+|le soir||''?''||night
+|-
+|le minuit||''?''||midnight
+|-
+|la journée||''?''||daytime
+|-
+|}
+
+* Use ''heure'' in between the hour and the minutes when telling the time, e.g., ''Il est cinq heures dix''
+* Note that there is no "a.m." or "p.m." in French. Use ''du matin'', ''de l'après midi'', and ''du soir'' to disambiguate a given time. "''Il est sept heures du soir''" makes it clear that it is 7 o'clock at night, and not in the morning. Alternatively, you could use the 24-hour system: "''Il est dix-neuf heures''" has no ambiguity; time is often expressed in this fashion, particularly in professional/commercial settings.
+* ''Midi'' and ''minuit'' can be used without an article when telling the time: "''Il est midi.''" (It is noon.)
+
+<noinclude>{{French/Vocabulary/Basic}}</noinclude>

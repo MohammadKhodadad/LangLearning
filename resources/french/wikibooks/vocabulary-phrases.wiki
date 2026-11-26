@@ -1,0 +1,205 @@
+<noinclude>{{French/Vocabulary/Travel/Header}}</noinclude>
+
+==Common phrases==
+
+{| border=0 cellpadding=3 cellspacing=0
+|- bgcolor=#eeeeee
+! align=left | Translation
+! align=left | Phrase
+! align=left | IPA
+! align=left | Pronunciation
+! align=left | Literal meaning
+|- valign=top bgcolor=#f8f8f8
+|-
+|French || '''''français''''' || {{IPA|/fʁɑ̃sɛ/}} ||(''frah<sup>(n)</sup>-seh'')
+|- valign=top bgcolor=#f8f8f8
+|hello || '''''bonjour''''' || {{IPA|/bɔ̃ʒuʁ/}} ||(''boh<sup>(n)</sup>-zhoor'')
+||good day
+|- 
+|good-bye || '''''au revoir''''' || {{IPA|/o ʁəvwaʁ/}} ||(''oh ruh-vwahr'')
+|| to the seeing-again
+|- valign=top bgcolor=#f8f8f8
+|please || '''''s'il vous plaît''''' || {{IPA|/sil vu plɛ/}} ||(''seel voo pleh'')
+|| if it pleases you
+|-
+|thank you || '''''merci''''' || {{IPA|/mɛʁsi/}} ||(''mehr-see'')
+|- valign=top bgcolor=#f8f8f8
+|you're welcome || '''''je vous en prie, de rien''''' || {{IPA|/ʒə vu zɑ̃ pʁi/}} || (''zhuh voo zah<sup>(n)</sup>-pree, duh ree-ah<sup>(n)</sup>'')
+|| I beg you of it, (It's) nothing
+|-
+|that one || '''''cela''''' || {{IPA|/səla/}} ||(''suh-lah'')
+|- valign=top bgcolor=#f8f8f8
+|this one || '''''ceci''''' || {{IPA|/səsi/}} ||(''suh-see'')
+|-
+|how much? || '''''combien''''' || {{IPA|/kɔ̃bjɛ̃/}} ||(''koh<sup>(n)</sup>-bya<sup>(n)</sup>'')
+|- valign=top bgcolor=#f8f8f8
+|English || '''''anglais''''' || {{IPA|/ɑ̃glɛ/}} ||(''ah<sup>(n)</sup>-gleh'')
+|-
+|yes || '''''oui''''' || {{IPA|/wi/}} ||(''wee'')
+|- valign=top bgcolor=#f8f8f8
+|no || '''''non''''' || {{IPA|/nɔ̃/}} ||(''noh<sup>(n)</sup>'')
+|-
+|sorry || '''''pardon''''' <br> '''''excusez-moi''''' || {{IPA|/paʁdɔ̃/}} <br> {{IPA|/ɛkskyze mwa/}} ||(''pahr-doh<sup>(n)</sup>'') <br> (''ehk-skew-zay mwah'')
+|- valign=top bgcolor=#f8f8f8
+|I don’t understand || '''''Je ne comprends pas''''' || {{IPA|/ʒə nə kɔ̃pʀɑ̃ pa/}} ||(''zhuh nuh koh<sup>(n)</sup>-prah<sup>(n)</sup> pah'')
+|-
+|where's the toilet? || '''''Où sont les toilettes ?''''' || {{IPA|/u sɔ̃ le twalɛt/}}||(''oo soh<sup>(n)</sup> lay twah-leht'')<sup>8</sup>
+|| Where are the toilets?
+|- valign=top bgcolor=#f8f8f8
+|generic toast || '''''Santé !''''' <br> '''''Tchin-Tchin !''''' (familiar) || {{IPA|/sɑ̃te/}} <br> {{IPA|/ʧɛn-ʧɛn/}} ||(''sah<sup>(n)</sup>-tay'') <br> (''chehn-chehn'')
+|| ''Santé !'' = Health!
+|-
+|Do you speak English? || '''''Parlez-vous anglais ?''''' || {{IPA|/paʀle vu ɑ̃glɛ/}} ||(''pahr-lay voo ah<sup>(n)</sup>-gleh'')
+|- valign=top bgcolor=#f8f8f8
+|Excuse me, I don’t speak French very well. || '''''Pardonnez-moi, mais je ne parle pas très bien français''''' || {{IPA|/paʁdɔne mwa mɛ ʒə nə paʁlə pa trɛ bjɛ̃ frɑ̃sɛ/}} || (''pahr-dohn-ay mwah meh zhuh nuh pahrl pah treh bya<sup>(n)</sup> frah<sup>(n)</sup>-seh'')
+|| Pardon me, but I do not speak very well French.
+|-
+|}
+
+==V: Greetings==
+{| {{French Table|Vocabulary|Greetings|Les salutations|276|4}}
+|Salut||Hi./Bye.||(informal)
+|-
+|Bonjour||Hello||(more formal than salut) (all day)
+|-
+|Bonsoir||Good evening||&nbsp;
+|-
+|Bonne nuit||Good night||(''bohn nwee'')
+|-
+|Quoi de neuf ?||What's up (about you)? (lit. what's new)||&nbsp;
+|-
+|Pas grand-chose.||Not much. (lit. no big-thing)||&nbsp;
+|}
+
+==V: How are you?==
+{| {{French Table|Vocabulary|How are you|Ça va?|311|2}}
+|Comment allez-vous? (formal/plural),<br> Comment vas-tu? (informal),<br> Comment ça va?/Ça va ? (informal)||How are you?
+|-
+|Ça va (très) bien||I'm doing (very) well<br>(lit. It's going (very) well)
+|-
+|Oui, ça va.||Yes, it goes.
+|-
+|Très bien, merci.||Very well, thanks.
+|-
+|Pas mal.||Not Bad
+|-
+|pas si bien/pas très bien||not so well
+|-
+|(très) mal||(very) bad
+|-
+|Comme ci, comme ça.||So-So.
+|-
+|Désolé(e).||I'm sorry.
+|-
+|Et toi?<br>Et vous?||And you? (informal/)<br>And you? (formal/plural)
+|}
+
+==Titles==
+{| {{French/Table|Vocabulary|Titles|Les titres|columns=4}}
+! French || Abbr. || Pronunciation || English, Usage
+|-
+| Monsieur || M. || {{fr/IPA|/mə.sjø/| approx=muh-sy<sup>uh</sup>ew}} || Mr., Sir
+|-
+| Messieurs || M. || {{fr/IPA|/mesjø/| approx=maysy<sup>uh</sup>ew}} || Gentlemen
+|-
+| Madame || M<sup>me</sup> || {{fr/IPA|/ma.dam/| approx=mah-dahm}} || Mrs., Ma'am
+|-
+| Mesdames || M<sup>me</sup> || {{fr/IPA|/me.dam/| approx=maydahm}} || Ladies
+|-
+| Mademoiselle || M<sup>lle</sup> || {{fr/IPA|/mad.mwa.zɛl/ | approx=mahd-mwah-zehl}} || Miss, Young lady
+|-
+| Mesdemoiselles || M<sup>lle</sup> || {{fr/IPA|/med.mwa.zɛl/ | approx=mayd-mwah-zehl}} || Young ladies
+|-
+|}
+* Do not forget to laison if saying Mesdames et Messieurs {{fr/IPA|/me.dam z‿e me.sjø/|approx=may-dam-zay-maysy<sup>uh</sup>ew}}.
+
+==V: Courtesy==
+{| {{French Table|Vocabulary|Courtesy|La politesse|434|5}}
+| rowspan=2 | Please
+| S'il te plaît.||(Lit: If it pleases you.)
+|-
+| S'il vous plaît.||(formal/plural).
+|-
+| Thanks a lot / thank you very much || Merci beaucoup.
+|-
+| rowspan=5 | You're welcome.
+|De rien.||(Lit: Of nothing.)
+|-
+|Pas de quoi.||(Lit: Not of what.) (No problem.)
+|-
+|Je t'en prie.||(''zhuh tah<sup>(n)</sup> pree'') (informal)
+|-
+|Je vous en prie||(''zhuh voo-zah<sup>(n)</sup> pree'') (formal/plural)
+|-
+|Pas du tout|| (''pah dew too'') (not at all)
+|}
+
+==V: Good-bye==
+{| {{French Table|Vocabulary|Good-bye|Au revoir|202|3}}
+|Salut.||Hi./Bye.||(informal)
+|-
+|Au revoir.||Good-bye.||(''oh ruh-vwahr'') (''ruh-'' optional)
+|-
+|À demain.||See you tomorrow.||(''ah duh-ma<sup>(n)</sup>'') (Lit: To/Until Tomorrow)
+|-
+|Au revoir, à demain.||Bye, see you tomorrow.||&nbsp;
+|-
+|À tout à l'heure.||See you (later today)!||(''ah too-tah lewr'')
+|-
+|À la prochaine.||See you (tomorrow)!||(''ah lah proh-shehn'')
+|-
+|À bientôt.||See you soon.||(''ah bya<sup>(n)</sup>-toh'')
+|-
+|À plus tard||See you later || (''ah plew tahr'')
+|-
+|À plus||See you || (''ah plews'')
+|-
+|Ciao||Bye.||(''chow'') (Italian)
+|}
+
+==V: Asking for the day/date/time==
+{| {{French Table|Vocabulary|Asking For The Day, Date, Time|Demander le jour, la date, le temps|612|4}}
+! colspan=4 | Asking for the day.
+|-
+| 1a||Aujourd'hui c'est quel jour?||Today is what day?||(''oh-zhur-dewee seh kehl zhoor'')
+|-
+| 1b||Aujourd'hui c'est [''jour''].||Today is [''day''].
+|-
+| 2a||Demain c'est quel jour||Tomorrow is what day?||(''duh-ma<sup>(n)</sup> seh kehl zhoor'')
+|-
+| 2b||Demain c'est [''jour''].||Tomorrow is [''day''].
+|-
+! colspan=4 | Asking for the date.
+|-
+| 3a||Quelle est la date<br>(aujourd'hui)?||What is the date<br>(today)?||(''kehl eh lah daht'')
+|-
+| 3b||C'est le [#] [month].||It's [month] [#].|| 
+|-
+! colspan=4 | Asking for the time.
+|-
+| 4a||Quelle heure est-il?
+| rowspan=2 | What hour/time is it?
+| (''kehl ewr eh-teel'')
+|-
+| 4b||Il est quelle heure?||(''eel eh kehl ewr'')
+|-
+| 5||Il est [nombre] heure(s).||It is [''number''] hours.||(''eel eh [nombre] ewr'')
+|}
+
+==Physical and mental health=
+
+==Reacting to events==
+
+==Thanking==
+
+==Complementing==
+
+==(Dis)agreeing==
+
+==Invitations==
+
+==Meetings==
+
+==Expressing opinions==
+
+<noinclude>{{French/Vocabulary/Travel}}</noinclude>

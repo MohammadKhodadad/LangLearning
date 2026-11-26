@@ -1,0 +1,14 @@
+<noinclude>{{French}}</noinclude>
+
+== Usage ==
+
+== ''Avoir'' or ''être'' ==
+
+* For the verbs ''aller'', ''arriver'', ''descendre'', ''entrer'', ''monter'', ''mourir'', ''naître'', ''passer'', ''partir'', ''rentrer'', ''rester'', ''retourner'', ''sortir'', ''tomber'', ''décéder'', and ''venir'', the auxiliary verb is ''être'' (eg: ''je suis allé à Paris'').
+* For pronominal verbs (verbs indicating that the subject performs the action upon itself) ''être'' is the auxiliary verb (eg: ''je me suis mis à écrire''). 
+* For all other verbs, ''avoir'' is the auxiliary verb (eg: ''j'ai mis de l'encre dans l'imprimante'').
+* When some verbs that are normally conjugated with ''être'' are used transitively (along with a direct object), ''avoir'' is the auxiliary verb (eg: ''j'ai monté un meuble en kit'').
+* When the subject of a pronominal verb becomes an object, ''avoir'' becomes the auxiliary verb (eg: ''les deux chefs se sont rencontrés -> un chef a rencontré un autre chef'').
+
+
+<noinclude>{{French/Grammar/Tenses}}</noinclude>

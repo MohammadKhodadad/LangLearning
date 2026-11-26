@@ -1,0 +1,129 @@
+<noinclude>{{French/Vocabulary/Header}}</noinclude>
+
+== Common fruit ==
+This list includes common edible fruits.
+*Apple: ''la pomme''
+*Avocado: ''l'avocat'' (''un avocat'')
+*Banana: ''la banane''
+*Blackberry: ''la mûre''
+*Blueberry: ''la myrtille''
+*Cherry: ''la cerise''
+*Chestnut: ''la châtaigne''
+*Clementine: ''la clémentine''
+*Coconut: ''la noix de coco''
+*Date: ''la datte''
+*Fig: ''la figue''
+*Guava: ''la goyave''
+*Grape: ''le raisin''
+*Grapefruit: ''le pamplemousse''
+*Hazelnut: "la noisette"
+*Kiwi/kiwifruit: ''le kiwi''
+*Lemon: ''le citron''
+*Lime: ''le citron vert, la lime''
+*Lychee: ''le litchi''
+*Mandarin/Mandarin orange: ''la mandarine''
+*Mango: ''la mangue''
+*Melon: ''le melon''
+*Olive: ''l'olive'' (''une olive'')
+*Orange: ''l'orange'' (''une orange'')
+*Papaya: ''la papaye''
+*Peach: ''la pêche''
+*Pear: ''la poire''
+*Pineapple: ''l'ananas'' (un ananas)
+*Plum: ''la prune''
+*Pomelo: ''le pomelo''
+*Raspberry: ''la framboise''
+*(Garden) Strawberry: ''la fraise''
+*Walnut: ''la noix''
+*Watermelon: ''la pastèque, le melon d'eau''
+===Related words===
+*Seed: pépin (example: ''ces raisins ne contiennent pas de pépins'')
+*Shell: ''la coquille'' (example: ''la coquille d'une noix'')
+*Stone: ''le noyau'' (example: ''le noyau d'une cerise'')
+*Peel: ''la pelure'' 
+**To peel: peler (example: ''peler une pomme'')
+
+==Temperate fruits : Rosaceae==
+
+=== The pome fruits ===
+
+* Apple: ''la pomme''
+* Chokeberry: ''l'aronia''
+* Loquat: ''la nèfle du Japon''
+* Medlar: ''la nèfle''
+* Pear: ''la poire''
+* Quince: ''le coing''
+
+=== Prunus ===
+* Apricot: ''l'abricot''
+* Cherry: ''la cerise''
+* Plum: ''la prune''
+* Peach: ''la pêche''
+* Greengage: ''la reine-claude''
+
+==Berries==
+
+=== Bramble fruits ===
+
+* Blackberry: ''la mûre sauvage'' (fruit de la ronce commune, ronce des haies, ronce des bois, mûrier sauvage, mûrier des haies, mûrier de renard, aronce)
+* Raspberry: ''la framboise'' 
+
+=== The true berries are dominated by the family Ericaceae ===
+
+* Bearberry: ''le raisin d'ours''
+* Bilberry or whortleberry: ''la myrtille (commune)''
+* Blueberry: ''la myrtille''
+* Cranberry: ''le cranberry'', ''la canneberge'' or ''l'atoca''
+* Lingonberry: ''l'airelle rouge''
+* Strawberry (Fragaria) : ''l'arbourse''
+
+=== Other berries not in the Rosaceae or Ericaceae ===
+
+* Currant: ''la groseille''
+* Elderberry: ''le sureau''
+* Hackberry: ''micocoule'' 
+* Mulberry: ''la mûre''
+
+== Fruits of Asian origin ==
+
+* Goumi: ''Goumi du Japon''
+* Kiwifruit or Chinese gooseberry or kiwi: ''le kiwi'' 
+* Persimmon (or Sharon Fruit): ''le kaki'' or ''la plaquemine''
+
+== Exercises ==
+{{French/Exercise|Put the right word next to every picture.
+|
+''(un) ananas - (une) banane - (une) fraise - (un) kiwi - (une) orange - (une) pastèque - (une) pêche - (une) poire - (une) pomme - (des) raisins (singulier : un raisin)''
+
+<gallery>
+Image:Apple red delicius cross-cut.jpg|1. ---------------------------
+Image:Autumn Red peaches.jpg|2. ---------------------------
+Image:PearPhoto.jpg|3. ---------------------------
+Image:Ambersweet oranges.jpg|4. --------------------------
+Image:FraiseFruitPhoto.jpg|5. ---------------------------
+Image:Close up grapes.jpg|6. ---------------------------
+Image:Water melon.jpg|7. ---------------------------
+Image:Kiwi aka.jpg|8. ---------------------------
+Image:Split ananas.jpg|9. ---------------------------
+Image:Bananas.svg|10. ---------------------------
+</gallery>
+|
+<gallery>
+Image:Apple red delicius cross-cut.jpg|1. pomme
+Image:Autumn Red peaches.jpg|2. pêche
+Image:PearPhoto.jpg|3. poire
+Image:Ambersweet oranges.jpg|4. orange
+Image:FraiseFruitPhoto.jpg|5. fraise
+Image:Close up grapes.jpg|6. raisins
+Image:Water melon.jpg|7. pastèque
+Image:Kiwi aka.jpg|8. kiwi
+Image:Split ananas.jpg|9. ananas
+Image:Bananas.svg|10. banane
+</gallery>
+}}
+
+== Sources ==
+
+*[[w:fr:Liste de fruits|Liste de fruits]] and links from there
+*[[w:en:List of fruits|List of fruits]] and links from there
+<noinclude>{{French/Vocabulary}}</noinclude>

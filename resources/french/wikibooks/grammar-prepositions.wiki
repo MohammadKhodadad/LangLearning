@@ -1,0 +1,92 @@
+<noinclude>{{French Grammar Header}}</noinclude>
+
+==Common prepositions==
+
+{| class="wikitable"
+! Preposition||Translation||Example||Notes
+|- <!-- à -->
+|à||1. to<br>2. at<br>3. of<br>4. in||Je vais '''à''' Paris. -- ''I am going '''to''' Paris''.<br>Je pars '''à''' cinq heures. -- ''I am leaving '''at''' five''<br>C'est un ami '''à''' moi. -- ''This is a friend '''of''' mine.''<br>C'est la voiture à John. -- ''This is John's car.''||-Expresses a report/ratio of place (to), time (at), possession (of or 's), means, manner, price.<br>- Introduced a complement of indirect object or a complement of attribution, a complement of the name or adjective.
+|- <!-- à côté de -->
+|à côté de||next to, besides|| La salle des fêtes se trouve '''à côté de''' l'église. -- ''The village hall is '''next to''' the church.'' || 
+|- <!-- à l'intérieur de -->
+|à l'intérieur de||inside|| l'air '''à l'intérieur de''' la maison -- ''the air '''inside''' the house'' ||Alternative: dedans (rarely used as a preposition)
+|- <!-- afin de -->
+|afin de||in order to||Il a pressé l’orange '''afin d'''’en extraire du jus. ''He squeezed the orange '''to''' extract juice from it.''||
+|- <!-- après -->
+|après||after||On mange '''après''' avoir bu. -- ''We eat '''after''' we drink''||Also an adverb.
+|- <!-- autour de -->
+|autour de||around||La Lune gravite '''autour de''' la Terre. -- ''The Moon orbits '''around''' the Earth.''||
+|- <!-- avant (de) -->
+|avant (de)|| before, in front|| Je préfère de me coucher '''avant''' minuit. ''I prefer to go to bed '''before''' midnight.''|| The usage of de is before infinitives.
+|- <!-- avec -->
+|avec||with|| Ils sont '''avec''' leurs familles. ''They are '''with''' their families.'' || 
+|- <!-- chez -->
+|chez||at the home of|| Il est allé '''chez''' lui. ''He went home.'' || 
+|- <!-- contre -->
+|contre||against|| Le cheval se gratte '''contre''' le mur. ''The horse is scratching '''against''' the wall.''|| 
+|- <!-- dans -->
+|dans||in<br />into<br />out of, from|| Les livres sont '''dans''' la bibliothèque. ''The books are '''in''' the library.''<br />Mettre l'argent '''dans''' la poche. ''Put money '''into''' one's pocket.''<br />Il prend le beurre '''dans''' le réfrigérateur. ''He takes the butter '''out of''' the fridge.''||Synonym: en<br />[[W:IPA|IPA]]: /dɑ̃/
+|- <!-- de -->
+|de||1. of, from<br>2. about<br>3. some/any
+|un litre de lait - a litre of milk<br>Je parlais de toi - I was talking about you<br>Il mange de la soupe - He's eating some soup
+|Also a partitive article.<br>Contractions: du, des<br />[[W:IPA|IPA]]: /də/
+|- <!-- depuis -->
+|depuis||for; since||Je joue du piano '''depuis''' trois ans. ''I have played the piano '''for''' three years.''||
+|- <!-- derrière -->
+|derrière||behind|| Vos clés sont '''derrière''' votre lit. ''Your keys are '''behind''' your bed.'' || 
+|- <!-- dès -->
+|dès||from||Votez '''dès''' maintenant pour votre favori ! ''Vote now for your favorite!''|| 
+|- <!-- dès que -->
+|dès que||as soon as||Je veux commencer '''dès que''' possible. ''I want to start '''as soon as''' possible.''|| 
+|- <!-- devant -->
+|devant||in front of, ahead of||Garder les yeux sur la route '''devant''' vous. ''Keep your eyes on the road '''ahead of''' you.''|| 
+|- <!-- en -->
+|en||in, by||Ils habitent '''en''' ville. ''They live '''in''' (the) town.'' <br>Nous allons aller '''en''' voiture. ''We will go '''by''' car.''||Used mostly to indicate distance in time or space.<br>Also a pronoun.
+|- <!-- entre -->
+|entre||between|| On peut lire '''entre''' les lignes. ''We can read '''between''' the lines.''||
+|- <!-- hors de -->
+|hors de||outside, out of|| Votre téléphone est '''hors de''' portée. ''Your telephone is '''out of''' range.''||
+|- <!-- jusqu'à -->
+|jusqu'à||until|| La salle est disponible '''jusqu'à''' la fin de la semaine. ''The hall is available '''until''' the end of the week.''||
+|- <!-- loin de -->
+|loin de||far from|| L'école est '''loin de''' la plage. ''The school is '''far from''' the beach.''  || Without "de", "loin" is an adverb.
+|- <!-- malgré -->
+|malgré||despite|| Je vais bien '''malgré''' le froid. ''I am fine '''in spite of''' the cold.''  || 
+|- <!-- par -->
+|par||1. through<br>2. by, for||J'irai '''par''' la fôret. ''I will go '''through''' the forest.''<br>Vous pouvez nous contacter '''par''' téléphone. ''You can contact us '''by''' telephone.''||
+|- <!-- parmi -->
+|parmi||among||Paris reste '''parmi''' les villes les plus chères au monde. ''Paris remains '''among''' the most expensive cities in the world.''||
+|- <!-- pendant -->
+|pendant||during, throughout||La lune a brillé '''pendant''' trois nuits. ''The moon shone '''for''' three nights.'' ||
+|- <!-- près de -->
+|près de||near|| La bibliothèque est '''près''' de la mairie. ''The library is '''near''' the town hall.''|| Without "de", "près" is an adverb.
+|- <!-- pour -->
+|pour||for||Je l'ai volé '''pour''' toi. ''I stole it '''for''' you.'' ||[[W:IPA|IPA]]: /pur/
+|- <!-- sans -->
+|sans||without|| Elles veulent avoir une fête '''sans''' alcool. ''They want to have a party '''without''' alcohol.''|| 
+|- <!-- sauf -->
+|sauf||except|| Ouvert tous les jours '''sauf''' le dimanche. ''Open every day '''except''' Sunday.''|| 
+|- <!-- selon -->
+|selon||according to||'''Selon''' une étude récente... ''According to a recent study...''|| 
+|- <!-- sous -->
+|sous||under|| La Côte d'Azur est sous la neige. ''The Côte d'Azur is '''under''' the snow.'' || 
+|- <!-- sur -->
+|sur||1. on<br>2. upon<br>3. on top of<br>4. above<br>5. out of || Il y a beaucoup de monde '''sur''' la plage. ''There are lots of people '''on''' the beach.'' <br>sept '''sur''' dix ''seven '''out of''' ten'' ||Synonyms: au-dessus de (above)<br>Antonyms: sous (below, under)<br>Antonyms: dessous, au-dessous-de (below)<br>[[W:IPA|IPA]]: /syr/ ([[media:Fr-sur-fr-Paris.ogg|audio]])
+|- <!-- vers -->
+|vers||1. about, around 2. towards ||L'avion devrait décoller '''vers''' 9 heures. ''The plane should take off '''around''' 9 o'clock.'' <br>Un ouragan se dirige '''vers''' le Texas. ''A hurricane is heading '''towards''' Texas.''||
+|- <!-- voici -->
+|voici||here is/are||'''Voici''' ton vrai père !  '''''Here is''' your real father!''  ||
+|- <!-- voilà -->
+|voilà||there is/are||'''Voilà''' les escrocs !  '''''There are''' the swindlers!''  ||
+|- <!-- en face (de) -->
+|en face (de)||across from / face to face||Cette fille est '''en face de''' vous. ''That lady is '''across from''' you''||
+|- <!-- au lieu de -->
+|au lieu de||instead of||Vous devriez sortir '''au lieu de''' rester à la maison. ''You should go out '''instead of''' staying at home.''||
+|- <!-- au fond de -->
+|au fond de||at the bottom of||Il ya beaucoup de poissons '''au fond de''' l'étang '' '''There are many fish''' at the bottom of '''the pond.'''''||
+|}
+
+
+<noinclude>{{French Grammar Footer}}</noinclude>
+
+[[es:Francés/Gramática/La preposición]]

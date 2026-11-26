@@ -1,0 +1,19 @@
+<noinclude>{{French}}</noinclude>
+
+== Usage ==
+
+{| {{French/Table|columns=3}}
+! Use || Example || English
+|-
+| Requests || Repondez, s'il vous plaît. || Please respond.
+|-
+| Orders and Commands || Parle français! || Speak French!
+|-
+| Desires || Mangeons de la glace. || Let us eat some ice cream.
+|}
+
+== Formation ==
+
+{{sectstub}}
+
+<noinclude>{{French/Grammar/Tenses and moods}}</noinclude>
