@@ -2,11 +2,11 @@ import json
 from typing import Annotated, Literal
 from uuid import UUID
 
-from pydantic import BaseModel, ConfigDict, Field, StringConstraints, field_validator
+from pydantic import BaseModel, ConfigDict, Field, StringConstraints, field_validator, model_validator
 
 CEFR = Literal["A1", "A2", "B1", "B2", "C1", "C2"]
 TopicText = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=500)]
-ResponseText = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1500)]
+ResponseText = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=6000)]
 
 
 class StrictModel(BaseModel):
@@ -21,6 +21,17 @@ class Objective(StrictModel):
 class VocabularyItem(StrictModel):
     word: str = Field(min_length=1)
     meaning: str = Field(min_length=1)
+
+
+class LessonImage(StrictModel):
+    id: str = Field(pattern=r"^[a-z0-9-]+$")
+    filename: str = Field(pattern=r"^[a-z0-9-]+\.jpg$")
+    alt: str = Field(min_length=1)
+    author: str = Field(min_length=1)
+    source_url: str
+    license: Literal["CC0-1.0"]
+    license_url: str
+    sha256: str = Field(pattern=r"^[a-f0-9]{64}$")
 
 
 class Lesson(StrictModel):
@@ -40,6 +51,33 @@ class Lesson(StrictModel):
     unit_title: str = ""
     vocabulary: list[VocabularyItem] = Field(default_factory=list)
     grammar: list[str] = Field(default_factory=list)
+    category: Literal["conversation", "qa", "explanation", "image-description"] = "conversation"
+    minimum_replies: int = Field(default=3, ge=1, le=30)
+    image: LessonImage | None = None
+
+    @property
+    def single_answer(self) -> bool:
+        return self.category == "qa" and self.version >= 2
+
+    @property
+    def response_limit(self) -> int:
+        return 6000 if self.single_answer else 1500
+
+    @model_validator(mode="after")
+    def require_task_image(self) -> "Lesson":
+        if (self.category == "image-description") != (self.image is not None):
+            raise ValueError("Only image-description tasks must have a photo.")
+        return self
+
+
+class TaskProgress(StrictModel):
+    lesson_id: str
+    goals_done: int
+    goals_total: int
+    accepted_replies: int
+    minimum_replies: int
+    percent: int
+    complete: bool
 
 
 class Correction(StrictModel):
@@ -49,11 +87,30 @@ class Correction(StrictModel):
     kind: Literal["grammar", "vocabulary", "optional"]
 
 
+class SpeakingUpgrade(StrictModel):
+    original: str = Field(max_length=400)
+    improved: str = Field(max_length=500)
+    explanation: str = Field(max_length=400)
+
+
+class SpeakingReview(StrictModel):
+    level_comparison: str = Field(min_length=1, max_length=900)
+    strengths: str = Field(min_length=1, max_length=600)
+    next_steps: list[str] = Field(min_length=1, max_length=3)
+    upgrades: list[SpeakingUpgrade] = Field(max_length=3)
+    connectors: list[VocabularyItem] = Field(max_length=4)
+
+
 class Feedback(StrictModel):
     encouragement: str = Field(max_length=400)
-    corrected: str = Field(max_length=1500)
+    corrected: str = Field(max_length=6000)
     corrections: list[Correction] = Field(max_length=2)
     demonstrated: list[str]
+    speaking: SpeakingReview | None = None
+
+
+class ExtendedFeedback(Feedback):
+    speaking: SpeakingReview
 
 
 class Reply(StrictModel):
@@ -134,12 +191,12 @@ class TopicStartRequest(StrictModel):
 class TextAttemptRequest(StrictModel):
     request_id: UUID
     turn: int = Field(ge=0)
-    text: str = Field(min_length=1, max_length=1500)
+    text: str = Field(min_length=1, max_length=6000)
     history_version: int = Field(default=0, ge=0)
 
 
 class EditRequest(StrictModel):
-    text: str = Field(min_length=1, max_length=1500)
+    text: str = Field(min_length=1, max_length=6000)
 
 
 class ContinueRequest(StrictModel):

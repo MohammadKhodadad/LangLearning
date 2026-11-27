@@ -1,0 +1,173 @@
+[
+  {
+    "id": "fr-a2-01-qa", "version": 2, "level": 26, "cefr": "A2",
+    "unit_title": "Make an invitation", "title": "Your ideal afternoon together",
+    "subtitle": "One question, one extended plan", "type": "Question & answer", "category": "qa", "minimum_replies": 1,
+    "scenario": "Ask one broad question inviting a connected plan for an afternoon with a friend: activity, time, reason and invitation. The learner gives one uninterrupted answer, with an optional 2-3 minute target. Use simple A2 language and accept invented details. Do not interview them or ask follow-ups. Feedback should compare their actual answer to A2 expectations and suggest simple organization, reasons, connectors and gap-repair phrases. They may redo the same answer.",
+    "opening": "Ask exactly one broad A2 question: Comment organiserais-tu un après-midi avec un ami pour lui donner envie de venir ?",
+    "objectives": [
+      {"id": "activity", "description": "Propose a specific shared activity"},
+      {"id": "reason", "description": "Explain availability or a choice with a reason"},
+      {"id": "invitation", "description": "Make an invitation with an activity and a time"}
+    ],
+    "vocabulary": [{"word": "inviter", "meaning": "to invite"}, {"word": "libre", "meaning": "available"}, {"word": "ensemble", "meaning": "together"}, {"word": "proposer", "meaning": "to suggest"}],
+    "grammar": ["Invite with tu veux + infinitive.", "Explain a choice with parce que and offer an alternative."],
+    "phrases": ["Tu veux prendre un café samedi ?", "Je suis libre l'après-midi.", "Je préfère dimanche parce que je travaille samedi."],
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2", "https://www.lexique.org/"],
+    "review_status": "Original A2 practice task; educator review pending. Not a CEFR certification."
+  },
+  {
+    "id": "fr-a2-01-explanation", "version": 1, "level": 26, "cefr": "A2",
+    "unit_title": "Make an invitation", "title": "Explain your invitation",
+    "subtitle": "Present a plan and why it works", "type": "Explain something", "category": "explanation", "minimum_replies": 2,
+    "scenario": "Invite a connected explanation of an afternoon the learner wants to organize with a friend: the activity, the suggested time and why it is a good idea. Let the learner explain in three or four short A2 sentences, then ask a single clarification about their proposal. Accept invented arrangements. Do not supply a full model answer or break the initial explanation into a list of questions.",
+    "opening": "Ask for a connected explanation with one question: Tu peux expliquer ton idée de sortie avec un ami en quelques phrases ?",
+    "objectives": [
+      {"id": "plan", "description": "Describe the proposed activity and time"},
+      {"id": "reason", "description": "Explain why the plan is suitable"},
+      {"id": "invite", "description": "Invite the other person to join"}
+    ],
+    "vocabulary": [{"word": "sortie", "meaning": "outing"}, {"word": "ensemble", "meaning": "together"}, {"word": "inviter", "meaning": "to invite"}, {"word": "libre", "meaning": "available"}],
+    "grammar": ["Present a plan with aller + infinitive.", "Connect an invitation and its reason with parce que."],
+    "phrases": ["On va prendre un café samedi.", "C'est une bonne idée parce que nous sommes libres.", "Tu veux venir avec moi ?"],
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2", "https://www.lexique.org/"],
+    "review_status": "Original A2 practice task; educator review pending. Not a CEFR certification."
+  },
+  {
+    "id": "fr-a2-01-image", "version": 1, "level": 26, "cefr": "A2",
+    "unit_title": "Make an invitation", "title": "Meet at this café",
+    "subtitle": "Describe a place and invite a friend", "type": "Describe a photo", "category": "image-description", "minimum_replies": 3,
+    "scenario": "Use the actual attached café seating photograph. Invite the learner to describe visible furniture and its arrangement, then imagine inviting a friend to meet here. Separate visible facts from invented meeting plans. Ask one question at a time and keep A2 language. Do not infer prices, opening hours, sound levels or a location from the photo. A preference can be personal rather than objectively provable.",
+    "opening": "Ask one question about the attached photo: Comment décrirais-tu cet endroit à un ami ?",
+    "objectives": [
+      {"id": "scene", "description": "Describe at least two visible details"},
+      {"id": "position", "description": "Explain where something is in the scene"},
+      {"id": "invite", "description": "Invite a friend to meet here with a proposed time"}
+    ],
+    "vocabulary": [{"word": "table", "meaning": "table"}, {"word": "chaise", "meaning": "chair"}, {"word": "près", "meaning": "near"}, {"word": "retrouver", "meaning": "to meet up with"}],
+    "grammar": ["Describe a scene with il y a and près de / à côté de.", "Invite someone with tu veux + infinitive."],
+    "phrases": ["Il y a plusieurs tables.", "Les chaises sont autour de la table.", "Tu veux me retrouver ici samedi ?"],
+    "image": {
+      "id": "cafe-interior", "filename": "cafe-interior.jpg", "alt": "Tables and chairs inside a café.",
+      "author": "Andy Li", "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_Floral_Cafe_2026-02-25.jpg",
+      "license": "CC0-1.0", "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "0d2c61c52865eaacbde5d70369602d7b2a7a796e438ae8e7dcd115c62f0c9c9d"
+    },
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2", "https://www.lexique.org/"],
+    "review_status": "Original A2 practice task with a cropped CC0 photo; educator review pending. Not a CEFR certification."
+  },
+  {
+    "id": "fr-a2-02-qa", "version": 2, "level": 27, "cefr": "A2",
+    "unit_title": "Agree on a time and place", "title": "Plan a meeting without confusion",
+    "subtitle": "Explain an arrangement in one answer", "type": "Question & answer", "category": "qa", "minimum_replies": 1,
+    "scenario": "Ask one broad question about arranging a meeting when the friend cannot come at the originally planned time. Invite one connected answer with a new day and time, a clear meeting point and confirmation of the changed plan. The learner may speak for 2-3 minutes as a target, not a requirement. Keep A2 language, accept invented details and avoid private addresses or real schedules. Do not ask follow-ups. Provide level-appropriate speaking feedback and allow redo of the same answer.",
+    "opening": "Ask exactly one question: Ton ami n'est plus libre samedi matin, alors comment lui expliquerais-tu un nouveau rendez-vous ?",
+    "objectives": [
+      {"id": "time", "description": "Propose a day and time"},
+      {"id": "place", "description": "Describe a clear meeting point"},
+      {"id": "change", "description": "Adjust and confirm an arrangement"}
+    ],
+    "vocabulary": [{"word": "retrouver", "meaning": "to meet up with"}, {"word": "confirmer", "meaning": "to confirm"}, {"word": "heure", "meaning": "time or hour"}, {"word": "devant", "meaning": "in front of"}, {"word": "près", "meaning": "near"}],
+    "grammar": ["Use à for meeting times.", "Clarify a place with devant / près de and confirm with d'accord."],
+    "phrases": ["On se retrouve mardi à dix heures.", "Près de l'entrée, ça te va ?", "D'accord, je confirme pour onze heures."],
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2", "https://www.lexique.org/"],
+    "review_status": "Original A2 practice task; educator review pending. Not a CEFR certification."
+  },
+  {
+    "id": "fr-a2-02-explanation", "version": 1, "level": 27, "cefr": "A2",
+    "unit_title": "Agree on a time and place", "title": "Explain where we should meet",
+    "subtitle": "Give a clear plan in your own words", "type": "Explain something", "category": "explanation", "minimum_replies": 2,
+    "scenario": "Ask the learner to explain a meeting arrangement in three or four connected A2 sentences: day, time, exact point and a useful identifying detail. Let them speak before asking one clarification. They may invent the place; do not demand a real address or judge directions against a map. Encourage practical clarity and a confirmation, not an elaborate itinerary.",
+    "opening": "Ask one question inviting a connected explanation: Tu peux expliquer où et quand nous allons nous retrouver ?",
+    "objectives": [
+      {"id": "time", "description": "State a meeting day and time"},
+      {"id": "landmark", "description": "Explain the meeting point with a useful landmark"},
+      {"id": "confirm", "description": "Clarify or confirm the arrangement"}
+    ],
+    "vocabulary": [{"word": "entrée", "meaning": "entrance"}, {"word": "devant", "meaning": "in front of"}, {"word": "confirmer", "meaning": "to confirm"}, {"word": "rendez-vous", "meaning": "appointment or meeting"}],
+    "grammar": ["Explain an arrangement with aller + infinitive.", "Locate a meeting point with devant / à côté de / près de."],
+    "phrases": ["Nous allons nous retrouver samedi à quinze heures.", "Le rendez-vous est devant l'entrée.", "Je confirme : samedi à quinze heures."],
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2", "https://www.lexique.org/"],
+    "review_status": "Original A2 practice task; educator review pending. Not a CEFR certification."
+  },
+  {
+    "id": "fr-a2-02-image", "version": 1, "level": 27, "cefr": "A2",
+    "unit_title": "Agree on a time and place", "title": "Find a meeting point in the park",
+    "subtitle": "Describe landmarks and agree where to meet", "type": "Describe a photo", "category": "image-description", "minimum_replies": 3,
+    "scenario": "Use the actual attached photograph of park benches and a path. Ask the learner to describe visible landmarks, explain which visible spot they would choose to meet at and propose a meeting time. Hypothetical meeting plans are welcome but must be distinguished from visible facts. Do not invent a park entrance, map, exact location or unseen facilities. Ask one A2 question per turn.",
+    "opening": "Ask one question grounded in the photo: Quel endroit sur cette photo choisirais-tu pour un rendez-vous ?",
+    "objectives": [
+      {"id": "landmarks", "description": "Describe at least two visible landmarks"},
+      {"id": "point", "description": "Locate a clear meeting point using the photo"},
+      {"id": "time", "description": "Propose and confirm a meeting time"}
+    ],
+    "vocabulary": [{"word": "banc", "meaning": "bench"}, {"word": "chemin", "meaning": "path"}, {"word": "arbre", "meaning": "tree"}, {"word": "près", "meaning": "near"}],
+    "grammar": ["Describe positions with près de / à côté de.", "Arrange a meeting with on se retrouve + place and time."],
+    "phrases": ["Il y a un banc près du chemin.", "On se retrouve à côté de ce banc.", "Samedi à dix heures, ça te va ?"],
+    "image": {
+      "id": "park-bench", "filename": "park-bench.jpg", "alt": "A bench and a path in a park.",
+      "author": "Andy Li", "source_url": "https://commons.wikimedia.org/wiki/File:A_bench_at_Hove_Park_2026-11-03.jpg",
+      "license": "CC0-1.0", "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "a8effc8c92d889446fa46e4d77de93167cee3ee2f32aeb8c94b46106f572e595"
+    },
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2", "https://www.lexique.org/"],
+    "review_status": "Original A2 practice task with a CC0 photo; educator review pending. Not a CEFR certification."
+  },
+  {
+    "id": "fr-a2-03-qa", "version": 2, "level": 28, "cefr": "A2",
+    "unit_title": "Compare and choose", "title": "Which afternoon would you choose?",
+    "subtitle": "Compare and justify in one extended answer", "type": "Question & answer", "category": "qa", "minimum_replies": 1,
+    "scenario": "Present two explicitly invented options: a free quiet park walk or a café visit costing six euros. Ask one broad question inviting a comparison, a preference with reasons, and consideration of a friend's different preference. The learner gives one uninterrupted answer, aiming for 2-3 minutes if comfortable. Keep A2 language and do not ask follow-ups. Feedback should help organize comparisons and reasons with simple connectors, paraphrase and useful forms within A2. Allow redo.",
+    "opening": "Ask exactly one A2 question: Entre une promenade gratuite au parc et un café à six euros, quel choix proposerais-tu à un ami qui préfère l'autre option ?",
+    "objectives": [
+      {"id": "compare", "description": "Compare the two options"},
+      {"id": "reason", "description": "Explain a preference with a reason"},
+      {"id": "exchange", "description": "Consider the other person's different preference"}
+    ],
+    "vocabulary": [{"word": "préférer", "meaning": "to prefer"}, {"word": "choisir", "meaning": "to choose"}, {"word": "gratuit", "meaning": "free of charge"}, {"word": "cher", "meaning": "expensive"}, {"word": "calme", "meaning": "quiet"}],
+    "grammar": ["Compare with plus / moins + adjective + que.", "Explain preferences with préférer and parce que."],
+    "phrases": ["Le parc est moins cher que le café.", "Je préfère marcher parce que j'aime être dehors.", "Et toi, qu'est-ce que tu préfères ?"],
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2", "https://www.lexique.org/"],
+    "review_status": "Original A2 practice task; educator review pending. Not a CEFR certification."
+  },
+  {
+    "id": "fr-a2-03-explanation", "version": 1, "level": 28, "cefr": "A2",
+    "unit_title": "Compare and choose", "title": "Explain your choice",
+    "subtitle": "Compare two activities and defend your preference", "type": "Explain something", "category": "explanation", "minimum_replies": 2,
+    "scenario": "Invite the learner to explain a choice between two familiar activities of their own, such as reading at home and meeting a friend. Ask for three or four connected A2 sentences naming the options, making a comparison and giving a reason. Then ask one clarification or ask them to consider a different circumstance. Accept a simple personal preference; do not demand debate-level argumentation or supply the explanation yourself.",
+    "opening": "Invite a connected explanation with one question: Entre deux activités que tu aimes, laquelle choisis-tu pour ce week-end et pourquoi ?",
+    "objectives": [
+      {"id": "options", "description": "Present two familiar options"},
+      {"id": "comparison", "description": "Make a simple comparison"},
+      {"id": "reason", "description": "Explain the chosen option with a reason"}
+    ],
+    "vocabulary": [{"word": "activité", "meaning": "activity"}, {"word": "préférer", "meaning": "to prefer"}, {"word": "agréable", "meaning": "pleasant"}, {"word": "proche", "meaning": "nearby"}],
+    "grammar": ["Compare options with plus / moins + adjective + que.", "Connect ideas with mais and parce que."],
+    "phrases": ["J'aime lire, mais je préfère voir un ami.", "Cette activité est plus agréable que l'autre.", "Je choisis le parc parce qu'il est proche."],
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2", "https://www.lexique.org/"],
+    "review_status": "Original A2 practice task; educator review pending. Not a CEFR certification."
+  },
+  {
+    "id": "fr-a2-03-image", "version": 1, "level": 28, "cefr": "A2",
+    "unit_title": "Compare and choose", "title": "An afternoon by the pond",
+    "subtitle": "Describe the scene and choose an activity", "type": "Describe a photo", "category": "image-description", "minimum_replies": 3,
+    "scenario": "Use the actual attached park-pond photograph. Elicit visible details and their positions. Then invite a personal comparison between walking here and relaxing at home, followed by a reason for the choice. Make clear that these activities are hypothetical; do not invent benches, birds, people or facilities in the scene. Keep one question per turn and concrete A2 language.",
+    "opening": "Ask one question about the attached photo: Quels détails remarques-tu dans ce paysage ?",
+    "objectives": [
+      {"id": "details", "description": "Describe at least two visible details and their positions"},
+      {"id": "compare", "description": "Compare an activity here with another familiar option"},
+      {"id": "preference", "description": "Explain which activity you prefer and why"}
+    ],
+    "vocabulary": [{"word": "étang", "meaning": "pond"}, {"word": "herbe", "meaning": "grass"}, {"word": "arbre", "meaning": "tree"}, {"word": "promenade", "meaning": "walk"}, {"word": "préférer", "meaning": "to prefer"}],
+    "grammar": ["Describe the scene with autour de / devant / derrière.", "Compare with plus / moins + adjective + que and give a reason."],
+    "phrases": ["Il y a des arbres autour de l'étang.", "Une promenade ici est plus agréable que rester chez moi.", "Je préfère marcher parce que j'aime la nature."],
+    "image": {
+      "id": "park-pond", "filename": "park-pond.jpg", "alt": "A pond surrounded by grass and trees.",
+      "author": "Aethonatic", "source_url": "https://commons.wikimedia.org/wiki/File:Broadnook_Park_pond_-_29_May_2026.jpg",
+      "license": "CC0-1.0", "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "127a7f6ada63eff32f1ee29f45c49c043a44d18d590a31a581791112dbd5874b"
+    },
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2", "https://www.lexique.org/"],
+    "review_status": "Original A2 practice task with a CC0 photo; educator review pending. Not a CEFR certification."
+  }
+]

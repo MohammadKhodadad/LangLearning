@@ -20,6 +20,26 @@ export interface Lesson {
   unit_title: string;
   vocabulary: { word: string; meaning: string }[];
   grammar: string[];
+  category: "conversation" | "qa" | "explanation" | "image-description";
+  minimum_replies: number;
+  image: {
+    id: string;
+    alt: string;
+    author: string;
+    source_url: string;
+    license: string;
+    license_url: string;
+  } | null;
+}
+
+export interface TaskProgress {
+  lesson_id: string;
+  goals_done: number;
+  goals_total: number;
+  accepted_replies: number;
+  minimum_replies: number;
+  percent: number;
+  complete: boolean;
 }
 
 export interface Feedback {
@@ -32,6 +52,13 @@ export interface Feedback {
     kind: "grammar" | "vocabulary" | "optional";
   }[];
   demonstrated: string[];
+  speaking?: {
+    level_comparison: string;
+    strengths: string;
+    next_steps: string[];
+    upgrades: { original: string; improved: string; explanation: string }[];
+    connectors: { word: string; meaning: string }[];
+  } | null;
 }
 
 export interface Attempt {
@@ -87,10 +114,12 @@ export interface Config {
   speeds: number[];
   configured: boolean;
   max_recording_seconds: number;
+  qa_max_recording_seconds: number;
 }
 
 export interface Curriculum {
   lessons: Lesson[];
   sessions: SessionSummary[];
   bands: string[];
+  task_progress: Record<string, TaskProgress>;
 }

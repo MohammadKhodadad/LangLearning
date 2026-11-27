@@ -9,7 +9,7 @@ export class VoiceRecorder {
       && typeof globalThis.MediaRecorder !== "undefined";
   }
 
-  async start(onStop: (audio: Blob) => void, onError: (message: string) => void): Promise<void> {
+  async start(onStop: (audio: Blob) => void, onError: (message: string) => void, maxSeconds = 60): Promise<void> {
     this.stream = await navigator.mediaDevices.getUserMedia({ audio: true });
     const mimeType = ["audio/webm;codecs=opus", "audio/mp4", "audio/ogg;codecs=opus"]
       .find((type) => MediaRecorder.isTypeSupported(type));
@@ -34,7 +34,7 @@ export class VoiceRecorder {
         onError("Recording failed. Check your microphone or use text input.");
       };
       this.recorder.start();
-      this.limitTimer = setTimeout(() => this.stop(), 60000);
+      this.limitTimer = setTimeout(() => this.stop(), maxSeconds * 1000);
     } catch (error) {
       this.release();
       throw error;

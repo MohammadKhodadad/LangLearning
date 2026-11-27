@@ -1,9 +1,11 @@
+import json
 import sqlite3
 from collections.abc import Iterator
 from contextlib import contextmanager
 from pathlib import Path
 
-from .schemas import Session, SessionSummary
+from .progress import task_progress
+from .schemas import Lesson, Session, SessionSummary, TaskProgress
 
 
 class StorageConflict(Exception):
@@ -86,3 +88,26 @@ class Storage:
                 (session_id, self.owner_id),
             )
         return result.rowcount > 0
+
+    def task_progress(self, lessons: dict[str, Lesson]) -> dict[str, TaskProgress]:
+        best = {key: task_progress(lesson, [], 0) for key, lesson in lessons.items()}
+        with self.connect() as connection:
+            rows = connection.execute(
+                "SELECT json_extract(payload, '$.lesson.id'), "
+                "json_extract(payload, '$.achieved'), "
+                "(SELECT COUNT(*) FROM json_each(s.payload, '$.attempts') "
+                "WHERE json_extract(value, '$.accepted') = 1) "
+                "FROM sessions AS s WHERE owner_id IS ?",
+                (self.owner_id,),
+            )
+            for lesson_id, achieved, replies in rows:
+                lesson = lessons.get(lesson_id)
+                if lesson is None:
+                    continue
+                candidate = task_progress(lesson, json.loads(achieved or "[]"), replies)
+                previous = best[lesson_id]
+                if (candidate.complete, candidate.percent, candidate.goals_done, candidate.accepted_replies) > (
+                    previous.complete, previous.percent, previous.goals_done, previous.accepted_replies,
+                ):
+                    best[lesson_id] = candidate
+        return best

@@ -2,6 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from uuid import uuid4
+from unittest.mock import AsyncMock
 
 from backend.app.conversation import Conversation, ConversationError
 from backend.app.curriculum import load_lessons, topic_lesson
@@ -58,6 +59,41 @@ class ConversationTests(unittest.IsolatedAsyncioTestCase):
 
     async def submit(self, text: str = "Bonjour, je m'appelle Jo.") -> Session:
         return await self.engine.submit(self.session.id, str(uuid4()), 0, text=text)
+
+    async def test_single_answer_qa_finishes_without_followup_and_redo_reopens_same_question(self):
+        lesson = load_lessons(ROOT / "curriculum")["fr-a2-01-qa"]
+        session = await self.engine.start(str(uuid4()), lesson, "test")
+        question = session.messages[0].text
+        text = "Je propose un café samedi parce que nous sommes libres. " * 40
+        pending = await self.engine.submit(session.id, str(uuid4()), 0, text=text)
+        replies_before = self.provider.reply_count
+        accepted = await self.engine.advance(session.id, pending.attempts[-1].id, str(uuid4()))
+        self.assertEqual(accepted.status, "finished")
+        self.assertEqual(accepted.turn, 1)
+        self.assertEqual(len(accepted.messages), 2)
+        self.assertEqual(self.provider.reply_count, replies_before)
+        with self.assertRaises(ConversationError):
+            await self.engine.submit(session.id, str(uuid4()), 1, text="Encore.")
+        reopened = await self.engine.rewrite(
+            session.id, accepted.messages[-1].id, str(uuid4()), 0, "redo",
+        )
+        self.assertEqual(reopened.status, "active")
+        self.assertEqual(reopened.turn, 0)
+        self.assertEqual(reopened.messages[0].text, question)
+        self.assertEqual(reopened.achieved, [])
+
+    async def test_long_answers_are_allowed_only_for_single_answer_qa(self):
+        text = "Bonjour. " * 200
+        with self.assertRaises(ConversationError) as error:
+            await self.submit(text)
+        self.assertEqual(error.exception.status, 422)
+        lesson = load_lessons(ROOT / "curriculum")["fr-a2-01-qa"]
+        session = await self.engine.start(str(uuid4()), lesson, "test")
+        await self.engine.submit(session.id, str(uuid4()), 0, text=text)
+        self.provider.transcribe = AsyncMock(return_value=text)
+        await self.engine.submit(session.id, str(uuid4()), 0, audio=b"audio", content_type="audio/webm")
+        with self.assertRaises(ConversationError):
+            await self.engine.submit(self.session.id, str(uuid4()), 0, audio=b"audio", content_type="audio/webm")
 
     async def test_retry_does_not_advance_and_only_accepted_attempt_enters_context(self):
         first = await self.submit("Je appelle Jo.")

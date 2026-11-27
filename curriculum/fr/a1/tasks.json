@@ -1,0 +1,59 @@
+[
+  {
+    "id": "fr-a1-01-qa", "version": 2, "level": 1, "cefr": "A1",
+    "unit_title": "First introductions", "title": "Get to know each other",
+    "subtitle": "One question, one extended introduction", "type": "Question & answer", "category": "qa", "minimum_replies": 1,
+    "scenario": "Ask one broad question inviting a personal introduction with a name, country, interests and a simple everyday detail. Let the learner answer uninterrupted. A 2-3 minute answer is an optional practice target, not an A1 requirement; short basic phrases are appropriate. Invented details are welcome. Do not ask follow-ups or request sensitive information. Feedback helps the learner organize basic ideas and use simple linking or repair phrases at A1. They may redo the same answer.",
+    "opening": "Greet the learner and ask exactly one question: Bonjour ! Comment te présenterais-tu à une nouvelle personne ?",
+    "objectives": [
+      {"id": "introduce", "description": "Introduce yourself with a name and country"},
+      {"id": "like", "description": "Say something you like"},
+      {"id": "detail", "description": "Add a simple detail about everyday life"}
+    ],
+    "vocabulary": [{"word": "nom", "meaning": "name"}, {"word": "pays", "meaning": "country"}, {"word": "aimer", "meaning": "to like"}, {"word": "parler", "meaning": "to speak"}],
+    "grammar": ["Introduce yourself with je m'appelle / je suis.", "Use j'aime + a noun or infinitive."],
+    "phrases": ["Je m'appelle Jo.", "Je suis du Canada.", "J'aime lire."],
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1", "https://www.lexique.org/"],
+    "review_status": "Original practice task; educator review pending. Not a CEFR certification."
+  },
+  {
+    "id": "fr-a1-01-explanation", "version": 1, "level": 1, "cefr": "A1",
+    "unit_title": "First introductions", "title": "Introduce yourself in a few sentences",
+    "subtitle": "Your first connected explanation", "type": "Explain something", "category": "explanation", "minimum_replies": 2,
+    "scenario": "Invite a short self-introduction in two or three simple French sentences: name, country and something the learner likes. Let the learner give a connected answer rather than eliciting each sentence separately. Then ask one gentle clarification about their introduction. Accept invented details, valid alternatives and beginner language. Provide a starter only if they need support.",
+    "opening": "Ask in short A1 French for a small introduction, with one question: Tu peux te présenter en deux ou trois phrases ?",
+    "objectives": [
+      {"id": "name", "description": "Say your name in a complete sentence"},
+      {"id": "country", "description": "Say where you are from"},
+      {"id": "interest", "description": "Add something you like to do"}
+    ],
+    "vocabulary": [{"word": "présenter", "meaning": "to introduce"}, {"word": "habiter", "meaning": "to live"}, {"word": "aimer", "meaning": "to like"}],
+    "grammar": ["Build a short introduction with je m'appelle, je suis and j'aime.", "Connect two ideas with et."],
+    "phrases": ["Je m'appelle Jo et je suis du Canada.", "J'aime écouter de la musique."],
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1", "https://www.lexique.org/"],
+    "review_status": "Original practice task; educator review pending. Not a CEFR certification."
+  },
+  {
+    "id": "fr-a1-01-image", "version": 1, "level": 1, "cefr": "A1",
+    "unit_title": "First introductions", "title": "A little coffee scene",
+    "subtitle": "Name and describe what you can see", "type": "Describe a photo", "category": "image-description", "minimum_replies": 3,
+    "scenario": "Use the actual attached coffee photograph. Invite the learner to name visible objects, give a simple color or size description and place one object in relation to another. Keep questions at A1, one per turn. Do not list the objects for the learner before they try. Do not infer the city or the identity of anyone from the source credit. Guide patiently with a sentence starter if needed.",
+    "opening": "Ask in simple French, without describing the answer: Qu'est-ce que tu vois sur la photo ?",
+    "objectives": [
+      {"id": "objects", "description": "Name at least two visible objects"},
+      {"id": "describe", "description": "Describe a visible object with a simple adjective"},
+      {"id": "position", "description": "Say where one object is"}
+    ],
+    "vocabulary": [{"word": "tasse", "meaning": "cup"}, {"word": "cuillère", "meaning": "spoon"}, {"word": "table", "meaning": "table"}, {"word": "blanc", "meaning": "white"}],
+    "grammar": ["Name things with il y a / c'est.", "Use a simple adjective and sur / dans / à côté de."],
+    "phrases": ["Il y a une tasse.", "La tasse est blanche.", "La tasse est sur la table."],
+    "image": {
+      "id": "coffee-cup", "filename": "coffee-cup.jpg", "alt": "A cup of coffee on a café table.",
+      "author": "Edward", "source_url": "https://commons.wikimedia.org/wiki/File:Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg,_Berlin.jpg",
+      "license": "CC0-1.0", "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "48539393758b882b109a72670f7068fbf85504ea10ad54c8ee1839543d914512"
+    },
+    "source_urls": ["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1", "https://www.lexique.org/"],
+    "review_status": "Original practice task with a CC0 photo; educator review pending. Not a CEFR certification."
+  }
+]

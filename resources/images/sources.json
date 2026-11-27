@@ -1,0 +1,414 @@
+{
+  "images": [
+    {
+      "id": "coffee-cup",
+      "filename": "coffee-cup.jpg",
+      "alt": "A cup of coffee on a café table.",
+      "author": "Edward",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg,_Berlin.jpg",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "48539393758b882b109a72670f7068fbf85504ea10ad54c8ee1839543d914512"
+    },
+    {
+      "id": "cafe-interior",
+      "filename": "cafe-interior.jpg",
+      "alt": "Tables and chairs inside a café.",
+      "author": "Andy Li",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_Floral_Cafe_2026-02-25.jpg",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "0d2c61c52865eaacbde5d70369602d7b2a7a796e438ae8e7dcd115c62f0c9c9d"
+    },
+    {
+      "id": "park-pond",
+      "filename": "park-pond.jpg",
+      "alt": "A pond surrounded by grass and trees.",
+      "author": "Aethonatic",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Broadnook_Park_pond_-_29_May_2026.jpg",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "127a7f6ada63eff32f1ee29f45c49c043a44d18d590a31a581791112dbd5874b"
+    },
+    {
+      "id": "park-bench",
+      "filename": "park-bench.jpg",
+      "alt": "A bench and a path in a park.",
+      "author": "Andy Li",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_bench_at_Hove_Park_2026-11-03.jpg",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sha256": "a8effc8c92d889446fa46e4d77de93167cee3ee2f32aeb8c94b46106f572e595"
+    }
+  ],
+  "sources": {
+    "coffee-cup": {
+      "page_id": 83738053,
+      "title": "File:Cup of coffee in Café Butter - Prenzlauer Berg, Berlin.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg%2C_Berlin.jpg/960px-Cup_of_coffee_in_Caf%C3%A9_Butter_-_Prenzlauer_Berg%2C_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "retrieved_at": "2026-11-26T20:05:25.416534+00:00",
+      "modifications": "Wikimedia-generated 960px thumbnail, saved locally without further changes.",
+      "metadata": {
+        "DateTime": {
+          "value": "2019-11-07 07:35:12",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Cup of coffee in Café Butter - Prenzlauer Berg, Berlin",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Cups of coffee in Germany|Cuisine of Berlin|Spoons|CC-Zero|Self-published work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Cup of coffee in Café Butter - Prenzlauer Berg, Berlin",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2019-10-27 15:01:53",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Edward\" title=\"User:Edward\">Edward</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Zero, Public Domain Dedication",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "cafe-interior": {
+      "page_id": 185015027,
+      "title": "File:Interior of Floral Cafe 2026-02-25.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Interior_of_Floral_Cafe_2026-02-25.jpg/960px-Interior_of_Floral_Cafe_2026-02-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "retrieved_at": "2026-11-26T20:05:26.090176+00:00",
+      "modifications": "Cropped Wikimedia's 960x723 thumbnail to rectangle x=480, y=400, width=480, height=245 and re-encoded as JPEG. The crop removes framed pictures, menu boards and branded display items; only the seating area is used.",
+      "metadata": {
+        "DateTime": {
+          "value": "2026-02-25 21:27:52",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Interior of Floral Cafe 2026-02-25",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "CC-Zero|Self-published work|Restaurants in the United Kingdom photographed in 2026|Files with coordinates missing SDC location of creation (50° N, 1° W)|February 2026 in West Sussex|England photographs taken on 2026-02-25|2026 in Worthing|Interiors of cafés in West Sussex|Floral Cafe, Rowlands Road, Worthing",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "GPSLatitude": {
+          "value": "50.809803",
+          "source": "commons-desc-page"
+        },
+        "GPSLongitude": {
+          "value": "-0.378886",
+          "source": "commons-desc-page"
+        },
+        "GPSMapDatum": {
+          "value": "WGS-84",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "interior of Floral Cafe",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2026-02-25 10:13:44",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Onthewings\" title=\"User:Onthewings\">Andy Li</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Zero, Public Domain Dedication",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "park-pond": {
+      "page_id": 193316551,
+      "title": "File:Broadnook Park pond - 29 May 2026.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Broadnook_Park_pond_-_29_May_2026.jpg/960px-Broadnook_Park_pond_-_29_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "retrieved_at": "2026-11-26T20:05:26.375381+00:00",
+      "modifications": "Wikimedia-generated 960px thumbnail, saved locally without further changes.",
+      "metadata": {
+        "DateTime": {
+          "value": "2026-06-03 14:12:16",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Broadnook Park pond - 29 May 2026",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Taken with Canon EOS 100D|CC-Zero|Uploaded with VicuñaUploader|Files with coordinates missing SDC location of creation (52° N, 2° W)|Ponds in Leicestershire|May 2026 in Leicestershire|England photographs taken on 2026-05-29|Photographs by Aethonatic in May 2026|Broadnook Park",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "GPSLatitude": {
+          "value": "52.701322",
+          "source": "commons-desc-page"
+        },
+        "GPSLongitude": {
+          "value": "-1.127856",
+          "source": "commons-desc-page"
+        },
+        "GPSMapDatum": {
+          "value": "WGS-84",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "A pond at Broadnook Park.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2026-05-29 14:36",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Aethonatic\" title=\"User:Aethonatic\">Aethonatic</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Zero, Public Domain Dedication",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    },
+    "park-bench": {
+      "page_id": 203417939,
+      "title": "File:A bench at Hove Park 2026-11-03.jpg",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/A_bench_at_Hove_Park_2026-11-03.jpg/960px-A_bench_at_Hove_Park_2026-11-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "retrieved_at": "2026-11-26T20:05:26.691776+00:00",
+      "modifications": "Wikimedia-generated 960px thumbnail, saved locally without further changes.",
+      "metadata": {
+        "DateTime": {
+          "value": "2026-11-18 10:12:46",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "A bench at Hove Park 2026-11-03",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "CC-Zero|Hove Park|Self-published work|Gardens and parks in autumn|Benches in East Sussex|Files with coordinates missing SDC location of creation (50° N, 1° W)|Park benches in England|November 2026 in East Sussex|England photographs taken on 2026-11-03",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "GPSLatitude": {
+          "value": "50.845792",
+          "source": "commons-desc-page"
+        },
+        "GPSLongitude": {
+          "value": "-0.174017",
+          "source": "commons-desc-page"
+        },
+        "GPSMapDatum": {
+          "value": "WGS-84",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "a bench at Hove Park",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2026-11-03 12:29:20",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Onthewings\" title=\"User:Onthewings\">Andy Li</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Zero, Public Domain Dedication",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    }
+  },
+  "rights_note": "CC0 own-work declarations verified on each Commons file page. No license attribution is required; source/author credit is retained voluntarily. No endorsement is implied. Review other rights before repurposing an image."
+}

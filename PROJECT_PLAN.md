@@ -46,7 +46,7 @@ Real-time voice, avatars, social features, leaderboards, payments, native mobile
 
 1. **Listen:** Replay the partner's message when needed.
 2. **Record:** Click Record and speak. Cancel recording discards it without sending.
-3. **Stop and submit:** Click Stop & send to submit immediately; reaching the 60-second limit also stops and submits. No separate preview or Send click is required. Retain the recording for preview/resend only if submission fails.
+3. **Stop and submit:** Click Stop & send to submit immediately; reaching the 60-second limit (180 seconds for single-answer Q&A) also stops and submits. No separate preview or Send click is required. Retain the recording for preview/resend only if submission fails.
 4. **Transcribe:** Show what the app understood.
 5. **Review:** Display feedback on the submitted response.
 6. **Choose:** Retry the response or continue to the partner's next turn.
@@ -100,7 +100,7 @@ End with:
 - Up to three useful corrections or expressions to revisit.
 - A recommended next lesson or targeted review.
 
-Allow ending early and resuming later. Do not force a learner to finish a fixed number of turns when the goal has already been demonstrated.
+Allow ending early. Ending practice is separate from task completion: all learning goals and a small minimum number of accepted replies must be demonstrated in one saved practice. Keep offering relevant follow-ups in conversational tasks if goals are met before the reply minimum. Q&A ends after accepting one answer, without a follow-up; all goals must be in that answer for task completion. A finished practice can be reopened through message revision.
 
 ## 3. Curriculum structure
 
@@ -124,6 +124,19 @@ Each app level contains **three conversation lessons**:
 3. **Transfer challenge:** A new variation demonstrating the same skills independently.
 
 The complete roadmap therefore contains **150 levels and 450 lessons**, not 450 lessons to generate and ship immediately.
+
+### Selectable task categories (starter implementation)
+
+- **Conversation:** retain guided, scenario and transfer variants; minimum 3 accepted replies.
+- **Q&A:** one broad question and one extended answer, targeting 2-3 minutes without enforcing a minimum duration. Allow redo of the same answer. Feedback prioritizes level-appropriate exam speaking strategies, connectors, gap repair and better forms, with a transcript-based CEFR comparison. NCLC and CEFR are separate scales; no official rating or pronunciation/fluency assessment is claimed. Minimum 1 accepted answer demonstrating all goals. Existing version-1 snapshots preserve their original multi-turn flow.
+- **Explain something:** the learner gives a connected explanation and answers a follow-up; minimum 2 accepted replies.
+- **Describe a photo:** describe visible details and use the level's language goals; minimum 3 accepted replies. The model receives the actual photo for grounded feedback.
+
+Add only one task of each new category to **A1 level 1 and A2 levels 26-28**, for 12 new tasks. Other categories show coming-later states. Further expansion is deferred.
+
+Display each task's best single-practice percentage, goals and accepted replies across all user-owned history. Give goal coverage and capped reply progress equal weight. Require both thresholds for completion; never combine separate practices into a fake complete task. Revisions and deletion recompute progress from remaining evidence. Complete a level when all available tasks, including all conversation variants, are complete; planned tasks do not count.
+
+Use small locally stored own-work CC0 photographs with verified per-file source/license metadata, hashes and visible voluntary credits. Avoid identifiable people and prominent protected artwork; record crops and other modifications. Current assets live in `resources\images`, independently of the CC BY-SA reference bank. No generated illustrations or remote runtime image fetches are required.
 
 Every fifth level includes a checkpoint within its transfer challenge, reviewing earlier objectives. Every CEFR band ends with a broader conversation checkpoint.
 
@@ -452,7 +465,7 @@ Do not begin with PDF uploads, video ingestion, URL scraping, embeddings, or ret
 - Delete temporary recordings after transcription, including failure cleanup; persist text attempts by default.
 - Keep recording playback in browser memory until submission. Retaining recordings for long-term replay is a separate opt-in feature.
 - Provide session/history deletion and a clear explanation of what is stored.
-- Limit audio uploads initially to 60 seconds and 10 MB, enforced server-side with clear UI guidance.
+- Stop browser recordings at 60 seconds, or 180 seconds for single-answer Q&A; enforce 10 MB uploads server-side with clear UI guidance. Duration is not independently decoded by the server.
 - Validate supported audio formats and return actionable errors for unsupported recordings.
 - Configure provider timeouts, bounded retries, request concurrency, and usage limits.
 - Track request duration, provider usage/cost where available, and error categories without conversation content.

@@ -1,10 +1,12 @@
+import base64
+import hashlib
 import json
 import unittest
 
 import httpx
 
 from backend.app.providers import OpenAIProvider, ProviderError
-from backend.app.schemas import Reply, Session
+from backend.app.schemas import Attempt, Message, Reply, Session
 from backend.app.curriculum import load_lessons
 from backend.tests.test_conversation import ROOT
 
@@ -32,9 +34,9 @@ class ProviderTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(body["model"], "chosen-model")
             self.assertEqual(body["response_format"]["type"], "json_schema")
             self.assertTrue(body["response_format"]["json_schema"]["strict"])
-            return httpx.Response(200, json={"choices": [{"message": {"content": '{"text":"Bonjour !"}'}}]})
+            return httpx.Response(200, json={"choices": [{"message": {"content": '{"text":"Bonjour ! Comment ça va ?"}'}}]})
         self.transport(handler)
-        self.assertEqual(await self.provider.reply(self.session), "Bonjour !")
+        self.assertEqual(await self.provider.reply(self.session), "Bonjour ! Comment ça va ?")
 
     async def test_a2_language_targets_reach_reply_and_feedback_prompts(self):
         self.session.lesson = load_lessons(ROOT / "curriculum")["fr-a2-07-guided"]
@@ -90,11 +92,11 @@ class ProviderTests(unittest.IsolatedAsyncioTestCase):
 
         def handler(request):
             requests.append(request)
-            content = '{"text":' if len(requests) == 1 else '{"text":"Bonjour !"}'
+            content = '{"text":' if len(requests) == 1 else '{"text":"Bonjour ! Comment ça va ?"}'
             return httpx.Response(200, json={"choices": [{"message": {"content": content}}]})
 
         self.transport(handler)
-        self.assertEqual(await self.provider.reply(self.session), "Bonjour !")
+        self.assertEqual(await self.provider.reply(self.session), "Bonjour ! Comment ça va ?")
         self.assertEqual(len(requests), 2)
 
     async def test_multiple_questions_are_retried_as_one_coach_turn(self):
@@ -137,6 +139,158 @@ class ProviderTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(b"".join([chunk async for chunk in response.aiter_bytes()]), b"audio")
         finally:
             await response.aclose()
+
+    async def test_speech_pacing_is_consistent_for_streamed_and_buffered_audio(self):
+        self.provider.speech_model = "gpt-4o-mini-tts"
+        payloads = []
+
+        def handler(request):
+            payloads.append(json.loads(request.content))
+            return httpx.Response(200, content=b"audio", headers={"content-type": "audio/mpeg"})
+
+        self.transport(handler)
+        text = "Bonjour. Qu'est-ce que tu proposes pour ce week-end ?"
+        self.assertEqual(await self.provider.speech(text), b"audio")
+        response = await self.provider.open_speech_stream(text)
+        try:
+            self.assertEqual(b"".join([chunk async for chunk in response.aiter_bytes()]), b"audio")
+        finally:
+            await response.aclose()
+        self.assertEqual(payloads[0], payloads[1])
+        self.assertEqual(payloads[0]["input"], text)
+        self.assertEqual(payloads[0]["voice"], "coral")
+        self.assertEqual(payloads[0]["response_format"], "mp3")
+        self.assertEqual(payloads[0]["speed"], 1.0)
+        self.assertTrue(payloads[0]["instructions"].strip())
+
+    async def test_legacy_speech_models_do_not_receive_unsupported_instructions(self):
+        payloads = []
+
+        def handler(request):
+            payloads.append(json.loads(request.content))
+            return httpx.Response(200, content=b"audio")
+
+        self.transport(handler)
+        for model in ("tts-1", "tts-1-hd"):
+            self.provider.speech_model = model
+            await self.provider.speech("Bonjour.")
+            response = await self.provider.open_speech_stream("Bonjour.")
+            await response.aclose()
+            self.assertEqual(payloads[-2], payloads[-1])
+            self.assertEqual(payloads[-1]["model"], model)
+            self.assertEqual(payloads[-1]["speed"], 1.0)
+            self.assertNotIn("instructions", payloads[-1])
+
+    async def test_photo_bytes_reach_both_reply_and_feedback(self):
+        self.session.lesson = load_lessons(ROOT / "curriculum")["fr-a1-01-image"]
+        calls = []
+
+        def handler(request):
+            body = json.loads(request.content)
+            photo_messages = [message for message in body["messages"] if isinstance(message["content"], list)]
+            self.assertEqual(len(photo_messages), 1)
+            image_url = photo_messages[0]["content"][1]["image_url"]
+            self.assertEqual(image_url["detail"], "low")
+            data = base64.b64decode(image_url["url"].removeprefix("data:image/jpeg;base64,"))
+            self.assertEqual(hashlib.sha256(data).hexdigest(), self.session.lesson.image.sha256)
+            self.assertIn("Do not invent people", body["messages"][0]["content"])
+            calls.append(body)
+            result = {"text": "Qu'est-ce que tu vois ?"} if len(calls) == 1 else {
+                "encouragement": "You named visible objects.", "corrected": "Il y a une tasse et une cuillère.",
+                "corrections": [], "demonstrated": ["objects"],
+            }
+            return httpx.Response(200, json={"choices": [{"message": {"content": json.dumps(result)}}]})
+
+        self.transport(handler)
+        await self.provider.reply(self.session)
+        await self.provider.feedback(self.session, "Il y a une tasse et une cuillère.")
+        self.assertEqual(len(calls), 2)
+
+    async def test_qa_continues_until_reply_minimum_even_when_goals_are_met(self):
+        self.session.lesson = load_lessons(ROOT / "curriculum")["fr-a2-01-qa"].model_copy(
+            update={"version": 1, "minimum_replies": 6},
+        )
+        self.session.achieved = [goal.id for goal in self.session.lesson.objectives]
+        self.session.messages = [Message(id="learner", role="user", text="Je suis libre samedi.")]
+        self.session.attempts = [
+            Attempt(id=str(index), turn=index, original_text="Oui.", text="Oui.", accepted=True)
+            for index in range(5)
+        ]
+        policies = []
+
+        def handler(request):
+            messages = json.loads(request.content)["messages"]
+            policies.append(messages[0]["content"] + "\n" + messages[-1]["content"])
+            text = "À quelle heure ?" if len(policies) == 1 else "Bravo, tu as terminé cette pratique !"
+            return httpx.Response(200, json={"choices": [{"message": {"content": json.dumps({"text": text})}}]})
+
+        self.transport(handler)
+        await self.provider.reply(self.session)
+        self.assertIn("Task complete: False", policies[0])
+        self.assertIn("minimum required: 6", policies[0])
+        self.assertIn("The task is not complete yet", policies[0])
+        self.session.attempts.append(Attempt(id="sixth", turn=5, original_text="Oui.", text="Oui.", accepted=True))
+        await self.provider.reply(self.session)
+        self.assertIn("Task complete: True", policies[1])
+        self.assertIn("Accepted replies: 6", policies[1])
+        self.assertIn("without asking a new question", policies[1])
+
+    async def test_premature_closing_and_post_completion_questions_are_retried(self):
+        for complete in (False, True):
+            self.session.achieved = [goal.id for goal in self.session.lesson.objectives] if complete else []
+            self.session.attempts = [
+                Attempt(id=str(index), turn=index, original_text="Oui.", text="Oui.", accepted=True)
+                for index in range(self.session.lesson.minimum_replies if complete else 0)
+            ]
+            self.session.messages = [Message(id="last", role="user", text="Oui.")]
+            calls = []
+
+            def handler(request):
+                calls.append(json.loads(request.content))
+                question = (len(calls) == 1) == complete
+                text = "Et toi ?" if question else "Bravo, tu as terminé !"
+                return httpx.Response(200, json={"choices": [{"message": {"content": json.dumps({"text": text})}}]})
+
+            await self.provider.close()
+            self.transport(handler)
+            reply = await self.provider.reply(self.session)
+            self.assertEqual(reply.count("?"), 0 if complete else 1)
+            self.assertEqual(len(calls), 2)
+
+    async def test_extended_qa_requires_level_grounded_speaking_feedback(self):
+        self.session.lesson = load_lessons(ROOT / "curriculum")["fr-a2-01-qa"]
+        calls = []
+        text = "Je propose un café samedi parce que nous sommes libres. " * 40
+        review = {
+            "level_comparison": "At A2, your simple sentences and parce que give a clear reason.",
+            "strengths": "You give a plan and a reason.",
+            "next_steps": ["Add an invitation with a time."],
+            "upgrades": [{"original": "Je propose un café samedi", "improved": "On peut prendre un café samedi",
+                          "explanation": "An optional simple invitation form."}],
+            "connectors": [{"word": "d'abord", "meaning": "Use this to introduce your first idea."}],
+        }
+
+        def handler(request):
+            body = json.loads(request.content)
+            calls.append(body)
+            result = {"encouragement": "A clear start.", "corrected": text,
+                      "corrections": [], "demonstrated": ["activity", "reason"]}
+            if len(calls) == 2:
+                result["speaking"] = review
+            return httpx.Response(200, json={"choices": [{"message": {"content": json.dumps(result)}}]})
+
+        self.transport(handler)
+        feedback = await self.provider.feedback(self.session, text)
+        self.assertEqual(feedback.corrected, text)
+        self.assertEqual(feedback.speaking.level_comparison, review["level_comparison"])
+        self.assertEqual(len(calls), 2)
+        self.assertIn("Speaking comparison target (A2)", calls[0]["messages"][0]["content"])
+        self.assertIn("ONE question and ONE extended answer", calls[0]["messages"][0]["content"])
+        self.assertIn("do not claim equivalence", calls[0]["messages"][0]["content"])
+        self.assertIn("Do not assess pronunciation", calls[0]["messages"][0]["content"])
+        self.assertGreater(calls[0]["max_completion_tokens"], 700)
+        schema = calls[0]["response_format"]["json_schema"]["schema"]
+        self.assertIn("speaking", schema["required"])
 
 
 if __name__ == "__main__":

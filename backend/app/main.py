@@ -19,6 +19,7 @@ from starlette.middleware.trustedhost import TrustedHostMiddleware
 from .conversation import Conversation, ConversationError
 from .auth import Auth, AuthError, COOKIE_NAME, Credentials, Login, SESSION_SECONDS, SignupRequest
 from .curriculum import load_lessons, topic_lesson
+from .images import IMAGE_ROOT, load_images
 from .providers import OpenAIProvider, ProviderError
 from .schemas import (
     ContinueRequest, EditRequest, RegenerateRequest, ReviseMessageRequest, RewriteRequest,
@@ -227,17 +228,27 @@ async def config():
         "speeds": [0.65, 0.8, 1, 1.15],
         "configured": bool(os.getenv("OPENAI_API_KEY", "").strip()),
         "max_recording_seconds": 60,
+        "qa_max_recording_seconds": 180,
     }
 
 
 @app.get("/api/curriculum")
 async def curriculum(request: Request):
-    sessions = engine(request).storage.summaries()
+    storage = engine(request).storage
     return {
         "lessons": list(LESSONS.values()),
-        "sessions": sessions,
+        "sessions": storage.summaries(),
+        "task_progress": storage.task_progress(LESSONS),
         "bands": ["A1", "A2", "B1", "B2", "C1", "C2"],
     }
+
+
+@app.get("/api/images/{image_id}")
+async def task_image(image_id: str):
+    image = load_images().get(image_id)
+    if image is None:
+        raise HTTPException(404, "This task photo is not available.")
+    return FileResponse(IMAGE_ROOT / image.filename, media_type="image/jpeg")
 
 
 @app.post("/api/sessions", response_model=Session)

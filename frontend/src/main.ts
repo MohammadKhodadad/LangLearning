@@ -6,7 +6,7 @@ import { VoiceRecorder } from "./audio";
 import { adjustmentDialog, messageTools } from "./conversation-controls";
 import type { Adjustment } from "./conversation-controls";
 import { escape } from "./ui";
-import type { Attempt, Config, Curriculum, Lesson, Message, Session } from "./types";
+import type { Attempt, Config, Curriculum, Lesson, Message, Session, TaskProgress } from "./types";
 
 const mount = document.querySelector<HTMLDivElement>("#app");
 if (!mount) throw new Error("Application root is missing.");
@@ -65,6 +65,13 @@ let curriculum: Curriculum | null = null;
 let session: Session | null = null;
 let view: "home" | "path" | "progress" = "home";
 let selectedBand = preference("band", "A1");
+const selectedCategories = new Map<number, Lesson["category"]>();
+const categories: { id: Lesson["category"]; label: string }[] = [
+  { id: "conversation", label: "Conversation" },
+  { id: "qa", label: "Q&A" },
+  { id: "explanation", label: "Explain something" },
+  { id: "image-description", label: "Describe a photo" },
+];
 let selectedModel = preference("model", "");
 let speed = Number(preference("speed", "1"));
 let busy = "";
@@ -151,12 +158,52 @@ function header(): string {
 
 function lessonCard(lesson: Lesson, index: number): string {
   const names = ["Say your first bonjour", "Meet someone new", "Make it your own"];
-  const title = lesson.cefr === "A1" && lesson.level === 1 ? names[index] ?? lesson.title : lesson.title;
+  const title = lesson.cefr === "A1" && lesson.level === 1 && lesson.category === "conversation" ? names[index] ?? lesson.title : lesson.title;
+  const progress = progressFor(lesson);
   return `<button class="lesson-card" data-action="brief" data-id="${lesson.id}" ${disabled()}>
     <span class="lesson-card-top"><span class="lesson-glyph glyph-${index}">${icon(["chat", "book", "spark"][index] ?? "chat")}</span><span class="card-arrow">${icon("arrow")}</span></span>
     <span class="lesson-kind">${escape(lesson.type)}</span><strong>${escape(title)}</strong><span class="lesson-subtitle">${escape(lesson.subtitle)}</span>
-    <span class="lesson-meta">${escape(lesson.cefr)} · Level ${lesson.level}<span>5–10 min</span></span>
+    <span class="task-card-progress"><span>${progress.complete ? "Complete" : progress.percent ? `${progress.percent}% practiced` : "Not started"}</span>
+      <progress max="100" value="${progress.percent}" aria-label="${escape(title)} progress"></progress>
+      <small>${progress.goals_done}/${progress.goals_total} goals · ${progress.accepted_replies}/${progress.minimum_replies} accepted replies</small></span>
+    <span class="lesson-meta">${escape(lesson.cefr)} · Level ${lesson.level}<span>${lesson.category === "qa" ? "10–15" : "5–10"} min</span></span>
   </button>`;
+}
+
+function progressFor(lesson: Lesson): TaskProgress {
+  const progress = curriculum?.task_progress[lesson.id];
+  if (!progress) throw new Error(`Progress is missing for task ${lesson.id}. Reload the app.`);
+  return progress;
+}
+
+function levelCompletion(lessons: Lesson[]): string {
+  return `${lessons.filter((lesson) => progressFor(lesson).complete).length}/${lessons.length} tasks complete`;
+}
+
+function categoryTasks(lessons: Lesson[]): string {
+  const level = lessons[0]?.level;
+  if (level === undefined) return "";
+  const selected = selectedCategories.get(level) ?? "conversation";
+  const available = lessons.filter((lesson) => lesson.category === selected);
+  return `<div class="task-categories" role="group" aria-label="Task category for level ${level}">${categories.map((category) => {
+    const tasks = lessons.filter((lesson) => lesson.category === category.id);
+    return `<button class="task-category ${selected === category.id ? "current" : ""}" data-action="category" data-level="${level}" data-id="${category.id}" aria-pressed="${selected === category.id}" ${disabled()}>
+      ${category.label}<small>${tasks.length ? levelCompletion(tasks) : "Coming later"}</small></button>`;
+  }).join("")}</div>
+  ${available.length ? `<div class="lesson-grid ${available.length === 1 ? "single-task" : ""}">${available.map(lessonCard).join("")}</div>` : '<p class="category-planned">This task category is coming later for this level. Choose another category to practice now.</p>'}`;
+}
+
+function taskPhoto(lesson: Lesson, id: string): string {
+  const image = lesson.image;
+  if (!image) return "";
+  return `<figure class="task-photo" id="${id}"><img src="/api/images/${encodeURIComponent(image.id)}" alt="${escape(image.alt)}">
+    <figcaption>Photo: <a href="${escape(image.source_url)}" target="_blank" rel="noopener noreferrer">${escape(image.author)} · Wikimedia Commons</a>
+    · <a href="${escape(image.license_url)}" target="_blank" rel="noopener noreferrer">${escape(image.license)}</a>${image.id === "cafe-interior" ? " · Cropped to the seating area" : ""}</figcaption></figure>`;
+}
+
+function practiceComplete(current: Session): boolean {
+  return current.lesson.objectives.every((goal) => current.achieved.includes(goal.id))
+    && current.turn >= current.lesson.minimum_replies;
 }
 
 function bandLessons(band = selectedBand): Lesson[] {
@@ -189,7 +236,7 @@ function home(): string {
     <p class="hero-description">Find your words, one conversation at a time.<br>A patient coach. Your own pace. Room to try again.</p>
     ${bandPicker()}
     <div class="section-label"><h2>${selectedBand === "A1" ? "Let's start with a bonjour" : "Everyday French, a little further"}</h2><span>${escape(selectedBand)} · FIRST CHAPTER</span></div>
-    <div class="lesson-grid">${lessons.filter((lesson) => lesson.level === firstLevel).map(lessonCard).join("")}</div>
+    ${categoryTasks(lessons.filter((lesson) => lesson.level === firstLevel))}
     <div class="path-banner"><span class="path-banner-icon">${icon("path")}</span><div><strong>A path, not just a chat.</strong><p>Small, guided lessons that build on each other. Start right where you are.</p></div><button class="text-button" data-action="path">Explore the path ${icon("arrow")}</button></div>
     <div class="home-note">${icon("volume")} Listen. Speak. Try again. <span>No rush, no pressure.</span></div>
   </section>`;
@@ -205,27 +252,38 @@ function pathView(): string {
   return `<section class="content-page"><div class="eyebrow">YOUR FRENCH JOURNEY</div><h1>A little further,<br><em>every day.</em></h1>
     <p class="hero-description">A structured path from first words to confident conversations.</p>
     ${bandPicker()}
-    <p class="muted">Expand a level to choose guided practice, a scenario, or a transfer challenge. You can start at any available level.</p>
+    <p class="muted">Expand a level and choose a task category. Complete every available task to complete the level; planned tasks do not count. You can start anywhere.</p>
     ${[...levels].map(([level, lessons]) => {
-      const first = lessons[0];
+      const first = lessons.find((lesson) => lesson.category === "conversation");
       const objective = first?.objectives[0];
       if (!first || !objective) throw new Error(`Level ${level} has no lesson objectives.`);
       return `<details class="path-unit" id="path-level-${level}">
-      <summary class="path-level"><span class="level-number">${String(level).padStart(2, "0")}</span><div><span class="eyebrow">${escape(selectedBand)} · LEVEL ${level}</span><h2>${escape(first.unit_title || first.title)}</h2><p>${escape(objective.description)}</p></div><span class="tag">${lessons.length} lessons · Expand</span></summary>
-      <div class="lesson-grid">${lessons.map(lessonCard).join("")}</div></details>`;
+      <summary class="path-level"><span class="level-number">${String(level).padStart(2, "0")}</span><div><span class="eyebrow">${escape(selectedBand)} · LEVEL ${level}</span><h2>${escape(first.unit_title || first.title)}</h2><p>${escape(objective.description)}</p></div><span class="tag">${levelCompletion(lessons)} · Expand</span></summary>
+      ${categoryTasks(lessons)}</details>`;
     }).join("")}
-    <p class="muted callout">A2 has 25 levels and 75 original lessons, including five review challenges. A1 currently has three pilot lessons; B1–C2 remain planned. Educator review is pending. App progress is not a CEFR certification.</p>
+    <p class="muted callout">Conversation practice has 75 A2 lessons and three A1 pilots. Q&A, explanation and photo tasks are available at A1 level 1 and A2 levels 26–28 only. More categories and B1–C2 come later. Educator review is pending; progress is not CEFR certification.</p>
   </section>`;
 }
 
 function progressView(): string {
   const history = curriculum?.sessions ?? [];
-  const finished = history.filter((item) => item.status === "finished");
+  const lessons = bandLessons();
+  const levels = [...new Set(lessons.map((lesson) => lesson.level))];
+  const complete = lessons.filter((lesson) => progressFor(lesson).complete).length;
+  const completeLevels = levels.filter((level) => lessons.filter((lesson) => lesson.level === level).every((lesson) => progressFor(lesson).complete)).length;
   return `<section class="content-page"><div class="eyebrow">LOOK HOW FAR YOU'VE COME</div><h1>Small steps.<br><em>Real progress.</em></h1>
     <p class="hero-description">Your practice is worth showing up for. No streaks to lose.</p>
-    <div class="stats-grid"><div><strong>${history.length}</strong><span>Conversations</span></div><div><strong>${finished.length}</strong><span>Sessions finished</span></div><div><strong>${history.reduce((sum, item) => sum + item.achieved, 0)}</strong><span>Objectives demonstrated*</span></div></div>
-    <p class="muted">*Across your latest 50 sessions, including repeated practice. AI feedback is a learning aid, not a proficiency assessment.</p>
-    <h2 class="progress-title">Your recent practice</h2>
+    ${bandPicker()}
+    <div class="stats-grid"><div><strong>${complete}/${lessons.length}</strong><span>${escape(selectedBand)} tasks complete</span></div><div><strong>${completeLevels}/${levels.length}</strong><span>Levels complete</span></div><div><strong>${lessons.filter((lesson) => !progressFor(lesson).complete && progressFor(lesson).percent > 0).length}</strong><span>Tasks in progress</span></div></div>
+    <p class="muted">Completion needs all goals and the minimum accepted replies in one practice. Progress uses your best saved practice for each task across all history, not just the latest 50. Goals and reply progress each contribute half. Rewriting or deleting that practice can reduce progress.</p>
+    <div class="level-progress-list">${levels.map((level) => {
+      const tasks = lessons.filter((lesson) => lesson.level === level);
+      return `<div class="level-progress"><h2>Level ${level} <span>${levelCompletion(tasks)}</span></h2>
+      ${tasks.map((lesson) => `<button class="task-progress-row" data-action="brief" data-id="${lesson.id}" ${disabled()}><span>${escape(lesson.title)}<small>${escape(lesson.type)}</small></span>
+      <span>${progressFor(lesson).complete ? "Complete" : `${progressFor(lesson).percent}%`}<progress max="100" value="${progressFor(lesson).percent}" aria-label="${escape(lesson.title)} progress"></progress></span></button>`).join("")}</div>`;
+    }).join("")}</div>
+    <h2 class="progress-title">Your recent practice · all bands</h2>
+    <p class="muted">Latest 50 conversations. Ending a session early does not complete a task.</p>
     ${history.length ? history.map((item) => `<div class="progress-row"><button data-action="restore" data-id="${item.id}" ${disabled()}><span>${icon("chat")}${escape(item.title)}</span><small>${item.achieved}/${item.objectives} objectives · ${item.status === "finished" ? "Finished" : "In progress"} ${icon("arrow")}</small></button><button class="icon-button delete-session" data-action="confirm-delete" data-id="${item.id}" aria-label="Delete ${escape(item.title)}" ${disabled()}>${icon("trash")}</button></div>`).join("") : '<div class="empty-progress">Your story starts with one conversation.<button class="primary" data-action="home">Find your first lesson '+icon("arrow")+"</button></div>"}
   </section>`;
 }
@@ -247,16 +305,37 @@ function messageView(message: Message): string {
     </div></article>`;
 }
 
+function singleAnswer(lesson: Lesson): boolean {
+  return lesson.category === "qa" && lesson.version >= 2;
+}
+
+function responseLimit(): number {
+  return session && singleAnswer(session.lesson) ? 6000 : 1500;
+}
+
+function recordingLimit(): number {
+  return session && singleAnswer(session.lesson)
+    ? config?.qa_max_recording_seconds ?? 180 : config?.max_recording_seconds ?? 60;
+}
+
 function feedbackView(attempt: Attempt, actionable: boolean): string {
   const feedback = attempt.feedback;
   if (!feedback) {
     return `<div class="feedback"><p>Your response is saved. Feedback is still needed.</p>${actionable ? `<button class="primary small" data-action="evaluate" data-id="${attempt.id}" ${disabled()}>Retry feedback ${icon("refresh")}</button>` : ""}</div>`;
   }
   const actualCorrections = feedback.corrections.filter((correction) => correction.kind !== "optional");
+  const speaking = feedback.speaking;
+  const qa = session && singleAnswer(session.lesson);
   return `<div class="feedback ${actualCorrections.length ? "has-corrections" : "well-done"}">
+    ${speaking ? `<section class="speaking-review" aria-label="Speaking practice feedback"><h3>Build a stronger spoken answer · ${escape(session?.lesson.cefr ?? "")}</h3>
+      <p><strong>What worked:</strong> ${escape(speaking.strengths)}</p><p><strong>Compared with ${escape(session?.lesson.cefr ?? "")}:</strong> ${escape(speaking.level_comparison)}</p>
+      <h4>For your next try</h4><ul>${speaking.next_steps.map((step) => `<li>${escape(step)}</li>`).join("")}</ul>
+      ${speaking.upgrades.length ? `<h4>Better forms · optional</h4>${speaking.upgrades.map((upgrade) => `<div class="speaking-upgrade"><p lang="fr">${escape(upgrade.original)} → <strong>${escape(upgrade.improved)}</strong></p><p class="explanation">${escape(upgrade.explanation)}</p></div>`).join("")}` : ""}
+      ${speaking.connectors.length ? `<h4>Connect ideas & find your words</h4><ul>${speaking.connectors.map((item) => `<li><strong lang="fr">${escape(item.word)}</strong> — ${escape(item.meaning)}</li>`).join("")}</ul>` : ""}
+      <p class="muted">Transcript-based practice feedback, not a pronunciation or fluency assessment. NCLC and CEFR are separate scales; this is not an official exam score.</p></section>` : ""}
     <div class="feedback-heading">${icon(actualCorrections.length ? "spark" : "check")} ${actualCorrections.length ? "A little adjustment" : "Nicely said"}</div><p>${escape(feedback.encouragement)}</p>
     ${feedback.corrections.length ? `<span class="feedback-caption">${actualCorrections.length ? "TRY SAYING" : "ANOTHER WAY TO SAY IT"}</span><p class="corrected" lang="fr">${escape(feedback.corrected)}</p>${feedback.corrections.map((correction) => `<p class="explanation">${correction.kind === "optional" ? "<strong>Optional:</strong> " : ""}${escape(correction.explanation)}</p>`).join("")}<button class="text-button correction-audio" data-action="play" data-kind="correction" data-id="${attempt.id}" ${audioLoading ? "disabled" : ""}>${icon("volume")}${audioLoading === attempt.id ? "Loading…" : playing === attempt.id ? "Pause correction" : "Listen to correction"}</button>` : ""}
-    ${actionable ? `<div class="feedback-actions"><button class="secondary small" data-action="retry" ${disabled()}>${icon("refresh")} Try again</button><button class="primary small" data-action="continue" data-id="${attempt.id}" ${disabled()}>Continue ${icon("arrow")}</button></div>` : ""}
+    ${actionable ? `<div class="feedback-actions"><button class="secondary small" data-action="retry" ${disabled()}>${icon("refresh")} ${qa ? "Redo answer" : "Try again"}</button><button class="primary small" data-action="continue" data-id="${attempt.id}" ${disabled()}>${qa ? "Accept & finish" : "Continue"} ${icon("arrow")}</button></div>` : ""}
   </div>`;
 }
 
@@ -264,16 +343,19 @@ function conversationView(): string {
   if (!session) return "";
   const pending = session.attempts.filter((attempt) => attempt.turn === session?.turn);
   const current = pending.at(-1);
-  const achieved = session.achieved.length;
+  const achieved = session.lesson.objectives.filter((goal) => session?.achieved.includes(goal.id)).length;
   return `<section class="conversation">
     <div class="lesson-header"><div><span class="eyebrow">${escape(session.lesson.cefr)} · ${session.lesson.type === "Topic practice" ? "YOUR TOPIC" : `LEVEL ${session.lesson.level}`} · ${escape(session.lesson.type.toUpperCase())}</span><h2>${escape(session.lesson.title)}</h2><p>${escape(session.model)} <span>·</span> ${session.coach_settings.difficulty === "lesson" ? "A conversation, at your pace." : session.coach_settings.difficulty === "easier" ? "Simpler words. A little more support." : "A little more challenge."}</p></div>
     ${session.status === "active" ? `<button class="secondary small" data-action="finish" ${disabled()}>Finish practice</button>` : '<span class="tag">Practice finished</span>'}</div>
     <details id="objectives" class="lesson-objectives"><summary>${icon("path")} Your conversation goals <span>${achieved}/${session.lesson.objectives.length}</span></summary><ul>${session.lesson.objectives.map((objective) => `<li class="${session?.achieved.includes(objective.id) ? "achieved" : ""}">${icon(session?.achieved.includes(objective.id) ? "check" : "chat")}${escape(objective.description)}</li>`).join("")}</ul></details>
+    <p class="task-criteria ${practiceComplete(session) ? "task-complete" : ""}">${practiceComplete(session) ? "Task complete" : "Task in progress"} · ${achieved}/${session.lesson.objectives.length} goals · ${session.turn}/${session.lesson.minimum_replies} accepted replies (minimum). Retries count only when you ${singleAnswer(session.lesson) ? "Accept & finish" : "Continue"}.</p>
+    ${singleAnswer(session.lesson) ? '<p class="qa-answer-guide">One question · one extended answer · redo as needed. Aim for 2–3 minutes, but shorter answers and text are welcome. All goals must be demonstrated in the accepted answer to complete this task.</p>' : ""}
+    ${taskPhoto(session.lesson, "conversation-photo")}
     ${lessonFocus(session.lesson, "conversation-focus")}
     <div class="chat-messages">${session.messages.map(messageView).join("")}
       ${pending.map((attempt, index) => `<article class="message user-message pending"><span class="message-label">YOU ${index ? "· RETRY" : ""} ${attempt.edited ? "· TRANSCRIPT EDITED" : ""}</span><p lang="fr">${escape(attempt.text)}</p>
         ${current?.id === attempt.id && session?.status === "active" ? `<button class="transcript-button" data-action="edit" data-id="${attempt.id}" ${disabled()}>That's not what I said</button>` : ""}
-        ${editing === attempt.id ? `<form class="edit-form" data-id="${attempt.id}"><label for="edit-text">Correct the transcript</label><textarea id="edit-text" name="transcript" maxlength="1500" required lang="fr">${escape(transcriptDraft)}</textarea><button class="primary small" type="submit" ${disabled()}>Save & check again</button><button class="text-button" type="button" data-action="cancel-edit">Cancel</button></form>` : feedbackView(attempt, current?.id === attempt.id && !retrying && session?.status === "active")}
+        ${editing === attempt.id ? `<form class="edit-form" data-id="${attempt.id}"><label for="edit-text">Correct the transcript</label><textarea id="edit-text" name="transcript" maxlength="${responseLimit()}" required lang="fr">${escape(transcriptDraft)}</textarea><button class="primary small" type="submit" ${disabled()}>Save & check again</button><button class="text-button" type="button" data-action="cancel-edit">Cancel</button></form>` : feedbackView(attempt, current?.id === attempt.id && !retrying && session?.status === "active")}
       </article>`).join("")}
       ${busy ? `<div class="processing" role="status"><span class="loading-dots"><i></i><i></i><i></i></span>${escape(busy)}</div>` : ""}
       ${session.status === "finished" ? summaryView() : ""}
@@ -283,9 +365,10 @@ function conversationView(): string {
 
 function summaryView(): string {
   if (!session) return "";
-  return `<div class="session-summary"><span class="summary-icon">${icon("check")}</span><h2>A little more confident.</h2><p>You showed up and practiced. That's a step forward.</p>
+  return `<div class="session-summary"><span class="summary-icon">${icon("check")}</span><h2>A little more confident.</h2><p>${singleAnswer(session.lesson) ? "This answer is finished. Use Redo from here on your response to try the same question again." : "You showed up and practiced. That's a step forward."}</p>
     <div class="summary-objectives">${session.lesson.objectives.map((objective) => `<p>${icon(session?.achieved.includes(objective.id) ? "check" : "refresh")}<span>${escape(objective.description)}<small>${session?.achieved.includes(objective.id) ? "Demonstrated in this conversation" : "Keep practicing this one"}</small></span></p>`).join("")}</div>
-    <button class="primary" data-action="home">Find your next conversation ${icon("arrow")}</button><p class="muted">Based on accepted responses. Ending a practice is not a CEFR assessment.</p></div>`;
+    <p class="task-criteria">${practiceComplete(session) ? "Task complete — all goals and the reply minimum reached." : `Task still in progress — ${session.turn}/${session.lesson.minimum_replies} accepted replies; all goals are also required.`}</p>
+    <button class="primary" data-action="home">Find your next task ${icon("arrow")}</button><p class="muted">Based on accepted responses. Ending a practice is not a CEFR assessment.</p></div>`;
 }
 
 function composer(): string {
@@ -293,11 +376,11 @@ function composer(): string {
   const pending = session?.attempts.some((attempt) => attempt.turn === session?.turn);
   const canRespond = session?.status === "active" && (!pending || retrying);
   return `<div class="composer-area">
-    ${session.status === "active" ? `<div class="composer-help">${session.lesson.phrases.length ? `<details id="hints" class="phrase-hints"><summary>${icon("spark")} A little help with your words</summary><div>${session.lesson.phrases.map((phrase) => `<span lang="fr">${escape(phrase)}</span>`).join("")}</div></details>` : '<span class="topic-turn-note">One thought at a time. Your coach will guide you.</span>'}${retrying ? `<button class="text-button" data-action="cancel-retry" ${disabled()}>Keep previous response</button>` : ""}</div>` : ""}
+    ${session.status === "active" ? `<div class="composer-help">${session.lesson.phrases.length ? `<details id="hints" class="phrase-hints"><summary>${icon("spark")} A little help with your words</summary><div>${session.lesson.phrases.map((phrase) => `<span lang="fr">${escape(phrase)}</span>`).join("")}</div></details>` : '<span class="topic-turn-note">One thought at a time. Your coach will guide you.</span>'}${session.lesson.image ? '<button class="text-button" data-action="view-photo">View photo</button>' : ""}${retrying ? `<button class="text-button" data-action="cancel-retry" ${disabled()}>Keep previous response</button>` : ""}</div>` : ""}
     <div class="composer ${recording ? "is-recording" : ""}">
       ${canRespond ? recorded ? `<div class="recording-preview"><audio controls src="${previewUrl}" aria-label="Preview your recording"></audio><button class="icon-button" data-action="discard" aria-label="Discard recording" ${disabled()}>${icon("trash")}</button><button class="primary" data-action="send-audio" ${disabled()}>Retry sending ${icon("arrow")}</button></div>`
-      : textMode ? `<form id="text-form"><label class="sr-only" for="response-text">Your response in French</label><textarea id="response-text" name="response" placeholder="Your words, in French…" lang="fr" rows="2" maxlength="1500" required ${busy ? "disabled" : ""}>${escape(responseDraft)}</textarea><div class="composer-controls"><button class="text-button" type="button" data-action="voice-mode" ${busy ? "disabled" : ""}>${icon("mic")} Use voice</button><button class="send-icon" type="submit" aria-label="Send text response" ${busy ? "disabled" : ""}>${icon("arrow")}</button></div></form>`
-      : `<div class="voice-composer"><div class="recording-instruction"><span class="${recording ? "recording-dot" : ""}">${recording ? "" : icon("mic")}</span><div><strong>${recording ? "Listening to you…" : retrying ? "Take your time. Try it once more." : "Your turn. Find your words."}</strong><small>${recording ? '<span id="recording-clock">0:00</span> / 1:00 · Stop to send, or cancel to discard.' : "Tap record, speak in French, then stop to send automatically."}</small></div></div><button class="${recording ? "stop-recording" : "record-button"}" data-action="${recording ? "stop" : "record"}" ${busy || audioLoading ? "disabled" : ""}>${icon(recording ? "stop" : "mic")}${recording ? "Stop & send" : "Record"}</button></div><div class="composer-controls"><span class="private-note">${recording ? "Your microphone is on." : "Your microphone is off until you record."}</span>${recording ? '<button class="text-button" data-action="cancel-recording">Cancel recording</button>' : `<button class="text-button" data-action="text-mode" ${disabled()}>${icon("keyboard")} Type instead</button>`}</div>`
+      : textMode ? `<form id="text-form"><label class="sr-only" for="response-text">Your response in French</label><textarea id="response-text" name="response" placeholder="Your words, in French…" lang="fr" rows="2" maxlength="${responseLimit()}" required ${busy ? "disabled" : ""}>${escape(responseDraft)}</textarea><div class="composer-controls"><button class="text-button" type="button" data-action="voice-mode" ${busy ? "disabled" : ""}>${icon("mic")} Use voice</button><button class="send-icon" type="submit" aria-label="Send text response" ${busy ? "disabled" : ""}>${icon("arrow")}</button></div></form>`
+      : `<div class="voice-composer"><div class="recording-instruction"><span class="${recording ? "recording-dot" : ""}">${recording ? "" : icon("mic")}</span><div><strong>${recording ? "Listening to you…" : retrying ? "Take your time. Try it once more." : "Your turn. Find your words."}</strong><small>${recording ? `<span id="recording-clock">0:00</span> / ${Math.floor(recordingLimit() / 60)}:00 · Stop to send, or cancel to discard.` : singleAnswer(session.lesson) ? "Aim for 2–3 minutes. Stop & send when ready; shorter answers are welcome." : "Tap record, speak in French, then stop to send automatically."}</small></div></div><button class="${recording ? "stop-recording" : "record-button"}" data-action="${recording ? "stop" : "record"}" ${busy || audioLoading ? "disabled" : ""}>${icon(recording ? "stop" : "mic")}${recording ? "Stop & send" : "Record"}</button></div><div class="composer-controls"><span class="private-note">${recording ? "Your microphone is on." : "Your microphone is off until you record."}</span>${recording ? '<button class="text-button" data-action="cancel-recording">Cancel recording</button>' : `<button class="text-button" data-action="text-mode" ${disabled()}>${icon("keyboard")} Type instead</button>`}</div>`
       : `<div class="inactive-composer">${icon("mic")}<span>${!session ? "Your next conversation starts with a little courage." : session.status === "finished" ? "Every conversation is a step forward." : "Review your feedback, then retry or continue."}</span><span class="inactive-record">${icon("arrow")}</span></div>`}
     </div>
     <p class="composer-footnote">${session ? "AI can make mistakes. Your coach is here to help, not to grade you." : "French, at your pace."}<span>Built for practice, not perfection.</span></p>
@@ -315,12 +398,14 @@ function topicComposer(): string {
 }
 
 function modal(): string {
-  if (adjustment) return adjustmentDialog(adjustment, busy, errorMessage);
+  if (adjustment) return adjustmentDialog(adjustment, busy, errorMessage, responseLimit());
   if (briefing) {
-    return `<dialog id="modal" aria-labelledby="modal-title"><button class="icon-button modal-close" data-action="close-modal" aria-label="Close lesson briefing" ${disabled()}>${icon("close")}</button><span class="modal-symbol">${icon("chat")}</span><div class="eyebrow">${escape(briefing.cefr)} · LEVEL ${briefing.level} · ${escape(briefing.type.toUpperCase())}</div><h2 id="modal-title">${escape(briefing.title)}</h2><p>${escape(briefing.subtitle)}. A short conversation with room to listen, try, and try again.</p><h3>By the end, you'll practice</h3><ul class="briefing-goals">${briefing.objectives.map((objective) => `<li>${icon("check")}${escape(objective.description)}</li>`).join("")}</ul>${lessonFocus(briefing, "briefing-focus")}<div class="briefing-settings"><span>${icon("spark")}${escape(selectedModel)}</span><span>${icon("volume")}${speed}× playback</span><span>5–10 minutes</span></div><p class="privacy-note">Your audio and conversation text are sent to OpenAI when you use AI features. Text history stays in this local app; recordings are not saved by the backend. Provider retention policies apply.</p>${!config?.configured ? '<p class="setup-notice">Add OPENAI_API_KEY to the root .env file and restart the backend to begin.</p>' : ""}<p class="muted pilot-note">${escape(briefing.review_status)}</p><button class="primary modal-start" data-action="start" ${!config?.configured || busy ? "disabled" : ""}>${busy ? escape(busy) : "Let's talk"} ${icon("arrow")}</button>${errorMessage ? `<p class="modal-error" role="alert">${escape(errorMessage)}</p>` : ""}</dialog>`;
+    return `<dialog id="modal" aria-labelledby="modal-title"><button class="icon-button modal-close" data-action="close-modal" aria-label="Close lesson briefing" ${disabled()}>${icon("close")}</button><span class="modal-symbol">${icon("chat")}</span><div class="eyebrow">${escape(briefing.cefr)} · LEVEL ${briefing.level} · ${escape(briefing.type.toUpperCase())}</div><h2 id="modal-title">${escape(briefing.title)}</h2><p>${escape(briefing.subtitle)}. Listen, try, and try again at your pace.</p>${taskPhoto(briefing, "briefing-photo")}<h3>By the end, you'll practice</h3><ul class="briefing-goals">${briefing.objectives.map((objective) => `<li>${icon("check")}${escape(objective.description)}</li>`).join("")}</ul>
+      <p class="task-criteria">${singleAnswer(briefing) ? "One question and one extended answer. Aim for 2–3 minutes; shorter answers and text input are welcome. Review level-matched speaking feedback, then redo or Accept & finish. All goals must be demonstrated in that accepted answer to complete the task." : `Complete all goals and at least ${briefing.minimum_replies} accepted replies in one practice. Explanations invite connected answers. Finish practice can end early without completing the task.`}</p>
+      ${lessonFocus(briefing, "briefing-focus")}<div class="briefing-settings"><span>${icon("spark")}${escape(selectedModel)}</span><span>${icon("volume")}${speed}× playback</span><span>${singleAnswer(briefing) ? "2–3 minute answer" : "5–10 minutes"}</span></div><p class="privacy-note">Your audio and conversation text${briefing.image ? ", plus this task photo," : ""} are sent to OpenAI when you use AI features. Text history stays in this local app; recordings are not saved by the backend. Provider retention policies apply.</p>${!config?.configured ? '<p class="setup-notice">Add OPENAI_API_KEY to the root .env file and restart the backend to begin.</p>' : ""}<p class="muted pilot-note">${escape(briefing.review_status)}</p><button class="primary modal-start" data-action="start" ${!config?.configured || busy ? "disabled" : ""}>${busy ? escape(busy) : "Let's talk"} ${icon("arrow")}</button>${errorMessage ? `<p class="modal-error" role="alert">${escape(errorMessage)}</p>` : ""}</dialog>`;
   }
   if (settingsOpen) {
-    return `<dialog id="modal" aria-labelledby="modal-title"><button class="icon-button modal-close" data-action="close-modal" aria-label="Close preferences">${icon("close")}</button><span class="modal-symbol">${icon("settings")}</span><h2 id="modal-title">Your pace. Your space.</h2><p>Choose the AI model in the header before starting a new lesson. Existing conversations keep their original model.</p><h3>Listening speed</h3><p>Use the header's speed control anytime. Playback changes immediately, without changing your lesson difficulty or recording speed. Your choice is remembered on this device.</p><h3>Privacy & storage</h3><p>Conversation text and progress are stored in the local SQLite database. Audio is sent to OpenAI for transcription, then discarded by this server. Speech is AI-generated. OpenAI's retention policies apply.</p><p>Delete individual conversations from My progress. Browser preferences stay on this device. Accounts keep practice private, but public hosting is not enabled.</p><h3>About this pilot</h3><p>Three A1 lessons and 75 A2 lessons are available. Educator review is pending. AI feedback can be wrong and does not certify your CEFR level.</p></dialog>`;
+    return `<dialog id="modal" aria-labelledby="modal-title"><button class="icon-button modal-close" data-action="close-modal" aria-label="Close preferences">${icon("close")}</button><span class="modal-symbol">${icon("settings")}</span><h2 id="modal-title">Your pace. Your space.</h2><p>Choose the AI model in the header before starting a new lesson. Existing conversations keep their original model.</p><h3>Listening speed</h3><p>Use the header's speed control anytime. Playback changes immediately, without changing your lesson difficulty or recording speed. Your choice is remembered on this device.</p><h3>Privacy & storage</h3><p>Conversation text and progress are stored in the local SQLite database. Audio is sent to OpenAI for transcription, then discarded by this server. Speech is AI-generated. OpenAI's retention policies apply.</p><p>Delete individual conversations from My progress. Browser preferences stay on this device. Accounts keep practice private, but public hosting is not enabled.</p><h3>About this pilot</h3>    <p>Three A1 conversations and 75 A2 conversations are available, plus 12 starter Q&A, explanation and photo tasks. Educator review is pending. AI feedback can be wrong and does not certify your CEFR level.</p></dialog>`;
   }
   return "";
 }
@@ -332,6 +417,8 @@ function render(): void {
   }
   const scroll = root.querySelector(".workspace");
   const scrollTop = scroll?.scrollTop ?? 0;
+  const followLatest = session !== null && scroll !== null
+    && scroll.scrollHeight - scroll.clientHeight - scrollTop <= 24;
   const active = document.activeElement;
   const focus = active instanceof HTMLTextAreaElement
     ? { id: active.id, start: active.selectionStart, end: active.selectionEnd }
@@ -345,11 +432,11 @@ function render(): void {
     ${session || view === "home" ? composer() : '<footer class="page-footer">Made for the joy of finding your words.</footer>'}
   </main>${modal()}`;
   const updatedScroll = root.querySelector(".workspace");
-  if (updatedScroll) updatedScroll.scrollTop = scrollTop;
   expanded.forEach((id) => {
     const detail = document.getElementById(id);
     if (detail instanceof HTMLDetailsElement) detail.open = true;
   });
+  if (updatedScroll) updatedScroll.scrollTop = followLatest ? updatedScroll.scrollHeight : scrollTop;
   const dialog = root.querySelector<HTMLDialogElement>("#modal");
   if (dialog) {
     dialog.showModal();
@@ -369,7 +456,7 @@ function render(): void {
 
 function scrollBottom(): void {
   const workspace = root.querySelector(".workspace");
-  if (workspace) workspace.scrollTo({ top: workspace.scrollHeight, behavior: "smooth" });
+  if (workspace) workspace.scrollTop = workspace.scrollHeight;
 }
 
 function stopAudio(): void {
@@ -479,6 +566,7 @@ function clearAccountState(): void {
   discardRecording();
   session = null;
   curriculum = null;
+  selectedCategories.clear();
   account = { user: null, csrf_token: null, legacy_count: 0 };
   accountMode = "login";
   setCsrfToken(null);
@@ -578,6 +666,10 @@ root.addEventListener("click", async (event) => {
     if (revealed.has(id)) revealed.delete(id); else revealed.add(id);
     render(); return;
   }
+  if (action === "view-photo") {
+    root.querySelector("#conversation-photo")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    return;
+  }
   if (busy || recording || audioLoading) return;
   if (action === "account-mode") {
     accountMode = accountMode === "login" ? "signup" : "login";
@@ -598,7 +690,16 @@ root.addEventListener("click", async (event) => {
     });
   } else if (action === "home" || action === "path" || action === "progress") {
     event.preventDefault();
-    navigate(action);
+    await run("Updating your progress…", async () => {
+      await refreshHistory();
+      navigate(action);
+    });
+  } else if (action === "category") {
+    const category = categories.find((item) => item.id === id);
+    const level = Number(target.dataset.level);
+    if (!category || !Number.isInteger(level)) return;
+    selectedCategories.set(level, category.id);
+    render();
   } else if (action === "band") {
     if (!bandLessons(id).length) {
       errorMessage = "This learning band is not available yet.";
@@ -674,6 +775,7 @@ root.addEventListener("click", async (event) => {
       setSession(await post<Session>(`/sessions/${sessionId}/continue`, { request_id: requestId, attempt_id: id }));
       discardRecording();
       stopAudio();
+      await refreshHistory();
     });
     await playLatestReply();
   } else if (action === "finish" && session) {
@@ -684,7 +786,7 @@ root.addEventListener("click", async (event) => {
       await refreshHistory();
     });
   } else if (action === "confirm-delete") {
-    if (!confirm("Delete this conversation and its saved feedback? This cannot be undone.")) return;
+    if (!confirm("Delete this conversation and its saved feedback? Task progress may decrease. This cannot be undone.")) return;
     await run("Deleting conversation…", async () => {
       await request<void>(`/sessions/${id}`, { method: "DELETE" });
       await refreshHistory();
@@ -723,7 +825,7 @@ root.addEventListener("click", async (event) => {
         clock = null;
         errorMessage = message;
         render();
-      });
+      }, recordingLimit());
       recording = true;
       recordingStarted = Date.now();
       clock = setInterval(() => {
@@ -849,6 +951,7 @@ root.addEventListener("submit", async (event) => {
       discardRecording();
       setSession(next);
       adjustment = null;
+      await refreshHistory();
     });
     if (change.mode === "regenerate") await playLatestReply();
   } else if (form.id === "text-form") {

@@ -11,7 +11,8 @@ from backend.tests.test_conversation import ROOT
 
 class CurriculumTests(unittest.TestCase):
     def test_a2_has_three_distinct_practice_modes_in_all_25_levels(self):
-        lessons = [lesson for lesson in load_lessons(ROOT / "curriculum").values() if lesson.cefr == "A2"]
+        lessons = [lesson for lesson in load_lessons(ROOT / "curriculum").values()
+                   if lesson.cefr == "A2" and lesson.category == "conversation"]
         levels = defaultdict(list)
         for lesson in lessons:
             levels[lesson.level].append(lesson)
@@ -55,3 +56,20 @@ class CurriculumTests(unittest.TestCase):
         self.assertEqual(restored.lesson.id, lesson["id"])
         self.assertEqual(restored.lesson.vocabulary, [])
         self.assertEqual(restored.lesson.grammar, [])
+        self.assertEqual(restored.lesson.category, "conversation")
+        self.assertEqual(restored.lesson.minimum_replies, 3)
+        self.assertIsNone(restored.lesson.image)
+
+    def test_new_categories_are_only_a_small_starter_set(self):
+        lessons = load_lessons(ROOT / "curriculum")
+        added = [lesson for lesson in lessons.values() if lesson.category != "conversation"]
+        self.assertEqual(len(added), 12)
+        for level in (1, 26, 27, 28):
+            tasks = [lesson for lesson in added if lesson.level == level]
+            self.assertEqual({lesson.category for lesson in tasks}, {"qa", "explanation", "image-description"})
+            self.assertEqual(len(tasks), 3)
+            qa = next(lesson for lesson in tasks if lesson.category == "qa")
+            self.assertEqual(qa.minimum_replies, 1)
+            self.assertTrue(qa.single_answer)
+            self.assertTrue(all(len(lesson.objectives) == 3 for lesson in tasks))
+        self.assertEqual({lesson.level for lesson in added}, {1, 26, 27, 28})

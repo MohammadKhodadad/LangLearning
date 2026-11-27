@@ -11,7 +11,9 @@ Listen, record a reply, review helpful corrections, then retry or continue. Choo
 - Pitch-preserving playback speed, remembered on your device.
 - Three original A1 introduction lessons: guided, scenario, and transfer practice.
 - A full A2 practice band: 25 app levels (26-50), 75 original conversations, vocabulary/grammar focus, and five review challenges.
-- Microphone recording with automatic submission on Stop, cancellation before submission, and a 60-second browser limit.
+- Four selectable task categories: conversation, single-answer Q&A, explanation, and photo description. The three new categories have one task each at A1 level 1 and A2 levels 26-28 (12 new tasks).
+- Per-task and per-level completion, based on all saved practice rather than only recent history.
+- Microphone recording with automatic submission on Stop, cancellation before submission, and a 60-second browser limit (180 seconds for new Q&A).
 - French transcription, structured feedback, transcript editing, correction audio, retry, and deliberate Continue.
 - Text-input fallback, hidden/revealable coach transcripts, and replay controls.
 - Homepage topic composer with an A1-C2 practice-level choice; topic sessions stay separate from the authored curriculum.
@@ -51,7 +53,7 @@ Set-Location ..
 
 Open **http://127.0.0.1:8000** and create an account. Start a lesson, review the data-use notice, then choose Let's talk. Coach audio streams and plays automatically. Tap Record, speak, then **Stop & send**; there is no separate preview/Send step. Use Cancel recording to discard before submission. After feedback, choose Try again or Continue. If the browser blocks playback, use Listen once to enable it. You can always reveal the transcript.
 
-Use **one backend worker**: the local pilot serializes conversation updates in one process. Restart after changing server configuration or rebuilding the frontend.
+Use **one backend worker**: the local pilot serializes conversation updates in one process. Restart after changing server configuration, curriculum, photo assets, or rebuilding the frontend.
 
 ### Frontend development
 
@@ -84,7 +86,15 @@ For offline browser testing, run `.\.venv\Scripts\python.exe -m backend.tests.br
 
 Listening speed defaults to **1x** on a new device and changes browser playback immediately, with pitch preservation where supported. An explicitly saved speed preference is preserved. Listening speed does not change model selection, difficulty, transcript evaluation, or recording speed. If sending fails, the retained recording can be previewed at its original speed and resent.
 
+Coach speech and correction audio share the same generation settings: base speed **1.0** and normal everyday adult French conversational speed, with connected speech and expressive intonation. Instructions explicitly discourage slowing down for learners, stretching syllables, or adding teaching pauses; use the playback slider for slower listening. Rhythm, emphasis, and pauses follow sentence meaning rather than rigid timing. These instructions apply to instruction-capable speech models such as the default `gpt-4o-mini-tts`; legacy `tts-1` and `tts-1-hd` remain compatible but do not support those instructions. A2 and topic practice do not switch speech speed. The browser slider remains independent, and **1x means unchanged generated audio, not a guaranteed words-per-minute rate**; natural variation is intentional.
+
+Voice choice also affects perceived naturalness. OpenAI [recommends `marin` and `cedar` for best quality](https://developers.openai.com/api/docs/guides/text-to-speech#voice-options), but its built-in voices are optimized for English; compare the same French passage before changing `SPEECH_VOICE`. Voice changes require a backend restart. Generated audio is AI speech, not a human recording.
+
+OpenAI currently [schedules the existing Speech API models for retirement on January 6, 2027](https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create). Migrating speech generation is a separate follow-up; this change preserves the current turn-based streaming API.
+
 Feedback is based on recognized text, not a pronunciation assessment. If recognition is wrong, choose **That's not what I said**, edit the transcript, and check it again. A retry stays on the same turn; only the chosen accepted attempt becomes part of the coach's conversation context.
+
+New turns automatically scroll to the latest response and feedback, including during automatic audio playback. While reviewing earlier messages, transcript toggles and playback updates preserve your scroll position.
 
 ## Starting and reshaping conversations
 
@@ -100,9 +110,27 @@ The A2 progression covers:
 - **41-45:** Housing, work/study routines, appointments, services, and routine problems.
 - **46-50:** Purchase returns, simple advice, future plans, explanations, and an everyday-conversation checkpoint.
 
-Every fifth level includes review in its transfer challenge. Open **Words & patterns** in a lesson briefing or conversation to see target vocabulary, grammar guidance, and original phrase examples. The coach receives this same authored focus for replies and feedback; examples are optional support, not mandatory scripts. Replies with multiple question marks are rejected and retried once to preserve the turn-by-turn experience.
+Every fifth level includes review in its transfer challenge. Open **Words & patterns** in a lesson briefing or conversation to see target vocabulary, grammar guidance, and original phrase examples. The coach receives this same authored focus for replies and feedback; examples are optional support, not mandatory scripts. Coach turns require one question until task completion and no new question in the closing; invalid output is rejected and retried once to preserve the turn-by-turn experience.
 
 Lessons live in `curriculum\fr\a2\lessons.json`, with source references and review status. The lesson snapshot saved with a conversation includes its language focus; existing conversations without these fields still restore. Band selection is remembered on the device independently of model and listening speed.
+
+### Task categories and completion
+
+Each available level has category controls. **Conversation** preserves the existing guided, scenario and transfer variants. **Q&A** asks one broad question for one extended answer, with a 2-3 minute target, redo support, and no follow-up interview. Shorter answers and text input are welcome; this duration is not a CEFR requirement. **Explain something** invites a connected answer followed by clarification. **Describe a photo** uses a locally stored photograph that is also supplied to the model for grounded replies and feedback.
+
+The new categories currently cover only A1 level 1 and A2 levels 26-28; other levels show **Coming later**. No additional runtime libraries were added.
+
+A task is complete when **all its goals are demonstrated and the minimum accepted replies are reached in one saved practice**: conversation 3, Q&A 1, explanation 2, photo description 3. Continue accepts a response in conversational tasks; Q&A uses **Accept & finish**, which ends the answer even if goals are missing, without falsely completing the task. Pending feedback, transcript edits and unused retries do not count. Q&A retries must demonstrate all goals in the chosen answer; they cannot pool evidence from different attempts. Redo from the accepted response reopens the same question and recalculates progress. Other categories continue with relevant follow-ups. Free-topic sessions stay outside curriculum completion.
+
+Q&A feedback first offers transcript-grounded speaking improvements: organization, reasons/examples, useful connectors and gap-repair phrases, optional better forms, and a comparison to the selected CEFR level. Suggestions remain at that level; A1/A2 are not asked to use advanced exam language. These are original practice guidelines, informed by [CEFR descriptions](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions) and the [DELF A2 presentation](https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2), not an official rubric or exam score. NCLC and CEFR are separate scales: NCLC-7-style preparation does not certify NCLC 7 or establish an equivalence. Text alone cannot establish pronunciation, spoken fluency, pacing or actual speaking duration.
+
+New Q&A curriculum tasks use version 2. Previously saved version-1 Q&A conversations retain their original multi-turn lesson snapshot; start a new task to use the single-answer format. New Q&A text/transcripts and edits allow up to 6,000 characters; other tasks retain 1,500.
+
+Progress displays the best single saved practice for each stable task ID, across **all** conversations belonging to the signed-in user. Goal coverage and capped reply progress each contribute half of the percentage. Separate practices never combine disjoint goals into artificial completion. A level is complete when every **available** task is complete; coming-later categories do not count.
+
+**Finish practice** remains an early exit and is not a completion shortcut. Rewriting or deleting a saved practice can reduce its task progress; other saved practices still count. Task evidence is derived from SQLite history, not device preferences or a separate completion cache.
+
+Photos and their per-file source/author/license metadata, download URLs, modifications and SHA-256 hashes live in `resources\images\sources.json`. Each source declares its own work under **CC0 1.0**, permitting commercial reuse without attribution or ShareAlike. Credits and license links remain visible voluntarily. The café image is cropped to exclude framed pictures, menus and branded display items; selected scenes avoid identifiable people and prominent protected artworks. No external image host is fetched by the browser or model: authenticated local delivery and base64 vision input use the saved bytes. The source declarations were checked, but CC0 is not a warranty or an endorsement and does not waive unrelated rights. These photo terms are separate from the CC BY-SA lexical references below.
 
 ### Topic practice and revisions
 
@@ -166,12 +194,12 @@ The importer uses only Python's standard library. It also fetches the selected W
 ## Data and deployment boundaries
 
 - This version supports **local accounts**, not public hosting. Keep it bound to `127.0.0.1`; authentication alone does not make it ready for a public tunnel. Public deployment also needs HTTPS, secure cookies, operational safeguards, and account recovery.
-- Audio and conversation text go to OpenAI for the relevant features. OpenAI account policies determine provider-side retention.
+- Audio and conversation text, plus the local task photo during photo-description practice, go to OpenAI for the relevant features. OpenAI account policies determine provider-side retention.
 - The backend does not intentionally retain audio files. Multipart parsing may temporarily spool uploads; uploaded files are closed after reading. Coach audio streams directly to browser playback instead of waiting for a complete download.
 - Conversation text, feedback, and progress are stored in `data\parlons.sqlite3`, excluded from Git. Set `DATABASE_PATH` to change this location.
 - The database is not encrypted at rest. Protect it and its backups with OS permissions; API ownership checks do not prevent someone with filesystem access from reading it.
-- Delete a conversation from **My progress** to remove its saved history and feedback. Browser model/speed preferences are separate device-local settings.
-- The server enforces a 10 MB audio limit and supported MIME types. The browser stops recording at 60 seconds; actual audio duration is not independently decoded/enforced by the server.
+- Delete a conversation from **My progress** to remove its saved history and feedback; derived task progress may decrease. Browser model/speed preferences are separate device-local settings.
+- The server enforces a 10 MB audio limit and supported MIME types. The browser stops recording at 60 seconds, or 180 seconds for version-2 Q&A; actual audio duration is not independently decoded/enforced by the server.
 - AI output can be inaccurate. Lesson objectives are practice signals, not CEFR certification.
 
 Curriculum references and content-rights guidelines are in the [project plan](PROJECT_PLAN.md). All included lesson text is original, not copied from third-party exercises.

@@ -49,6 +49,15 @@ class Conversation:
             raise ConversationError("This lesson has ended. Start a new practice to continue.")
 
     @staticmethod
+    def validate_text(session: Session, text: str) -> None:
+        if not text.strip():
+            raise ConversationError("Please record or write a response.", 422)
+        if len(text) > session.lesson.response_limit:
+            raise ConversationError(
+                f"This response exceeds {session.lesson.response_limit} characters. Please shorten it.", 422,
+            )
+
+    @staticmethod
     def attempt(session: Session, attempt_id: str) -> Attempt:
         found = next((a for a in session.attempts if a.id == attempt_id), None)
         if found is None:
@@ -109,6 +118,7 @@ class Conversation:
                     text = await self.provider.transcribe(audio, content_type)
                 if text is None or not text.strip():
                     raise ConversationError("Please record or write a response.", 422)
+                self.validate_text(session, text)
                 attempt = Attempt(
                     id=request_id, turn=turn, original_text=text, text=text,
                 )
@@ -125,8 +135,7 @@ class Conversation:
             attempt = self.attempt(session, attempt_id)
             self.current(session, attempt)
             if text is not None:
-                if not text.strip():
-                    raise ConversationError("The transcript cannot be empty.", 422)
+                self.validate_text(session, text)
                 attempt.text = text.strip()
                 attempt.edited = True
                 attempt.feedback = None
@@ -159,11 +168,14 @@ class Conversation:
             session.achieved = list(dict.fromkeys(
                 session.achieved + attempt.feedback.demonstrated
             ))
-            reply = await self.provider.reply(session)
-            session.messages.append(Message(
-                id=str(uuid4()), role="assistant", text=reply,
-                coach_settings=session.coach_settings.model_copy(),
-            ))
+            if session.lesson.single_answer:
+                session.status = "finished"
+            else:
+                reply = await self.provider.reply(session)
+                session.messages.append(Message(
+                    id=str(uuid4()), role="assistant", text=reply,
+                    coach_settings=session.coach_settings.model_copy(),
+                ))
             session.turn += 1
             session.receipts[request_id] = Receipt(operation="continue", target=attempt_id)
             return self.save(session)
@@ -224,6 +236,8 @@ class Conversation:
                 raise ConversationError("Unknown conversation adjustment.", 422)
             if operation == "edit" and (text is None or not text.strip()):
                 raise ConversationError("Write a replacement response first.", 422)
+            if operation == "edit" and text is not None:
+                self.validate_text(session, text)
             if operation == "regenerate" and settings is None:
                 raise ConversationError("Choose how the coach should adjust.", 422)
 

@@ -57,9 +57,29 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(restored["model"], MODELS[0])
         self.assertIsNotNone(restored["attempts"][0]["feedback"])
 
+    def test_qa_accepts_one_long_answer_and_finishes_without_a_second_question(self):
+        current = self.client.post("/api/sessions", json={
+            "request_id": str(uuid4()), "lesson_id": "fr-a2-01-qa", "model": MODELS[0],
+        }).json()
+        attempt_id = str(uuid4())
+        response = self.client.post(f"/api/sessions/{current['id']}/attempts/text", json={
+            "request_id": attempt_id, "turn": 0, "text": "Je propose un café samedi. " * 100,
+        })
+        self.assertEqual(response.status_code, 200, response.text)
+        accepted = self.client.post(f"/api/sessions/{current['id']}/continue", json={
+            "request_id": str(uuid4()), "attempt_id": attempt_id,
+        })
+        self.assertEqual(accepted.status_code, 200, accepted.text)
+        self.assertEqual(accepted.json()["status"], "finished")
+        self.assertEqual(accepted.json()["turn"], 1)
+        self.assertEqual(len(accepted.json()["messages"]), 2)
+        progress = self.client.get("/api/curriculum").json()["task_progress"]["fr-a2-01-qa"]
+        self.assertEqual(progress["accepted_replies"], 1)
+        self.assertFalse(progress["complete"])
+
     def test_a2_catalog_and_saved_language_focus_are_available(self):
         catalog = self.client.get("/api/curriculum").json()
-        a2 = [lesson for lesson in catalog["lessons"] if lesson["cefr"] == "A2"]
+        a2 = [lesson for lesson in catalog["lessons"] if lesson["cefr"] == "A2" and lesson["category"] == "conversation"]
         self.assertEqual(len(a2), 75)
         for lesson_id in ("fr-a2-01-guided", "fr-a2-10-challenge", "fr-a2-25-challenge"):
             response = self.client.post("/api/sessions", json={
@@ -77,6 +97,20 @@ class ApiTests(unittest.TestCase):
             self.assertEqual(result.status_code, 200, result.text)
             self.assertEqual(len(result.json()["messages"]), 1)
             self.assertTrue(result.json()["attempts"][0]["feedback"])
+
+    def test_task_photo_and_progress_catalog_require_authentication(self):
+        catalog = self.client.get("/api/curriculum").json()
+        self.assertEqual(set(catalog["task_progress"]), {lesson["id"] for lesson in catalog["lessons"]})
+        self.assertTrue(all(progress["percent"] == 0 for progress in catalog["task_progress"].values()))
+        photo = self.client.get("/api/images/coffee-cup")
+        self.assertEqual(photo.status_code, 200)
+        self.assertEqual(photo.headers["content-type"], "image/jpeg")
+        self.assertTrue(photo.content.startswith(b"\xff\xd8\xff"))
+        self.assertEqual(self.client.get("/api/images/not-a-photo").status_code, 404)
+        self.assertEqual(self.client.get("/api/images/..%5Cprivate").status_code, 404)
+        self.client.cookies.clear()
+        self.assertEqual(self.client.get("/api/images/coffee-cup").status_code, 401)
+        self.assertEqual(self.client.get("/api/curriculum").status_code, 401)
 
     def test_rejects_unknown_model_and_cross_origin_posts(self):
         invalid = self.client.post("/api/sessions", json={
