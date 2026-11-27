@@ -51,6 +51,9 @@ class ProviderTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(lesson["grammar"], self.session.lesson.grammar)
             self.assertEqual(lesson["phrase_examples"], self.session.lesson.phrases)
             self.assertEqual(lesson["vocabulary"], [item.model_dump() for item in self.session.lesson.vocabulary])
+            support_line = next(line for line in policy.splitlines() if line.startswith("Language support: "))
+            support = json.loads(support_line.removeprefix("Language support: "))
+            self.assertEqual(support, [item.model_dump() for item in self.session.lesson.recommendations])
             calls.append(body)
             result = {"text": "Où es-tu allé ce week-end ?"} if len(calls) == 1 else {
                 "encouragement": "You described where you went.", "corrected": "Je suis allé au marché.",

@@ -23,6 +23,18 @@ class VocabularyItem(StrictModel):
     meaning: str = Field(min_length=1)
 
 
+class Recommendation(VocabularyItem):
+    kind: Literal["verb", "noun", "adjective", "adverb", "connector", "expression"]
+    example: str = Field(min_length=1)
+
+
+class SupportPack(StrictModel):
+    cefr: CEFR
+    level: int | None
+    recommendations: list[Recommendation] = Field(min_length=1)
+    grammar: list[str] = Field(default_factory=list)
+
+
 class LessonImage(StrictModel):
     id: str = Field(pattern=r"^[a-z0-9-]+$")
     filename: str = Field(pattern=r"^[a-z0-9-]+\.jpg$")
@@ -54,6 +66,7 @@ class Lesson(StrictModel):
     category: Literal["conversation", "qa", "explanation", "image-description"] = "conversation"
     minimum_replies: int = Field(default=3, ge=1, le=30)
     image: LessonImage | None = None
+    recommendations: list[Recommendation] = Field(default_factory=list)
 
     @property
     def single_answer(self) -> bool:

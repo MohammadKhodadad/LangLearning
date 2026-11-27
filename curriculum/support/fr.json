@@ -1,0 +1,305 @@
+[
+  {"cefr":"A1","level":null,"recommendations":[
+    {"word":"aimer","meaning":"to like","kind":"verb","example":"J'aime marcher."},
+    {"word":"habiter","meaning":"to live","kind":"verb","example":"J'habite près du parc."},
+    {"word":"ami","meaning":"friend","kind":"noun","example":"Mon ami parle français."},
+    {"word":"petit","meaning":"small","kind":"adjective","example":"C'est un petit café."},
+    {"word":"souvent","meaning":"often","kind":"adverb","example":"Je marche souvent."},
+    {"word":"et","meaning":"and; add an idea","kind":"connector","example":"J'aime le café et le thé."},
+    {"word":"Je ne comprends pas","meaning":"I don't understand","kind":"expression","example":"Je ne comprends pas. Tu peux répéter ?"}
+  ]},
+  {"cefr":"A2","level":null,"recommendations":[
+    {"word":"expliquer","meaning":"to explain","kind":"verb","example":"Je peux expliquer mon choix."},
+    {"word":"exemple","meaning":"example","kind":"noun","example":"Voici un exemple simple."},
+    {"word":"utile","meaning":"useful","kind":"adjective","example":"Cette information est utile."},
+    {"word":"vraiment","meaning":"really","kind":"adverb","example":"C'est vraiment pratique."},
+    {"word":"parce que","meaning":"because; give a reason","kind":"connector","example":"Je préfère marcher parce que c'est gratuit."},
+    {"word":"mais","meaning":"but; contrast ideas","kind":"connector","example":"Je suis libre, mais pas le matin."},
+    {"word":"donc","meaning":"so; show a consequence","kind":"connector","example":"Il pleut, donc je prends le bus."},
+    {"word":"par exemple","meaning":"for example; make an idea concrete","kind":"connector","example":"On peut sortir, par exemple au parc."},
+    {"word":"Je veux dire","meaning":"I mean; repair or clarify your wording","kind":"expression","example":"Je veux dire samedi, pas dimanche."},
+    {"word":"C'est une sorte de","meaning":"It's a kind of; describe a missing word","kind":"expression","example":"C'est une sorte de petit magasin."}
+  ]},
+  {"cefr":"B1","level":null,"recommendations":[
+    {"word":"raconter","meaning":"to recount","kind":"verb","example":"Je vais raconter une expérience."},
+    {"word":"expérience","meaning":"experience","kind":"noun","example":"Cette expérience m'a beaucoup appris."},
+    {"word":"important","meaning":"important","kind":"adjective","example":"Ce choix est important pour moi."},
+    {"word":"finalement","meaning":"in the end","kind":"adverb","example":"Finalement, nous avons changé de plan."},
+    {"word":"pourtant","meaning":"yet; contrast an unexpected result","kind":"connector","example":"Il pleuvait, pourtant nous sommes sortis."},
+    {"word":"Ce que je veux dire","meaning":"What I mean; clarify your point","kind":"expression","example":"Ce que je veux dire, c'est que le prix compte."}
+  ]},
+  {"cefr":"B2","level":null,"recommendations":[
+    {"word":"justifier","meaning":"to justify","kind":"verb","example":"Je peux justifier cette décision."},
+    {"word":"avantage","meaning":"advantage","kind":"noun","example":"Le principal avantage est la flexibilité."},
+    {"word":"pertinent","meaning":"relevant","kind":"adjective","example":"Cet exemple est pertinent."},
+    {"word":"notamment","meaning":"in particular","kind":"adverb","example":"Cela aide notamment les étudiants."},
+    {"word":"en revanche","meaning":"on the other hand; introduce a contrast","kind":"connector","example":"C'est moins cher ; en revanche, c'est plus loin."},
+    {"word":"Autrement dit","meaning":"In other words; restate your argument","kind":"expression","example":"Autrement dit, il faut comparer les deux solutions."}
+  ]},
+  {"cefr":"C1","level":null,"recommendations":[
+    {"word":"nuancer","meaning":"to qualify a claim","kind":"verb","example":"Il convient de nuancer cette affirmation."},
+    {"word":"enjeu","meaning":"issue or stake","kind":"noun","example":"L'enjeu dépasse la question du coût."},
+    {"word":"cohérent","meaning":"consistent or coherent","kind":"adjective","example":"Cette approche est cohérente avec notre objectif."},
+    {"word":"néanmoins","meaning":"nevertheless","kind":"adverb","example":"Le projet reste néanmoins réalisable."},
+    {"word":"dans la mesure où","meaning":"insofar as; qualify a reason","kind":"connector","example":"C'est utile dans la mesure où chacun participe."},
+    {"word":"Pour préciser ma pensée","meaning":"To clarify my thinking","kind":"expression","example":"Pour préciser ma pensée, je distingue deux situations."}
+  ]},
+  {"cefr":"C2","level":null,"recommendations":[
+    {"word":"concilier","meaning":"to reconcile","kind":"verb","example":"Il faut concilier ces exigences contradictoires."},
+    {"word":"portée","meaning":"scope or significance","kind":"noun","example":"La portée de cette décision reste à déterminer."},
+    {"word":"équivoque","meaning":"ambiguous","kind":"adjective","example":"Cette formulation est équivoque."},
+    {"word":"implicitement","meaning":"implicitly","kind":"adverb","example":"Il reconnaît implicitement cette limite."},
+    {"word":"encore faut-il que","meaning":"provided that; add a necessary condition","kind":"connector","example":"Encore faut-il que les moyens suivent."},
+    {"word":"À cette réserve près","meaning":"With that qualification","kind":"expression","example":"À cette réserve près, je partage votre analyse."}
+  ]},
+  {"cefr":"A2","level":26,"grammar":["Use vouloir, pouvoir and devoir + infinitive to distinguish a wish, possibility and obligation: je veux venir / je peux venir / je dois travailler."],"recommendations":[
+    {"word":"souhaiter","meaning":"to wish","kind":"verb","example":"Je souhaite inviter deux amis."},
+    {"word":"devoir","meaning":"to have to","kind":"verb","example":"Je dois travailler samedi."},
+    {"word":"disponible","meaning":"available","kind":"adjective","example":"Je suis disponible dimanche."},
+    {"word":"volontiers","meaning":"gladly","kind":"adverb","example":"Je viens volontiers."},
+    {"word":"invitation","meaning":"invitation","kind":"noun","example":"Merci pour ton invitation."},
+    {"word":"moment","meaning":"moment or time","kind":"noun","example":"Quel moment te convient ?"},
+    {"word":"sinon","meaning":"otherwise; offer another option","kind":"connector","example":"On se voit samedi, sinon dimanche."},
+    {"word":"Ça te dit","meaning":"Would you like to; casual invitation","kind":"expression","example":"Un café demain, ça te dit ?"}
+  ]},
+  {"cefr":"A2","level":27,"grammar":["Use depuis + a starting point with the present for an ongoing situation; use pendant for a duration: j'attends depuis dix minutes / on reste pendant une heure."],"recommendations":[
+    {"word":"attendre","meaning":"to wait","kind":"verb","example":"Je t'attends devant la gare."},
+    {"word":"confirmer","meaning":"to confirm","kind":"verb","example":"Je confirme notre rendez-vous."},
+    {"word":"ponctuel","meaning":"on time","kind":"adjective","example":"Mon ami est ponctuel."},
+    {"word":"exactement","meaning":"exactly","kind":"adverb","example":"Où exactement ?"},
+    {"word":"retard","meaning":"delay or lateness","kind":"noun","example":"J'ai dix minutes de retard."},
+    {"word":"entrée","meaning":"entrance","kind":"noun","example":"Je suis près de l'entrée."},
+    {"word":"ensuite","meaning":"then; sequence a plan","kind":"connector","example":"On se retrouve, ensuite on part."},
+    {"word":"depuis","meaning":"since or for; an ongoing situation","kind":"expression","example":"J'attends depuis dix minutes."}
+  ]},
+  {"cefr":"A2","level":28,"grammar":["Compare with aussi + adjective + que; use mieux to compare actions and meilleur to compare nouns in supported examples."],"recommendations":[
+    {"word":"choisir","meaning":"to choose","kind":"verb","example":"Je choisis la promenade."},
+    {"word":"coûter","meaning":"to cost","kind":"verb","example":"Le café coûte six euros."},
+    {"word":"meilleur","meaning":"better; describes a noun","kind":"adjective","example":"C'est un meilleur choix pour nous."},
+    {"word":"mieux","meaning":"better; describes an action","kind":"adverb","example":"Je comprends mieux cette option."},
+    {"word":"prix","meaning":"price","kind":"noun","example":"Le prix est plus bas."},
+    {"word":"ambiance","meaning":"atmosphere","kind":"noun","example":"J'aime cette ambiance calme."},
+    {"word":"aussi ... que","meaning":"as ... as; compare equal qualities","kind":"expression","example":"Le parc est aussi agréable que le café."},
+    {"word":"ou","meaning":"or; offer a choice","kind":"connector","example":"Tu préfères le parc ou le café ?"}
+  ]},
+  {"cefr":"A2","level":29,"grammar":["Use partitives du / de la / de l' and de after a quantity: du gâteau / beaucoup de gâteau / pas de gâteau."],"recommendations":[
+    {"word":"apporter","meaning":"to bring","kind":"verb","example":"J'apporte du jus."},
+    {"word":"partager","meaning":"to share","kind":"verb","example":"Nous partageons le gâteau."},
+    {"word":"délicieux","meaning":"delicious","kind":"adjective","example":"Le gâteau est délicieux."},
+    {"word":"assez","meaning":"enough","kind":"adverb","example":"Il y a assez de pain."},
+    {"word":"boisson","meaning":"drink","kind":"noun","example":"Quelle boisson veux-tu ?"},
+    {"word":"portion","meaning":"portion","kind":"noun","example":"Une petite portion, s'il vous plaît."},
+    {"word":"puis","meaning":"then; order events","kind":"connector","example":"On mange, puis on danse."},
+    {"word":"un peu de","meaning":"a little; express a quantity","kind":"expression","example":"Je voudrais un peu de gâteau."}
+  ]},
+  {"cefr":"A2","level":30,"grammar":["Use qui for a subject and que for an object in short descriptions: un ami qui aime marcher / le café que je préfère."],"recommendations":[
+    {"word":"organiser","meaning":"to organize","kind":"verb","example":"J'organise une sortie."},
+    {"word":"accompagner","meaning":"to accompany","kind":"verb","example":"Tu peux nous accompagner."},
+    {"word":"agréable","meaning":"pleasant","kind":"adjective","example":"C'est un endroit agréable."},
+    {"word":"ensemble","meaning":"together","kind":"adverb","example":"Nous allons au parc ensemble."},
+    {"word":"programme","meaning":"plan or program","kind":"noun","example":"Voici le programme de la journée."},
+    {"word":"groupe","meaning":"group","kind":"noun","example":"Notre groupe est petit."},
+    {"word":"d'abord","meaning":"first; begin a sequence","kind":"connector","example":"D'abord, nous allons au marché."},
+    {"word":"qui","meaning":"who or that; describe the subject","kind":"expression","example":"J'invite un ami qui aime marcher."}
+  ]},
+  {"cefr":"A2","level":31,"grammar":["Place common frequency adverbs in supported past statements: j'ai déjà visité ce musée / je n'ai jamais visité ce musée."],"recommendations":[
+    {"word":"visiter","meaning":"to visit a place","kind":"verb","example":"J'ai visité un musée."},
+    {"word":"découvrir","meaning":"to discover","kind":"verb","example":"J'ai découvert ce quartier hier."},
+    {"word":"intéressant","meaning":"interesting","kind":"adjective","example":"Le musée était intéressant."},
+    {"word":"déjà","meaning":"already","kind":"adverb","example":"J'ai déjà visité ce musée."},
+    {"word":"musée","meaning":"museum","kind":"noun","example":"Le musée est près de la gare."},
+    {"word":"quartier","meaning":"neighborhood","kind":"noun","example":"J'aime ce quartier."},
+    {"word":"après","meaning":"after; place events in order","kind":"connector","example":"Après la visite, j'ai mangé."},
+    {"word":"ne ... jamais","meaning":"never; negate an experience","kind":"expression","example":"Je n'ai jamais visité ce musée."}
+  ]},
+  {"cefr":"A2","level":32,"grammar":["Practice negation around the auxiliary: je ne suis pas sorti / je n'ai rien acheté; keep corrections focused on audible spoken meaning."],"recommendations":[
+    {"word":"sortir","meaning":"to go out","kind":"verb","example":"Je suis sorti samedi."},
+    {"word":"rentrer","meaning":"to return home","kind":"verb","example":"Je suis rentré tard."},
+    {"word":"fatigué","meaning":"tired","kind":"adjective","example":"J'étais fatigué dimanche."},
+    {"word":"tard","meaning":"late","kind":"adverb","example":"Nous sommes rentrés tard."},
+    {"word":"repos","meaning":"rest","kind":"noun","example":"J'avais besoin de repos."},
+    {"word":"balade","meaning":"stroll","kind":"noun","example":"Nous avons fait une balade."},
+    {"word":"le lendemain","meaning":"the next day; connect a story","kind":"connector","example":"Le lendemain, je suis resté chez moi."},
+    {"word":"ne ... rien","meaning":"nothing; say what did not happen","kind":"expression","example":"Je n'ai rien acheté."}
+  ]},
+  {"cefr":"A2","level":33,"grammar":["Use où for a place and qui for a person in simple descriptions: la ville où je suis allé / un ami qui habite là-bas."],"recommendations":[
+    {"word":"voyager","meaning":"to travel","kind":"verb","example":"J'ai voyagé en train."},
+    {"word":"rester","meaning":"to stay","kind":"verb","example":"Je suis resté trois jours."},
+    {"word":"magnifique","meaning":"beautiful or wonderful","kind":"adjective","example":"La vue était magnifique."},
+    {"word":"là-bas","meaning":"over there","kind":"adverb","example":"Mon ami habite là-bas."},
+    {"word":"souvenir","meaning":"memory or souvenir","kind":"noun","example":"C'est un bon souvenir."},
+    {"word":"plage","meaning":"beach","kind":"noun","example":"Nous sommes allés à la plage."},
+    {"word":"enfin","meaning":"finally; finish a sequence","kind":"connector","example":"Enfin, nous sommes rentrés."},
+    {"word":"où","meaning":"where; describe a place","kind":"expression","example":"C'est la ville où j'ai passé mes vacances."}
+  ]},
+  {"cefr":"A2","level":34,"grammar":["Contrast depuis with pendant: j'habite ici depuis deux ans / j'ai habité là-bas pendant deux ans."],"recommendations":[
+    {"word":"habiter","meaning":"to live","kind":"verb","example":"J'habitais près de l'école."},
+    {"word":"jouer","meaning":"to play","kind":"verb","example":"Je jouais dehors après l'école."},
+    {"word":"jeune","meaning":"young","kind":"adjective","example":"Quand j'étais jeune, je marchais beaucoup."},
+    {"word":"autrefois","meaning":"in the past","kind":"adverb","example":"Autrefois, j'allais au village."},
+    {"word":"enfance","meaning":"childhood","kind":"noun","example":"Je parle de mon enfance."},
+    {"word":"village","meaning":"village","kind":"noun","example":"Mon village était petit."},
+    {"word":"quand","meaning":"when; introduce a time or background","kind":"connector","example":"Quand j'étais petit, je jouais ici."},
+    {"word":"à cette époque","meaning":"at that time","kind":"expression","example":"À cette époque, je prenais le bus."}
+  ]},
+  {"cefr":"A2","level":35,"grammar":["Use reflexive passé composé chunks for a short story: je me suis levé / je me suis préparé; do not require advanced narrative tenses."],"recommendations":[
+    {"word":"oublier","meaning":"to forget","kind":"verb","example":"J'ai oublié mon sac."},
+    {"word":"retrouver","meaning":"to find again or meet","kind":"verb","example":"J'ai retrouvé mes clés."},
+    {"word":"surpris","meaning":"surprised","kind":"adjective","example":"J'étais surpris."},
+    {"word":"heureusement","meaning":"fortunately","kind":"adverb","example":"Heureusement, mon ami était là."},
+    {"word":"clé","meaning":"key","kind":"noun","example":"La clé était dans mon sac."},
+    {"word":"incident","meaning":"incident","kind":"noun","example":"C'était un petit incident."},
+    {"word":"pendant que","meaning":"while; establish background","kind":"connector","example":"Pendant que je marchais, mon ami a appelé."},
+    {"word":"se lever","meaning":"to get up; reflexive verb chunk","kind":"expression","example":"Je me suis levé tôt."}
+  ]},
+  {"cefr":"A2","level":36,"grammar":["Use simple imperative directions: prenez la première rue / tournez à gauche; practice à / en transport chunks such as à pied and en train."],"recommendations":[
+    {"word":"tourner","meaning":"to turn","kind":"verb","example":"Tournez à gauche."},
+    {"word":"traverser","meaning":"to cross","kind":"verb","example":"Traversez la rue."},
+    {"word":"proche","meaning":"nearby","kind":"adjective","example":"La gare est proche."},
+    {"word":"tout droit","meaning":"straight ahead","kind":"adverb","example":"Continuez tout droit."},
+    {"word":"carrefour","meaning":"intersection","kind":"noun","example":"Tournez au carrefour."},
+    {"word":"itinéraire","meaning":"route","kind":"noun","example":"Cet itinéraire est simple."},
+    {"word":"avant de","meaning":"before doing something","kind":"connector","example":"Avant de partir, je regarde le plan."},
+    {"word":"à pied","meaning":"on foot","kind":"expression","example":"Je vais à la gare à pied."}
+  ]},
+  {"cefr":"A2","level":37,"grammar":["Ask about availability and services with est-ce que / quel / combien; use polite je voudrais and pourrais-je as optional supported request chunks."],"recommendations":[
+    {"word":"réserver","meaning":"to book","kind":"verb","example":"Je voudrais réserver une chambre."},
+    {"word":"payer","meaning":"to pay","kind":"verb","example":"Je peux payer par carte."},
+    {"word":"inclus","meaning":"included","kind":"adjective","example":"Le petit-déjeuner est inclus."},
+    {"word":"seulement","meaning":"only","kind":"adverb","example":"Je reste seulement deux nuits."},
+    {"word":"réservation","meaning":"booking","kind":"noun","example":"J'ai une réservation."},
+    {"word":"séjour","meaning":"stay","kind":"noun","example":"Mon séjour dure trois jours."},
+    {"word":"si","meaning":"if; state a simple condition","kind":"connector","example":"Si la chambre est libre, je la réserve."},
+    {"word":"Est-ce que ...","meaning":"question starter","kind":"expression","example":"Est-ce que le petit-déjeuner est inclus ?"}
+  ]},
+  {"cefr":"A2","level":38,"grammar":["Use ne ... plus, ne ... jamais and ne ... personne to express different negatives; recognize informal omission of ne without treating it as a speaking error."],"recommendations":[
+    {"word":"manquer","meaning":"to miss","kind":"verb","example":"J'ai manqué le bus."},
+    {"word":"changer","meaning":"to change","kind":"verb","example":"Je dois changer de train."},
+    {"word":"annulé","meaning":"cancelled","kind":"adjective","example":"Le train est annulé."},
+    {"word":"encore","meaning":"still or again","kind":"adverb","example":"Il y a encore un bus."},
+    {"word":"quai","meaning":"platform","kind":"noun","example":"Le train part du quai deux."},
+    {"word":"correspondance","meaning":"connection","kind":"noun","example":"J'ai raté ma correspondance."},
+    {"word":"alors","meaning":"so or then; connect a response","kind":"connector","example":"Le train est annulé, alors je prends le bus."},
+    {"word":"ne ... plus","meaning":"no longer or not anymore","kind":"expression","example":"Il n'y a plus de train ce soir."}
+  ]},
+  {"cefr":"A2","level":39,"grammar":["Compare intensity with trop and assez: il fait trop chaud / il fait assez beau; agree a common adjective with its noun in supported descriptions."],"recommendations":[
+    {"word":"pleuvoir","meaning":"to rain","kind":"verb","example":"Il va pleuvoir demain."},
+    {"word":"prévoir","meaning":"to plan or expect","kind":"verb","example":"Je prévois une sortie courte."},
+    {"word":"nuageux","meaning":"cloudy","kind":"adjective","example":"Le ciel est nuageux."},
+    {"word":"dehors","meaning":"outside","kind":"adverb","example":"Il fait froid dehors."},
+    {"word":"vent","meaning":"wind","kind":"noun","example":"Il y a beaucoup de vent."},
+    {"word":"parapluie","meaning":"umbrella","kind":"noun","example":"Je prends mon parapluie."},
+    {"word":"comme","meaning":"since; give a known reason","kind":"connector","example":"Comme il pleut, nous restons ici."},
+    {"word":"trop","meaning":"too; describe excess","kind":"expression","example":"Il fait trop chaud pour marcher."}
+  ]},
+  {"cefr":"A2","level":40,"grammar":["Use simple si + present for alternatives and an imperative or present result: si le bus est annulé, prenons le train; avoid hypothetical si tense sequences."],"recommendations":[
+    {"word":"reporter","meaning":"to postpone","kind":"verb","example":"Nous pouvons reporter la sortie."},
+    {"word":"remplacer","meaning":"to replace","kind":"verb","example":"Je remplace le bus par le train."},
+    {"word":"possible","meaning":"possible","kind":"adjective","example":"Une autre date est possible."},
+    {"word":"autrement","meaning":"differently","kind":"adverb","example":"On peut organiser la journée autrement."},
+    {"word":"solution","meaning":"solution","kind":"noun","example":"J'ai une autre solution."},
+    {"word":"alternative","meaning":"alternative","kind":"noun","example":"Le train est une bonne alternative."},
+    {"word":"au lieu de","meaning":"instead of; replace a plan","kind":"connector","example":"Au lieu de marcher, on prend le bus."},
+    {"word":"Ça ne marche pas","meaning":"That doesn't work","kind":"expression","example":"Samedi, ça ne marche pas pour moi."}
+  ]},
+  {"cefr":"A2","level":41,"grammar":["Use adjective agreement and location prepositions in housing descriptions; identify a home with qui / que: un appartement qui est lumineux / le logement que je cherche."],"recommendations":[
+    {"word":"louer","meaning":"to rent","kind":"verb","example":"Je voudrais louer un studio."},
+    {"word":"déménager","meaning":"to move home","kind":"verb","example":"Je vais déménager en juin."},
+    {"word":"lumineux","meaning":"bright","kind":"adjective","example":"La cuisine est lumineuse."},
+    {"word":"près","meaning":"near","kind":"adverb","example":"J'habite près de la gare."},
+    {"word":"loyer","meaning":"rent payment","kind":"noun","example":"Le loyer est trop cher."},
+    {"word":"étage","meaning":"floor of a building","kind":"noun","example":"Le studio est au premier étage."},
+    {"word":"surtout","meaning":"especially; emphasize a need","kind":"adverb","example":"Je cherche surtout un endroit calme."},
+    {"word":"avoir besoin de","meaning":"to need","kind":"expression","example":"J'ai besoin d'une chambre."}
+  ]},
+  {"cefr":"A2","level":42,"grammar":["Use reflexive present forms and frequency expressions; distinguish an ongoing habit with depuis from a fixed duration with pendant."],"recommendations":[
+    {"word":"nettoyer","meaning":"to clean","kind":"verb","example":"Je nettoie la cuisine le soir."},
+    {"word":"ranger","meaning":"to tidy","kind":"verb","example":"Je range ma chambre."},
+    {"word":"occupé","meaning":"busy","kind":"adjective","example":"Je suis occupé le matin."},
+    {"word":"régulièrement","meaning":"regularly","kind":"adverb","example":"Je fais du sport régulièrement."},
+    {"word":"tâche","meaning":"task","kind":"noun","example":"Je partage les tâches à la maison."},
+    {"word":"horaire","meaning":"schedule","kind":"noun","example":"Mes horaires changent le lundi."},
+    {"word":"avant","meaning":"before; order routines","kind":"connector","example":"Je range avant de sortir."},
+    {"word":"se préparer","meaning":"to get ready","kind":"expression","example":"Je me prépare à sept heures."}
+  ]},
+  {"cefr":"A2","level":43,"grammar":["Use lui / leur with a simple present-tense communication verb: je lui téléphone / je leur parle; distinguish these from le / la / les."],"recommendations":[
+    {"word":"téléphoner","meaning":"to telephone","kind":"verb","example":"Je lui téléphone demain."},
+    {"word":"déplacer","meaning":"to move or reschedule","kind":"verb","example":"Je voudrais déplacer mon rendez-vous."},
+    {"word":"urgent","meaning":"urgent","kind":"adjective","example":"Ce n'est pas urgent."},
+    {"word":"bientôt","meaning":"soon","kind":"adverb","example":"Je vais vous rappeler bientôt."},
+    {"word":"créneau","meaning":"time slot","kind":"noun","example":"Avez-vous un créneau demain ?"},
+    {"word":"consultation","meaning":"consultation or appointment","kind":"noun","example":"La consultation est à dix heures."},
+    {"word":"car","meaning":"because; explain a reason","kind":"connector","example":"Je change l'heure car je travaille."},
+    {"word":"lui","meaning":"to him or her; indirect object","kind":"expression","example":"Je lui téléphone pour confirmer."}
+  ]},
+  {"cefr":"A2","level":44,"grammar":["Request quantities with en: j'en voudrais deux; distinguish direct le / la / les and indirect lui / leur in simple service requests."],"recommendations":[
+    {"word":"imprimer","meaning":"to print","kind":"verb","example":"Je voudrais imprimer ce document."},
+    {"word":"envoyer","meaning":"to send","kind":"verb","example":"Je lui envoie un message."},
+    {"word":"lisible","meaning":"readable","kind":"adjective","example":"Cette copie est lisible."},
+    {"word":"rapidement","meaning":"quickly","kind":"adverb","example":"Je peux le faire rapidement."},
+    {"word":"copie","meaning":"copy","kind":"noun","example":"Je voudrais deux copies."},
+    {"word":"document","meaning":"document","kind":"noun","example":"Je vous donne le document."},
+    {"word":"pour","meaning":"to or for; explain a purpose","kind":"connector","example":"J'imprime le document pour le signer."},
+    {"word":"en","meaning":"of it or of them; replace a quantity","kind":"expression","example":"Des copies ? J'en voudrais deux."}
+  ]},
+  {"cefr":"A2","level":45,"grammar":["Use simple object-pronoun requests and repair: pouvez-vous le vérifier / je vais lui demander; do not require stacked pronouns or advanced tense combinations."],"recommendations":[
+    {"word":"vérifier","meaning":"to check","kind":"verb","example":"Pouvez-vous vérifier la connexion ?"},
+    {"word":"réparer","meaning":"to repair","kind":"verb","example":"Il faut réparer la porte."},
+    {"word":"cassé","meaning":"broken","kind":"adjective","example":"Le bouton est cassé."},
+    {"word":"correctement","meaning":"correctly","kind":"adverb","example":"L'appareil ne marche pas correctement."},
+    {"word":"panne","meaning":"breakdown","kind":"noun","example":"Il y a une panne."},
+    {"word":"appareil","meaning":"device","kind":"noun","example":"Cet appareil est nouveau."},
+    {"word":"c'est pourquoi","meaning":"that's why; show a consequence","kind":"connector","example":"C'est pourquoi je demande de l'aide."},
+    {"word":"Pouvez-vous ...","meaning":"Can you; polite request","kind":"expression","example":"Pouvez-vous le vérifier ?"}
+  ]},
+  {"cefr":"A2","level":46,"grammar":["Use demonstratives ce / cette / ces and supported celui-ci / celle-ci; compare clothing fit and ask for another size with trop / assez."],"recommendations":[
+    {"word":"essayer","meaning":"to try on or try","kind":"verb","example":"Je peux essayer cette veste ?"},
+    {"word":"échanger","meaning":"to exchange","kind":"verb","example":"Je voudrais échanger ce pantalon."},
+    {"word":"serré","meaning":"tight","kind":"adjective","example":"Cette veste est trop serrée."},
+    {"word":"plutôt","meaning":"rather or instead","kind":"adverb","example":"Je voudrais plutôt la bleue."},
+    {"word":"taille","meaning":"size","kind":"noun","example":"Avez-vous une autre taille ?"},
+    {"word":"ticket","meaning":"ticket or receipt","kind":"noun","example":"Voici mon ticket."},
+    {"word":"en plus","meaning":"also; add a detail","kind":"connector","example":"En plus, la couleur ne me plaît pas."},
+    {"word":"celle-ci","meaning":"this one; feminine noun","kind":"expression","example":"Je préfère celle-ci."}
+  ]},
+  {"cefr":"A2","level":47,"grammar":["Distinguish obligation and prohibition: il faut / il ne faut pas + infinitive; give simple affirmative and negative imperative advice."],"recommendations":[
+    {"word":"conseiller","meaning":"to advise","kind":"verb","example":"Je conseille de partir tôt."},
+    {"word":"éviter","meaning":"to avoid","kind":"verb","example":"Il faut éviter cette route."},
+    {"word":"obligatoire","meaning":"required","kind":"adjective","example":"Le billet est obligatoire."},
+    {"word":"doucement","meaning":"gently or slowly","kind":"adverb","example":"Marchez doucement sur ce chemin."},
+    {"word":"conseil","meaning":"advice","kind":"noun","example":"Merci pour ce conseil."},
+    {"word":"règle","meaning":"rule","kind":"noun","example":"Cette règle est simple."},
+    {"word":"tu devrais","meaning":"you should; a supported advice form","kind":"expression","example":"Tu devrais prendre une bouteille d'eau."},
+    {"word":"il ne faut pas","meaning":"you must not; express a prohibition","kind":"expression","example":"Il ne faut pas courir ici."}
+  ]},
+  {"cefr":"A2","level":48,"grammar":["Use supported future time expressions and common futur simple forms; contrast a plan with je vais + infinitive without requiring advanced tense mastery."],"recommendations":[
+    {"word":"apprendre","meaning":"to learn","kind":"verb","example":"Je vais apprendre à cuisiner."},
+    {"word":"commencer","meaning":"to begin","kind":"verb","example":"Je commencerai en janvier."},
+    {"word":"prêt","meaning":"ready","kind":"adjective","example":"Je suis prêt pour ce projet."},
+    {"word":"prochainement","meaning":"soon or shortly","kind":"adverb","example":"Je vais commencer prochainement."},
+    {"word":"objectif","meaning":"goal","kind":"noun","example":"Mon objectif est simple."},
+    {"word":"projet","meaning":"project or plan","kind":"noun","example":"J'ai un projet pour l'été."},
+    {"word":"plus tard","meaning":"later; connect future plans","kind":"connector","example":"Plus tard, je voyagerai."},
+    {"word":"je ferai","meaning":"I will do; supported future form","kind":"expression","example":"Je ferai du sport dimanche."}
+  ]},
+  {"cefr":"A2","level":49,"grammar":["Contrast y for a previously mentioned place with en for a quantity: j'y vais / j'en prends deux; use short forms with familiar verbs."],"recommendations":[
+    {"word":"préférer","meaning":"to prefer","kind":"verb","example":"Je préfère ce quartier."},
+    {"word":"comparer","meaning":"to compare","kind":"verb","example":"Je compare les prix."},
+    {"word":"pratique","meaning":"practical or convenient","kind":"adjective","example":"Le bus est plus pratique."},
+    {"word":"facilement","meaning":"easily","kind":"adverb","example":"Je peux y aller facilement."},
+    {"word":"choix","meaning":"choice","kind":"noun","example":"Je peux expliquer mon choix."},
+    {"word":"quantité","meaning":"quantity","kind":"noun","example":"Cette quantité est suffisante."},
+    {"word":"d'un côté","meaning":"on one hand; organize a comparison","kind":"connector","example":"D'un côté, le train est rapide."},
+    {"word":"y","meaning":"there; replace a mentioned place","kind":"expression","example":"Au marché ? J'y vais demain."}
+  ]},
+  {"cefr":"A2","level":50,"grammar":["Review questions, simple negatives, quantities and object pronouns in an everyday purchase; use clarification and paraphrase to handle a missing word."],"recommendations":[
+    {"word":"demander","meaning":"to ask","kind":"verb","example":"Je vais demander le prix."},
+    {"word":"préciser","meaning":"to clarify","kind":"verb","example":"Je peux préciser ma demande."},
+    {"word":"clair","meaning":"clear","kind":"adjective","example":"Votre explication est claire."},
+    {"word":"simplement","meaning":"simply","kind":"adverb","example":"Je vais expliquer simplement."},
+    {"word":"renseignement","meaning":"information","kind":"noun","example":"Je voudrais un renseignement."},
+    {"word":"commande","meaning":"order","kind":"noun","example":"Voici ma commande."},
+    {"word":"en résumé","meaning":"in summary; close an explanation","kind":"connector","example":"En résumé, je voudrais deux billets."},
+    {"word":"Comment dit-on ...","meaning":"How do you say; ask for a missing word","kind":"expression","example":"Comment dit-on ce mot en français ?"}
+  ]}
+]

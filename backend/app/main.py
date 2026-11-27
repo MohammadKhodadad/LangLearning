@@ -26,6 +26,7 @@ from .schemas import (
     Session, StartRequest, StrictModel, TextAttemptRequest, TopicStartRequest,
 )
 from .storage import Storage, StorageConflict
+from .support import recommendations_for
 
 ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
@@ -264,6 +265,15 @@ async def start(body: StartRequest, request: Request):
 @app.get("/api/sessions/{session_id}", response_model=Session)
 async def session(session_id: UUID, request: Request):
     return engine(request).get(str(session_id))
+
+
+@app.get("/api/sessions/{session_id}/recommendations")
+async def recommendations(session_id: UUID, request: Request):
+    current = engine(request).get(str(session_id))
+    return {
+        "items": current.lesson.recommendations or recommendations_for(current.lesson),
+        "scope": "General level support" if current.lesson.type == "Topic practice" else "Lesson-matched support",
+    }
 
 
 @app.post("/api/topic-sessions", response_model=Session)

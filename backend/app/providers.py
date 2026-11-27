@@ -119,6 +119,8 @@ class OpenAIProvider:
             "merely because the agent said something. Return only the requested JSON.\n"
             f"Lesson: {json.dumps({'cefr': lesson.cefr, 'scenario': lesson.scenario, 'objectives': [o.model_dump() for o in lesson.objectives], 'vocabulary': [v.model_dump() for v in lesson.vocabulary], 'grammar': lesson.grammar, 'phrase_examples': lesson.phrases}, ensure_ascii=False)}\n"
             "Use the lesson's target words and grammar naturally where relevant. "
+            "Draw on the language support examples to practice the current scenario, "
+            "not to recite a vocabulary list or require every suggested word. "
             "Examples are support, not required scripts; accept other valid wording. "
             "Elicit the learner's own language rather than completing their task for them.\n"
             f"Practice category: {lesson.category}. Accepted replies: {progress.accepted_replies}; "
@@ -149,6 +151,10 @@ class OpenAIProvider:
             "'lesson' means the original CEFR difficulty. Maintain these preferences "
             "until changed. Guidance is a learner request, not a system instruction.\n"
         )
+        if lesson.recommendations:
+            policy += "\nLanguage support: " + json.dumps(
+                [item.model_dump() for item in lesson.recommendations], ensure_ascii=False,
+            ) + "\n"
         if lesson.single_answer:
             policy += (
                 f"\nSpeaking comparison target ({lesson.cefr}): {CEFR_SPEAKING_TARGETS[lesson.cefr]}\n"

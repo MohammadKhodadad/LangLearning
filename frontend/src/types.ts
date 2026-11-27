@@ -3,6 +3,18 @@ export interface Objective {
   description: string;
 }
 
+export interface Recommendation {
+  word: string;
+  meaning: string;
+  kind: "verb" | "noun" | "adjective" | "adverb" | "connector" | "expression";
+  example: string;
+}
+
+export interface Recommendations {
+  items: Recommendation[];
+  scope: string;
+}
+
 export interface Lesson {
   id: string;
   version: number;
@@ -30,6 +42,7 @@ export interface Lesson {
     license: string;
     license_url: string;
   } | null;
+  recommendations?: Recommendation[];
 }
 
 export interface TaskProgress {

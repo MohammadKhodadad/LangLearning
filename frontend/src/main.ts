@@ -6,7 +6,7 @@ import { VoiceRecorder } from "./audio";
 import { adjustmentDialog, messageTools } from "./conversation-controls";
 import type { Adjustment } from "./conversation-controls";
 import { escape } from "./ui";
-import type { Attempt, Config, Curriculum, Lesson, Message, Session, TaskProgress } from "./types";
+import type { Attempt, Config, Curriculum, Lesson, Message, Recommendations, Session, TaskProgress } from "./types";
 
 const mount = document.querySelector<HTMLDivElement>("#app");
 if (!mount) throw new Error("Application root is missing.");
@@ -98,6 +98,10 @@ let startRequest = crypto.randomUUID();
 const continueRequests = new Map<string, string>();
 let playing = "";
 let audioLoading = "";
+let supportOpen = false;
+const supportCache = new Map<string, Recommendations>();
+const supportLoading = new Set<string>();
+const supportErrors = new Map<string, string>();
 const revealed = new Set<string>();
 const player = new Audio();
 const recorder = new VoiceRecorder();
@@ -151,6 +155,7 @@ function header(): string {
     <button class="icon-button mobile-menu" data-action="menu" aria-label="Toggle navigation">${icon("menu")}</button>
     <div class="model-control"><label for="model-select">Conversation model</label><select id="model-select" aria-label="Conversation model for new lessons" ${disabled()}>${modelOptions()}</select>${session ? '<span class="next-model">for new lessons</span>' : ""}</div>
     <div class="topbar-right"><span class="language-pill"><span class="flag"><i></i><i></i><i></i></span>French</span>
+      ${session ? `<button id="support-toggle" class="support-toggle" data-action="support" aria-controls="language-support" aria-expanded="${supportOpen}" aria-label="${supportOpen ? "Close" : "Open"} word recommendations">${icon("book")}<span>Words</span></button>` : ""}
       <label class="speed-control">${icon("volume")}<span class="sr-only">Conversation playback speed</span><select id="speed-select" aria-label="Conversation playback speed">${speedOptions()}</select></label>
     </div>
   </header>`;
@@ -166,7 +171,7 @@ function lessonCard(lesson: Lesson, index: number): string {
     <span class="task-card-progress"><span>${progress.complete ? "Complete" : progress.percent ? `${progress.percent}% practiced` : "Not started"}</span>
       <progress max="100" value="${progress.percent}" aria-label="${escape(title)} progress"></progress>
       <small>${progress.goals_done}/${progress.goals_total} goals · ${progress.accepted_replies}/${progress.minimum_replies} accepted replies</small></span>
-    <span class="lesson-meta">${escape(lesson.cefr)} · Level ${lesson.level}<span>${lesson.category === "qa" ? "10–15" : "5–10"} min</span></span>
+    <span class="lesson-meta">${escape(lesson.cefr)} · Level ${lesson.level}<span>${singleAnswer(lesson) ? "2–3 min answer" : "5–10 min"}</span></span>
   </button>`;
 }
 
@@ -318,6 +323,44 @@ function recordingLimit(): number {
     ? config?.qa_max_recording_seconds ?? 180 : config?.max_recording_seconds ?? 60;
 }
 
+function recommendationPanel(): string {
+  if (!supportOpen || !session) return "";
+  const data = supportCache.get(session.id);
+  const error = supportErrors.get(session.id);
+  const groups = [
+    ["verb", "Verbs"], ["noun", "Nouns"], ["adjective", "Adjectives"],
+    ["adverb", "Adverbs"], ["connector", "Connectors"], ["expression", "Useful expressions"],
+  ] as const;
+  return `<aside id="language-support" class="language-panel" aria-label="French word recommendations">
+    <div class="language-panel-heading"><h2>Words you can use</h2><button id="support-close" class="icon-button" data-action="support" aria-label="Close word recommendations">${icon("close")}</button></div>
+    <p class="support-context">${escape(session.lesson.cefr)} · ${escape(data?.scope ?? "Loading local support")}</p>
+    <p class="support-note">Ideas, not a script. Use your own words too. No AI request is needed to open this panel.</p>
+    ${error ? `<p role="alert">${escape(error)}</p><button class="secondary small" data-action="support-retry">Retry word recommendations</button>` : !data ? '<p role="status">Loading word recommendations…</p>' : !data.items.length ? '<p>No word recommendations are available for this level yet.</p>' : groups.map(([kind, label]) => {
+      const items = data.items.filter((item) => item.kind === kind);
+      return items.length ? `<details id="support-${kind}" class="support-group"><summary>${label}<span>${items.length}</span></summary><ul>${items.map((item) => `<li><strong lang="fr">${escape(item.word)}</strong><span>${escape(item.meaning)}</span><p lang="fr">${escape(item.example)}</p></li>`).join("")}</ul></details>` : "";
+    }).join("")}
+    <p class="support-note">Original learning examples; educator review pending.</p>
+  </aside>`;
+}
+
+async function loadRecommendations(): Promise<void> {
+  if (!session) return;
+  const id = session.id;
+  if (supportCache.has(id) || supportLoading.has(id)) return;
+  supportLoading.add(id);
+  supportErrors.delete(id);
+  render();
+  try {
+    const data = await request<Recommendations>(`/sessions/${id}/recommendations`);
+    if (session?.id === id) supportCache.set(id, data);
+  } catch (error) {
+    if (session?.id === id) supportErrors.set(id, error instanceof Error ? error.message : "Could not load word recommendations. Please retry.");
+  } finally {
+    supportLoading.delete(id);
+    if (session?.id === id && supportOpen) render();
+  }
+}
+
 function feedbackView(attempt: Attempt, actionable: boolean): string {
   const feedback = attempt.feedback;
   if (!feedback) {
@@ -405,7 +448,7 @@ function modal(): string {
       ${lessonFocus(briefing, "briefing-focus")}<div class="briefing-settings"><span>${icon("spark")}${escape(selectedModel)}</span><span>${icon("volume")}${speed}× playback</span><span>${singleAnswer(briefing) ? "2–3 minute answer" : "5–10 minutes"}</span></div><p class="privacy-note">Your audio and conversation text${briefing.image ? ", plus this task photo," : ""} are sent to OpenAI when you use AI features. Text history stays in this local app; recordings are not saved by the backend. Provider retention policies apply.</p>${!config?.configured ? '<p class="setup-notice">Add OPENAI_API_KEY to the root .env file and restart the backend to begin.</p>' : ""}<p class="muted pilot-note">${escape(briefing.review_status)}</p><button class="primary modal-start" data-action="start" ${!config?.configured || busy ? "disabled" : ""}>${busy ? escape(busy) : "Let's talk"} ${icon("arrow")}</button>${errorMessage ? `<p class="modal-error" role="alert">${escape(errorMessage)}</p>` : ""}</dialog>`;
   }
   if (settingsOpen) {
-    return `<dialog id="modal" aria-labelledby="modal-title"><button class="icon-button modal-close" data-action="close-modal" aria-label="Close preferences">${icon("close")}</button><span class="modal-symbol">${icon("settings")}</span><h2 id="modal-title">Your pace. Your space.</h2><p>Choose the AI model in the header before starting a new lesson. Existing conversations keep their original model.</p><h3>Listening speed</h3><p>Use the header's speed control anytime. Playback changes immediately, without changing your lesson difficulty or recording speed. Your choice is remembered on this device.</p><h3>Privacy & storage</h3><p>Conversation text and progress are stored in the local SQLite database. Audio is sent to OpenAI for transcription, then discarded by this server. Speech is AI-generated. OpenAI's retention policies apply.</p><p>Delete individual conversations from My progress. Browser preferences stay on this device. Accounts keep practice private, but public hosting is not enabled.</p><h3>About this pilot</h3>    <p>Three A1 conversations and 75 A2 conversations are available, plus 12 starter Q&A, explanation and photo tasks. Educator review is pending. AI feedback can be wrong and does not certify your CEFR level.</p></dialog>`;
+    return `<dialog id="modal" aria-labelledby="modal-title"><button class="icon-button modal-close" data-action="close-modal" aria-label="Close preferences">${icon("close")}</button><span class="modal-symbol">${icon("settings")}</span><h2 id="modal-title">Your pace. Your space.</h2><p>Choose the AI model in the header before starting a new lesson. Existing conversations keep their original model.</p><h3>Listening speed</h3><p>Use the header's speed control anytime. Playback changes immediately, without changing your lesson difficulty or recording speed. Your choice is remembered on this device.</p><h3>Privacy & storage</h3><p>Conversation text and progress are stored in the local SQLite database. Audio is sent to OpenAI for transcription, then discarded by this server. Speech is AI-generated. OpenAI's retention policies apply.</p><p>Delete individual conversations from My progress. Browser preferences stay on this device. Accounts keep practice private, but public hosting is not enabled.</p><h3>About this pilot</h3><p>Three A1 conversations and 75 A2 conversations are available, plus 12 starter tasks and 10 focused A2 gap-practice tasks. Use Words during a conversation for local language suggestions. Educator review is pending. AI feedback can be wrong and does not certify your CEFR level.</p></dialog>`;
   }
   return "";
 }
@@ -417,6 +460,7 @@ function render(): void {
   }
   const scroll = root.querySelector(".workspace");
   const scrollTop = scroll?.scrollTop ?? 0;
+  const supportScrollTop = root.querySelector("#language-support")?.scrollTop ?? 0;
   const followLatest = session !== null && scroll !== null
     && scroll.scrollHeight - scroll.clientHeight - scrollTop <= 24;
   const active = document.activeElement;
@@ -428,8 +472,10 @@ function render(): void {
     ${errorMessage ? `<div class="error-banner" role="alert"><span>${escape(errorMessage)}</span><button class="text-button" data-action="dismiss-error">Dismiss</button></div>` : ""}
     ${storageWarning ? '<div class="setup-banner">Browser preferences cannot be saved. Your conversations are still stored by the backend.</div>' : ""}
     ${config && !config.configured ? '<div class="setup-banner">Your space is ready. Add an OpenAI API key to the root .env file and restart the backend to start a real conversation.</div>' : ""}
+    ${session ? '<div class="conversation-layout"><div class="conversation-main">' : ""}
     <div class="workspace">${session ? conversationView() : view === "path" ? pathView() : view === "progress" ? progressView() : home()}</div>
     ${session || view === "home" ? composer() : '<footer class="page-footer">Made for the joy of finding your words.</footer>'}
+    ${session ? `</div>${recommendationPanel()}</div>` : ""}
   </main>${modal()}`;
   const updatedScroll = root.querySelector(".workspace");
   expanded.forEach((id) => {
@@ -437,6 +483,8 @@ function render(): void {
     if (detail instanceof HTMLDetailsElement) detail.open = true;
   });
   if (updatedScroll) updatedScroll.scrollTop = followLatest ? updatedScroll.scrollHeight : scrollTop;
+  const supportPanel = root.querySelector("#language-support");
+  if (supportPanel) supportPanel.scrollTop = supportScrollTop;
   const dialog = root.querySelector<HTMLDialogElement>("#modal");
   if (dialog) {
     dialog.showModal();
@@ -450,6 +498,9 @@ function render(): void {
     if (textarea instanceof HTMLTextAreaElement && !textarea.disabled) {
       textarea.focus({ preventScroll: true });
       textarea.setSelectionRange(focus.start, focus.end);
+    }
+    if (active instanceof HTMLElement && ["support-close", "support-toggle"].includes(active.id)) {
+      document.getElementById(active.id)?.focus({ preventScroll: true });
     }
   }
 }
@@ -478,6 +529,7 @@ function setSession(next: Session): void {
     revealed.clear();
   }
   session = next;
+  if (supportOpen) void loadRecommendations();
   if (curriculum) {
     curriculum.sessions = [{
       id: next.id,
@@ -581,6 +633,10 @@ function clearAccountState(): void {
   retrying = false;
   revealed.clear();
   continueRequests.clear();
+  supportOpen = false;
+  supportCache.clear();
+  supportLoading.clear();
+  supportErrors.clear();
   view = "home";
 }
 
@@ -642,6 +698,7 @@ function navigate(next: "home" | "path" | "progress"): void {
   editing = null;
   adjustment = null;
   mobileOpen = false;
+  supportOpen = false;
   render();
 }
 
@@ -651,6 +708,14 @@ root.addEventListener("click", async (event) => {
   const action = target.dataset.action;
   const id = target.dataset.id ?? "";
   if (action === "menu") { mobileOpen = !mobileOpen; render(); return; }
+  if (action === "support" && session) {
+    supportOpen = !supportOpen;
+    render();
+    document.getElementById(supportOpen ? "support-close" : "support-toggle")?.focus({ preventScroll: true });
+    if (supportOpen) await loadRecommendations();
+    return;
+  }
+  if (action === "support-retry") { await loadRecommendations(); return; }
   if (action === "dismiss-error") { errorMessage = ""; render(); return; }
   if (action === "stop") { recorder.stop(); return; }
   if (action === "cancel-recording") {
@@ -836,6 +901,14 @@ root.addEventListener("click", async (event) => {
     });
   } else if (action === "send-audio") {
     await sendRecording();
+  }
+});
+
+root.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && supportOpen && !root.querySelector("dialog[open]")) {
+    supportOpen = false;
+    render();
+    document.getElementById("support-toggle")?.focus({ preventScroll: true });
   }
 });
 

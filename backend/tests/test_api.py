@@ -77,6 +77,36 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(progress["accepted_replies"], 1)
         self.assertFalse(progress["complete"])
 
+    def test_recommendations_are_local_private_and_work_for_legacy_snapshots(self):
+        current = self.start()
+        route = f"/api/sessions/{current['id']}/recommendations"
+        response = self.client.get(route)
+        self.assertEqual(response.status_code, 200)
+        self.assertTrue(response.json()["items"])
+        self.assertEqual(self.provider.reply_count, 1)
+        user_id = self.client.get("/api/auth/me").json()["user"]["id"]
+        storage = app.state.conversation.storage.for_user(user_id)
+        saved = storage.get(current["id"])
+        self.assertIsNotNone(saved)
+        assert saved is not None
+        saved.lesson.recommendations = []
+        storage.save(saved)
+        legacy = self.client.get(route)
+        self.assertEqual(legacy.json()["items"], response.json()["items"])
+        topic = self.client.post("/api/topic-sessions", json={
+            "request_id": str(uuid4()), "topic": "My weekend", "cefr": "A2", "model": MODELS[0],
+        }).json()
+        general = self.client.get(f"/api/sessions/{topic['id']}/recommendations").json()
+        self.assertEqual(general["scope"], "General level support")
+        self.assertNotIn("souhaiter", {item["word"] for item in general["items"]})
+        self.client.cookies.clear()
+        self.assertEqual(self.client.get(route).status_code, 401)
+        login = self.client.post("/api/auth/signup", json={
+            "email": "other@example.invalid", "password": "Other-test-password-2026",
+        })
+        self.assertEqual(login.status_code, 200)
+        self.assertEqual(self.client.get(route).status_code, 404)
+
     def test_a2_catalog_and_saved_language_focus_are_available(self):
         catalog = self.client.get("/api/curriculum").json()
         a2 = [lesson for lesson in catalog["lessons"] if lesson["cefr"] == "A2" and lesson["category"] == "conversation"]

@@ -1,0 +1,175 @@
+[
+  {
+    "id":"fr-a2-03-food-qa","version":2,"level":28,"cefr":"A2","unit_title":"Compare and choose",
+    "title":"Choose groceries for a shared meal","subtitle":"Quantities, preferences and a simple reason","type":"Question & answer","category":"qa","minimum_replies":1,
+    "recommendations":[
+      {"word":"acheter","meaning":"to buy","kind":"verb","example":"Je vais acheter du pain."},
+      {"word":"légume","meaning":"vegetable","kind":"noun","example":"Je voudrais deux kilos de légumes."},
+      {"word":"bouteille","meaning":"bottle","kind":"noun","example":"Il faut deux bouteilles d'eau."},
+      {"word":"beaucoup de","meaning":"a lot of; quantity expression","kind":"expression","example":"Nous avons beaucoup de légumes."}
+    ],
+    "scenario":"Ask one broad question about buying food for two friends with a small budget. The learner gives one connected answer naming foods, quantities and a preference with a reason. Accept invented prices, ordinary meals and valid dietary alternatives; do not give nutrition advice. The target of 2-3 minutes is optional. Do not ask follow-ups. Compare to A2 and suggest simple partitive articles, de after quantities and useful connectors. Allow redo of the same answer.",
+    "opening":"Ask one broad question: Comment préparerais-tu un repas simple pour deux amis avec un petit budget ?",
+    "objectives":[{"id":"food","description":"Name foods for a simple meal"},{"id":"quantity","description":"Give at least two food quantities"},{"id":"reason","description":"Explain a food choice with a reason"}],
+    "vocabulary":[{"word":"pain","meaning":"bread"},{"word":"légume","meaning":"vegetable"},{"word":"bouteille","meaning":"bottle"},{"word":"acheter","meaning":"to buy"}],
+    "grammar":["Use du / de la / de l' for an unspecified amount.","Use de after a quantity and negation: deux kilos de tomates / pas de fromage."],
+    "phrases":["Je voudrais du pain et des légumes.","Il faut deux bouteilles d'eau.","Je préfère le riz parce que c'est simple."],
+    "source_urls":["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2","https://en.wikibooks.org/wiki/French/Grammar/Articles"],
+    "review_status":"Original A2 gap-practice task informed by licensed local references; educator review pending. Not an exam or CEFR certification."
+  },
+  {
+    "id":"fr-a2-11-directions-explanation","version":1,"level":36,"cefr":"A2","unit_title":"Plan a short trip",
+    "title":"Explain the way to the station","subtitle":"Directions and simple imperative forms","type":"Explain something","category":"explanation","minimum_replies":2,
+    "recommendations":[
+      {"word":"continuer","meaning":"to continue","kind":"verb","example":"Continuez jusqu'au pont."},
+      {"word":"pont","meaning":"bridge","kind":"noun","example":"La gare est près du pont."},
+      {"word":"à droite","meaning":"to the right","kind":"expression","example":"Tournez à droite après le café."}
+    ],
+    "scenario":"Invite a connected explanation of an invented walking route to a station with two turns and a landmark. Let the learner explain before asking one clarification about a turn or landmark. Keep A2 language. Do not judge invented directions against a real map. Practice simple imperative directions and position words without requiring an exact script.",
+    "opening":"Ask one question: Comment peut-on aller à pied de ton hôtel à la gare ?",
+    "objectives":[{"id":"turns","description":"Describe at least two actions or turns"},{"id":"landmark","description":"Use a landmark to locate part of the route"},{"id":"clarify","description":"Clarify a direction when asked"}],
+    "vocabulary":[{"word":"rue","meaning":"street"},{"word":"pont","meaning":"bridge"},{"word":"tourner","meaning":"to turn"},{"word":"continuer","meaning":"to continue"}],
+    "grammar":["Give directions with tournez / prenez / continuez.","Locate landmarks with devant / après / à côté de."],
+    "phrases":["Continuez tout droit, puis tournez à droite.","La gare est à côté du pont.","Prenez la deuxième rue."],
+    "source_urls":["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2","https://en.wikibooks.org/wiki/French/Grammar/Moods/Imperative","https://en.wikibooks.org/wiki/French/Grammar/Prepositions"],
+    "review_status":"Original A2 gap-practice task; educator review pending. Invented directions, not navigation advice."
+  },
+  {
+    "id":"fr-a2-12-restaurant-qa","version":2,"level":37,"cefr":"A2","unit_title":"Book somewhere to stay",
+    "title":"Order dinner during your stay","subtitle":"Polite requests and a practical alternative","type":"Question & answer","category":"qa","minimum_replies":1,
+    "recommendations":[
+      {"word":"commander","meaning":"to order","kind":"verb","example":"Je voudrais commander du poisson."},
+      {"word":"plat","meaning":"dish","kind":"noun","example":"Quel plat est disponible ?"},
+      {"word":"addition","meaning":"bill","kind":"noun","example":"L'addition, s'il vous plaît."},
+      {"word":"à la place","meaning":"instead; choose an alternative","kind":"expression","example":"Je prends le poulet à la place."}
+    ],
+    "scenario":"Ask one broad question inviting a restaurant order when the preferred dish is unavailable. The learner names a main dish and drink, asks one practical question and chooses an alternative. All menu items and prices may be invented. Do not give allergy safety guarantees or nutritional advice. One extended A2 answer only, with an optional 2-3 minute target and redo; no follow-up interview.",
+    "opening":"Ask one broad question: Ton plat préféré n'est plus disponible au restaurant, alors que voudrais-tu commander à la place ?",
+    "objectives":[{"id":"order","description":"Politely order a main dish and drink"},{"id":"question","description":"Ask a practical question about the order"},{"id":"alternative","description":"Choose a suitable alternative to the unavailable dish"}],
+    "vocabulary":[{"word":"plat","meaning":"dish"},{"word":"menu","meaning":"menu"},{"word":"addition","meaning":"bill"},{"word":"commander","meaning":"to order"}],
+    "grammar":["Use je voudrais / est-ce que je peux for polite requests.","Express availability with il n'y a plus de and a quantity with une carafe de."],
+    "phrases":["Je voudrais du poulet et une carafe d'eau.","Est-ce que les légumes sont inclus ?","À la place, je prends le poisson."],
+    "source_urls":["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2","https://en.wikibooks.org/wiki/French/Vocabulary/Food","https://en.wikibooks.org/wiki/French/Grammar/Articles"],
+    "review_status":"Original A2 gap-practice task informed by local references; educator review pending. Not an official exam."
+  },
+  {
+    "id":"fr-a2-16-home-explanation","version":1,"level":41,"cefr":"A2","unit_title":"Describe the home you need",
+    "title":"Describe the apartment you want","subtitle":"Relative clauses and adjective agreement","type":"Explain something","category":"explanation","minimum_replies":2,
+    "recommendations":[
+      {"word":"balcon","meaning":"balcony","kind":"noun","example":"Je voudrais un balcon."},
+      {"word":"spacieux","meaning":"spacious","kind":"adjective","example":"Le salon est spacieux."},
+      {"word":"que","meaning":"that; refer to an object in a description","kind":"expression","example":"C'est l'appartement que je cherche."}
+    ],
+    "scenario":"Invite a connected description of an invented desired apartment, its rooms and location, and a reason it suits the learner. Follow with one clarification about a room or feature. Encourage simple qui / que clauses without requiring them as the only valid answer. Use A2 language, familiar adjectives and invented prices; do not request a real address or financial details.",
+    "opening":"Ask one question: Comment décrirais-tu l'appartement que tu voudrais louer ?",
+    "objectives":[{"id":"features","description":"Describe at least two apartment features"},{"id":"location","description":"Explain its desired location"},{"id":"reason","description":"Explain why one feature is suitable"}],
+    "vocabulary":[{"word":"cuisine","meaning":"kitchen"},{"word":"salon","meaning":"living room"},{"word":"balcon","meaning":"balcony"},{"word":"spacieux","meaning":"spacious"}],
+    "grammar":["Use qui for a subject and que for an object: une cuisine qui est grande / le logement que je cherche.","Use common adjective agreement: une chambre lumineuse / un salon lumineux."],
+    "phrases":["Je cherche un appartement qui est près de la gare.","Je voudrais une cuisine lumineuse.","C'est le logement que je préfère."],
+    "source_urls":["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2","https://en.wikibooks.org/wiki/French/Grammar/Pronouns","https://en.wikibooks.org/wiki/French/Grammar/Adjectives"],
+    "review_status":"Original A2 gap-practice task; educator review pending. No real housing or financial advice."
+  },
+  {
+    "id":"fr-a2-17-routine-qa","version":2,"level":42,"cefr":"A2","unit_title":"Explain a work or study routine",
+    "title":"Share the household routine","subtitle":"Reflexive verbs, frequency and duration","type":"Question & answer","category":"qa","minimum_replies":1,
+    "recommendations":[
+      {"word":"ménage","meaning":"housework","kind":"noun","example":"Je fais le ménage samedi."},
+      {"word":"vaisselle","meaning":"dishes","kind":"noun","example":"Je fais la vaisselle après le dîner."},
+      {"word":"parfois","meaning":"sometimes","kind":"adverb","example":"Parfois, mon ami nettoie la cuisine."}
+    ],
+    "scenario":"Ask one broad question about organizing an invented weekday routine in a shared home. Invite a connected answer with preparation, household tasks, frequency and a change from a previous routine. Keep A2 reflexive forms and everyday time language. A 2-3 minute answer is optional, shorter answers are valid. No follow-up; offer feedback and redo.",
+    "opening":"Ask one question: Comment organises-tu une journée habituelle pour partager les tâches à la maison ?",
+    "objectives":[{"id":"routine","description":"Describe a personal preparation routine"},{"id":"tasks","description":"Describe two household tasks and when they happen"},{"id":"change","description":"Explain one change or ongoing habit with a time reference"}],
+    "vocabulary":[{"word":"ménage","meaning":"housework"},{"word":"vaisselle","meaning":"dishes"},{"word":"nettoyer","meaning":"to clean"},{"word":"ranger","meaning":"to tidy"}],
+    "grammar":["Use je me lève / je me prépare for routines.","Use souvent / parfois and distinguish depuis from pendant in familiar examples."],
+    "phrases":["Je me prépare à sept heures.","Je fais la vaisselle après le dîner.","Depuis lundi, je range la cuisine le soir."],
+    "source_urls":["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2","https://en.wikibooks.org/wiki/French/Grammar/Verbs","https://en.wikibooks.org/wiki/French/Grammar/Adverbs"],
+    "review_status":"Original A2 gap-practice task; educator review pending. Not an official exam."
+  },
+  {
+    "id":"fr-a2-19-pronouns-explanation","version":1,"level":44,"cefr":"A2","unit_title":"Ask for a practical service",
+    "title":"Send a document to a friend","subtitle":"Direct and indirect object references","type":"Explain something","category":"explanation","minimum_replies":2,
+    "recommendations":[
+      {"word":"signer","meaning":"to sign","kind":"verb","example":"Je dois signer ce document."},
+      {"word":"message","meaning":"message","kind":"noun","example":"Je lui envoie un message."},
+      {"word":"le / la / les","meaning":"it or them; direct object references","kind":"expression","example":"Le document ? Je l'imprime demain."}
+    ],
+    "scenario":"Invite an explanation of a plan to print a document and send it to a friend. Ask one clarification about the document or recipient after the learner explains. Encourage simple le / la and lui / leur references, but accept clear full nouns too. Feedback should explain a useful pronoun alternative without treating valid repetition as a grammar error. Do not request a real document or contact information.",
+    "opening":"Ask one question: Comment vas-tu préparer ce document et l'envoyer à ton ami ?",
+    "objectives":[{"id":"item","description":"Explain what will be done with the document"},{"id":"recipient","description":"Identify the recipient and a communication action"},{"id":"purpose","description":"Explain why the document is needed"}],
+    "vocabulary":[{"word":"imprimer","meaning":"to print"},{"word":"envoyer","meaning":"to send"},{"word":"signer","meaning":"to sign"},{"word":"message","meaning":"message"}],
+    "grammar":["Use le / la for an already named item: je l'imprime.","Use lui / leur for an indirect recipient: je lui envoie le document; avoid stacked-pronoun drills."],
+    "phrases":["Le document, je l'imprime demain.","Je lui envoie le document.","Il en a besoin pour préparer la réunion."],
+    "source_urls":["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2","https://en.wikibooks.org/wiki/French/Grammar/Pronouns"],
+    "review_status":"Original A2 gap-practice task; educator review pending. Clear full-noun alternatives are valid."
+  },
+  {
+    "id":"fr-a2-21-clothes-qa","version":2,"level":46,"cefr":"A2","unit_title":"Return or exchange a purchase",
+    "title":"Choose clothes that fit","subtitle":"Sizes, descriptions and demonstratives","type":"Question & answer","category":"qa","minimum_replies":1,
+    "recommendations":[
+      {"word":"veste","meaning":"jacket","kind":"noun","example":"Cette veste est trop petite."},
+      {"word":"confortable","meaning":"comfortable","kind":"adjective","example":"Ce pantalon est confortable."},
+      {"word":"une autre taille","meaning":"another size","kind":"expression","example":"Je voudrais essayer une autre taille."}
+    ],
+    "scenario":"Ask one broad question about choosing between two invented jackets, one too small and one more expensive but comfortable. Invite a connected answer comparing fit and price, asking for a size or trying-on option, and explaining a choice. No follow-up. Use simple A2 comparisons and demonstratives; a 2-3 minute answer is a target only. Allow redo and keep feedback within the level.",
+    "opening":"Ask one question: Une veste est trop petite et l'autre est plus chère mais confortable, alors comment choisirais-tu celle qui te convient ?",
+    "objectives":[{"id":"compare","description":"Compare the fit or price of the two jackets"},{"id":"request","description":"Ask for a size or permission to try a jacket"},{"id":"choice","description":"Explain a final choice with a reason"}],
+    "vocabulary":[{"word":"veste","meaning":"jacket"},{"word":"pantalon","meaning":"trousers"},{"word":"confortable","meaning":"comfortable"},{"word":"essayer","meaning":"to try on"}],
+    "grammar":["Use ce / cette / ces and supported celui-ci / celle-ci.","Describe fit with trop + adjective and compare with plus / moins ... que."],
+    "phrases":["Cette veste est trop petite.","Je peux essayer une autre taille ?","Je préfère celle-ci parce qu'elle est confortable."],
+    "source_urls":["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2","https://en.wikibooks.org/wiki/French/Grammar/Adjectives","https://en.wikibooks.org/wiki/French/Grammar/Pronouns"],
+    "review_status":"Original A2 gap-practice task; educator review pending. Invented purchases, not consumer advice."
+  },
+  {
+    "id":"fr-a2-22-rules-explanation","version":1,"level":47,"cefr":"A2","unit_title":"Give simple practical advice",
+    "title":"Explain the rules for an outing","subtitle":"Obligation, prohibition and advice","type":"Explain something","category":"explanation","minimum_replies":2,
+    "recommendations":[
+      {"word":"respecter","meaning":"to respect","kind":"verb","example":"Il faut respecter les autres visiteurs."},
+      {"word":"déchet","meaning":"waste","kind":"noun","example":"Ne laissez pas de déchets ici."},
+      {"word":"interdit","meaning":"prohibited","kind":"adjective","example":"Le camping est interdit ici."}
+    ],
+    "scenario":"Invite a connected explanation of simple invented rules for a park outing, including something required, something not allowed and helpful advice. Ask one clarification about the rule or reason. Use A2 il faut / il ne faut pas and simple imperatives; no advanced conditional or subjunctive requirement. These are language examples, not actual park rules or safety advice.",
+    "opening":"Ask one question: Quelles règles simples expliquerais-tu à un ami avant une sortie au parc ?",
+    "objectives":[{"id":"obligation","description":"State one required action"},{"id":"prohibition","description":"State one action that is not allowed"},{"id":"advice","description":"Give a simple suggestion with a reason"}],
+    "vocabulary":[{"word":"respecter","meaning":"to respect"},{"word":"interdit","meaning":"prohibited"},{"word":"déchet","meaning":"waste"},{"word":"propre","meaning":"clean"}],
+    "grammar":["Use il faut / il ne faut pas + infinitive for obligation and prohibition.","Use simple affirmative and negative imperatives: prenez de l'eau / ne laissez pas de déchets."],
+    "phrases":["Il faut respecter les autres visiteurs.","Il ne faut pas laisser de déchets.","Prends de l'eau parce qu'il fait chaud."],
+    "source_urls":["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2","https://en.wikibooks.org/wiki/French/Grammar/Moods/Imperative"],
+    "review_status":"Original A2 gap-practice task; educator review pending. Invented rules, not real-world safety guidance."
+  },
+  {
+    "id":"fr-a2-24-quantity-explanation","version":1,"level":49,"cefr":"A2","unit_title":"Explain a choice clearly",
+    "title":"Explain where to buy and how much","subtitle":"Simple y and en references","type":"Explain something","category":"explanation","minimum_replies":2,
+    "recommendations":[
+      {"word":"marché","meaning":"market","kind":"noun","example":"Je vais au marché."},
+      {"word":"kilo","meaning":"kilogram","kind":"noun","example":"Je prends un kilo de pommes."},
+      {"word":"j'en prends","meaning":"I take some; replace a mentioned quantity","kind":"expression","example":"Des pommes ? J'en prends six."}
+    ],
+    "scenario":"Ask for a connected explanation of an invented market trip and the quantities needed for a picnic. Ask one clarification about the place or quantity. Encourage simple y for the already named market and en for an already named food, but accept clear nouns and other valid wording. Optional pronoun improvements must not be called errors. Do not require advanced combinations.",
+    "opening":"Ask one question: Comment vas-tu organiser tes achats au marché pour un petit pique-nique ?",
+    "objectives":[{"id":"place","description":"Explain where the shopping will happen"},{"id":"quantity","description":"State two needed quantities"},{"id":"reason","description":"Explain a choice or quantity with a reason"}],
+    "vocabulary":[{"word":"marché","meaning":"market"},{"word":"pomme","meaning":"apple"},{"word":"kilo","meaning":"kilogram"},{"word":"prendre","meaning":"to take"}],
+    "grammar":["Use y for a mentioned place: au marché, j'y vais demain.","Use en for a mentioned quantity: des pommes, j'en prends six."],
+    "phrases":["Au marché ? J'y vais demain.","Des pommes, j'en prends six.","Il faut un kilo de tomates."],
+    "source_urls":["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2","https://en.wikibooks.org/wiki/French/Grammar/Pronouns"],
+    "review_status":"Original A2 gap-practice task; educator review pending. Full-noun alternatives are valid."
+  },
+  {
+    "id":"fr-a2-25-problem-qa","version":2,"level":50,"cefr":"A2","unit_title":"Everyday independence checkpoint",
+    "title":"Explain what went wrong at the shop","subtitle":"Negative expressions and clarification","type":"Question & answer","category":"qa","minimum_replies":1,
+    "recommendations":[
+      {"word":"chercher","meaning":"to look for","kind":"verb","example":"Je vais chercher un autre magasin."},
+      {"word":"magasin","meaning":"shop","kind":"noun","example":"Le magasin était fermé."},
+      {"word":"ne ... personne","meaning":"nobody; negate a person reference","kind":"expression","example":"Je n'ai vu personne au magasin."},
+      {"word":"ne ... rien","meaning":"nothing; negate a thing reference","kind":"expression","example":"Je n'ai rien acheté."}
+    ],
+    "scenario":"Ask one broad question about an invented unsuccessful shopping trip: the desired item was unavailable and nobody could help. Invite a connected answer explaining what was wanted, what did not happen and a new plan. Use A2 negatives ne ... plus / rien / personne and simple present, past or near future as appropriate. Accept informal spoken negation. No follow-up; target 2-3 minutes optionally and allow redo. Do not supply an entire answer.",
+    "opening":"Ask one question: Le magasin n'avait plus ce que tu voulais et personne ne pouvait t'aider, alors comment raconterais-tu ce problème et ton nouveau plan ?",
+    "objectives":[{"id":"need","description":"Explain what you wanted to buy"},{"id":"problem","description":"Describe an unavailable item or lack of help"},{"id":"plan","description":"Explain a practical next step"}],
+    "vocabulary":[{"word":"magasin","meaning":"shop"},{"word":"article","meaning":"item"},{"word":"disponible","meaning":"available"},{"word":"chercher","meaning":"to look for"}],
+    "grammar":["Distinguish ne ... plus, ne ... rien and ne ... personne in simple statements.","Connect a past problem to a near-future plan with donc."],
+    "phrases":["Il n'y avait plus de pain.","Je n'ai rien acheté.","Je vais chercher un autre magasin."],
+    "source_urls":["https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2","https://en.wikibooks.org/wiki/French/Grammar/Sentences"],
+    "review_status":"Original A2 gap-practice task; educator review pending. Not an official exam or CEFR certification."
+  }
+]

@@ -132,7 +132,9 @@ The complete roadmap therefore contains **150 levels and 450 lessons**, not 450 
 - **Explain something:** the learner gives a connected explanation and answers a follow-up; minimum 2 accepted replies.
 - **Describe a photo:** describe visible details and use the level's language goals; minimum 3 accepted replies. The model receives the actual photo for grounded feedback.
 
-Add only one task of each new category to **A1 level 1 and A2 levels 26-28**, for 12 new tasks. Other categories show coming-later states. Further expansion is deferred.
+The initial starter set adds one task of each new category to **A1 level 1 and A2 levels 26-28**, for 12 tasks. The subsequent A2 content audit adds 10 focused Q&A/explanation tasks within the existing levels for quantities, directions, restaurant requests, housing, routines, object pronouns, clothing, rules and negative expressions. Categories without tasks show coming-later states; no new levels or photographs are required.
+
+Conversation support includes an openable **Words** side panel with local lesson-matched verbs, nouns, adjectives, adverbs, connectors and gap-repair expressions. English meanings and original French examples are authored offline; opening the panel needs no model call. General topic support is labelled as such. Enrich all 25 A2 levels while preserving saved snapshots, task IDs and completion rules. New available tasks count toward their level's completion. Reference frequency and lexical categories guide editing but are not official CEFR word labels; educator review remains necessary.
 
 Display each task's best single-practice percentage, goals and accepted replies across all user-owned history. Give goal coverage and capped reply progress equal weight. Require both thresholds for completion; never combine separate practices into a fake complete task. Revisions and deletion recompute progress from remaining evidence. Complete a level when all available tasks, including all conversation variants, are complete; planned tasks do not count.
 

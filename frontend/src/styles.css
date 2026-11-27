@@ -93,6 +93,32 @@ nav { display: grid; gap: 5px; }
 .speed-control > .icon { width: 15px; height: 15px; }
 .speed-control select { border: 0; background: transparent; font-size: 11px; color: #596e57; width: 114px; }
 .workspace { flex: 1; min-height: 0; overflow: auto; }
+.conversation-layout { display: flex; flex: 1; min-height: 0; position: relative; }
+.conversation-main { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.support-toggle { display: flex; gap: 6px; align-items: center; background: transparent; font-size: 12px; padding: 7px; border-radius: 7px; }
+.support-toggle[aria-expanded="true"] { background: #e0e7d8; }
+.support-toggle .icon { width: 17px; height: 17px; }
+.language-panel { width: 290px; flex-shrink: 0; overflow: auto; padding: 20px; background: #f4f5ee; border-left: 1px solid var(--line); }
+.language-panel-heading { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+.language-panel h2 { font-size: 16px; margin: 0; }
+.support-context { font-size: 11px; color: var(--green-dark); }
+.support-note { color: var(--muted); font-size: 11px; line-height: 1.7; }
+.support-group { border-top: 1px solid #dfe4d7; padding: 13px 0; }
+.support-group summary { cursor: pointer; font-size: 13px; }
+.support-group summary span { float: right; color: var(--muted); }
+.support-group ul { list-style: none; padding: 0; margin: 12px 0 0; }
+.support-group li { padding: 10px 0; overflow-wrap: anywhere; }
+.support-group li > strong, .support-group li > span { display: block; font-size: 12px; }
+.support-group li > span { color: var(--muted); margin-top: 4px; }
+.support-group li p { font-size: 12px; line-height: 1.7; margin: 7px 0 0; }
+@media (max-width: 1200px) {
+  .language-panel { position: absolute; top: 0; right: 0; bottom: 0; z-index: 10; width: min(320px, 100%); box-shadow: -8px 0 24px #293d3712; }
+}
+@media (max-width: 520px) {
+  .support-toggle { font-size: 11px; padding: 5px; }
+  .support-toggle .icon { display: none; }
+  .topbar-right { gap: 5px; }
+}
 .qa-answer-guide { font-size: 12px; line-height: 1.7; color: var(--muted); }
 .speaking-review { margin-bottom: 18px; }
 .speaking-review h3 { font-size: 14px; margin: 0 0 12px; }
