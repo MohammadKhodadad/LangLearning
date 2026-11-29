@@ -1,0 +1,5090 @@
+[
+  {
+    "id": "fr-a2-01-vocabulary",
+    "version": 1,
+    "level": 26,
+    "cefr": "A2",
+    "unit_title": "Make an invitation",
+    "title": "Invite someone to a neighbourhood club",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Role-play meeting a neighbour who wants to try a leisure club. Discuss interests, compare two activities, invite the neighbour and arrange a first visit. Recycle greeting and invitation language. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: inviter, accepter, refuser.",
+    "opening": "Ask exactly one question in French: Quelle activité aimerais-tu essayer dans un club près de chez toi ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe two leisure interests"
+      },
+      {
+        "id": "goal-2",
+        "description": "Invite someone to a suitable club activity"
+      },
+      {
+        "id": "goal-3",
+        "description": "Agree on a practical detail for the visit"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "aimer",
+        "meaning": "to like"
+      },
+      {
+        "word": "adorer",
+        "meaning": "to love"
+      },
+      {
+        "word": "détester",
+        "meaning": "to hate"
+      },
+      {
+        "word": "participer",
+        "meaning": "to take part"
+      },
+      {
+        "word": "inscrire",
+        "meaning": "to sign up (reflexive: s'inscrire)"
+      },
+      {
+        "word": "club",
+        "meaning": "club"
+      },
+      {
+        "word": "voisin",
+        "meaning": "neighbour"
+      },
+      {
+        "word": "loisir",
+        "meaning": "leisure activity"
+      },
+      {
+        "word": "danse",
+        "meaning": "dance"
+      },
+      {
+        "word": "dessin",
+        "meaning": "drawing"
+      },
+      {
+        "word": "peinture",
+        "meaning": "painting"
+      },
+      {
+        "word": "musique",
+        "meaning": "music"
+      },
+      {
+        "word": "guitare",
+        "meaning": "guitar"
+      },
+      {
+        "word": "piano",
+        "meaning": "piano"
+      },
+      {
+        "word": "chorale",
+        "meaning": "choir"
+      },
+      {
+        "word": "atelier",
+        "meaning": "workshop"
+      },
+      {
+        "word": "membre",
+        "meaning": "member"
+      },
+      {
+        "word": "amusant",
+        "meaning": "fun"
+      },
+      {
+        "word": "créatif",
+        "meaning": "creative"
+      },
+      {
+        "word": "collectif",
+        "meaning": "group; shared"
+      },
+      {
+        "word": "sportif",
+        "meaning": "sporty"
+      },
+      {
+        "word": "timide",
+        "meaning": "shy"
+      },
+      {
+        "word": "volontiers",
+        "meaning": "gladly"
+      },
+      {
+        "word": "surtout",
+        "meaning": "especially"
+      },
+      {
+        "word": "inviter",
+        "meaning": "to invite"
+      },
+      {
+        "word": "accepter",
+        "meaning": "to accept"
+      },
+      {
+        "word": "refuser",
+        "meaning": "to decline"
+      }
+    ],
+    "grammar": [
+      "Use aimer / adorer / détester + noun or infinitive.",
+      "Use je voudrais + infinitive for a simple invitation or intention."
+    ],
+    "phrases": [
+      "J'aime la musique.",
+      "J'adore danser avec des amis.",
+      "Je déteste les activités trop bruyantes.",
+      "Je voudrais participer à un atelier."
+    ],
+    "recommendations": [
+      {
+        "word": "aimer",
+        "meaning": "to like",
+        "kind": "verb",
+        "example": "J'aime la musique."
+      },
+      {
+        "word": "adorer",
+        "meaning": "to love",
+        "kind": "verb",
+        "example": "J'adore danser avec des amis."
+      },
+      {
+        "word": "détester",
+        "meaning": "to hate",
+        "kind": "verb",
+        "example": "Je déteste les activités trop bruyantes."
+      },
+      {
+        "word": "participer",
+        "meaning": "to take part",
+        "kind": "verb",
+        "example": "Je voudrais participer à un atelier."
+      },
+      {
+        "word": "s'inscrire",
+        "meaning": "to sign up",
+        "kind": "expression",
+        "example": "Je veux m'inscrire au club."
+      },
+      {
+        "word": "club",
+        "meaning": "club",
+        "kind": "noun",
+        "example": "Le club est près de chez moi."
+      },
+      {
+        "word": "voisin",
+        "meaning": "neighbour",
+        "kind": "noun",
+        "example": "Mon voisin aime la peinture."
+      },
+      {
+        "word": "loisir",
+        "meaning": "leisure activity",
+        "kind": "noun",
+        "example": "Mon loisir préféré est le dessin."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-02-vocabulary",
+    "version": 1,
+    "level": 27,
+    "cefr": "A2",
+    "unit_title": "Agree on a time and place",
+    "title": "Arrange a community sports session",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Plan a simple sports session with a friend at a community centre. Discuss facilities, equipment, a time and a meeting point. The friend needs a clear explanation of what to bring. Recycle time and place expressions. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: retrouver, confirmer, heure.",
+    "opening": "Ask exactly one question in French: Où voudrais-tu faire du sport avec un ami cette semaine ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Choose a sport and a suitable facility"
+      },
+      {
+        "id": "goal-2",
+        "description": "Explain what equipment to bring"
+      },
+      {
+        "id": "goal-3",
+        "description": "Arrange a time and meeting point"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "nager",
+        "meaning": "to swim"
+      },
+      {
+        "word": "courir",
+        "meaning": "to run"
+      },
+      {
+        "word": "marcher",
+        "meaning": "to walk"
+      },
+      {
+        "word": "pratiquer",
+        "meaning": "to practise a sport"
+      },
+      {
+        "word": "rejoindre",
+        "meaning": "to join; meet up with"
+      },
+      {
+        "word": "piscine",
+        "meaning": "swimming pool"
+      },
+      {
+        "word": "stade",
+        "meaning": "stadium"
+      },
+      {
+        "word": "terrain",
+        "meaning": "sports ground"
+      },
+      {
+        "word": "vestiaire",
+        "meaning": "changing room"
+      },
+      {
+        "word": "ballon",
+        "meaning": "ball"
+      },
+      {
+        "word": "raquette",
+        "meaning": "racket"
+      },
+      {
+        "word": "équipe",
+        "meaning": "team"
+      },
+      {
+        "word": "match",
+        "meaning": "match"
+      },
+      {
+        "word": "entraînement",
+        "meaning": "training session"
+      },
+      {
+        "word": "entrée",
+        "meaning": "entrance"
+      },
+      {
+        "word": "sortie",
+        "meaning": "exit"
+      },
+      {
+        "word": "centre",
+        "meaning": "centre"
+      },
+      {
+        "word": "ouvert",
+        "meaning": "open"
+      },
+      {
+        "word": "couvert",
+        "meaning": "covered; indoor"
+      },
+      {
+        "word": "extérieur",
+        "meaning": "outdoor"
+      },
+      {
+        "word": "fatigant",
+        "meaning": "tiring"
+      },
+      {
+        "word": "gratuit",
+        "meaning": "free of charge"
+      },
+      {
+        "word": "tôt",
+        "meaning": "early"
+      },
+      {
+        "word": "tard",
+        "meaning": "late"
+      },
+      {
+        "word": "retrouver",
+        "meaning": "to meet up with"
+      },
+      {
+        "word": "confirmer",
+        "meaning": "to confirm"
+      },
+      {
+        "word": "heure",
+        "meaning": "time or hour"
+      }
+    ],
+    "grammar": [
+      "Use present-tense routine verbs with days and times.",
+      "Use à / au / à la to state a meeting place."
+    ],
+    "phrases": [
+      "Je nage le mercredi.",
+      "Je préfère courir le matin.",
+      "Nous pouvons marcher jusqu'au stade.",
+      "Je pratique le tennis avec une amie."
+    ],
+    "recommendations": [
+      {
+        "word": "nager",
+        "meaning": "to swim",
+        "kind": "verb",
+        "example": "Je nage le mercredi."
+      },
+      {
+        "word": "courir",
+        "meaning": "to run",
+        "kind": "verb",
+        "example": "Je préfère courir le matin."
+      },
+      {
+        "word": "marcher",
+        "meaning": "to walk",
+        "kind": "verb",
+        "example": "Nous pouvons marcher jusqu'au stade."
+      },
+      {
+        "word": "pratiquer",
+        "meaning": "to practise a sport",
+        "kind": "verb",
+        "example": "Je pratique le tennis avec une amie."
+      },
+      {
+        "word": "rejoindre",
+        "meaning": "to join; meet up with",
+        "kind": "verb",
+        "example": "Je te rejoins à l'entrée."
+      },
+      {
+        "word": "piscine",
+        "meaning": "swimming pool",
+        "kind": "noun",
+        "example": "La piscine ouvre à neuf heures."
+      },
+      {
+        "word": "stade",
+        "meaning": "stadium",
+        "kind": "noun",
+        "example": "Le stade est près du centre."
+      },
+      {
+        "word": "terrain",
+        "meaning": "sports ground",
+        "kind": "noun",
+        "example": "Le terrain est couvert."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-03-vocabulary",
+    "version": 1,
+    "level": 28,
+    "cefr": "A2",
+    "unit_title": "Compare and choose",
+    "title": "Compare ingredients for a simple lunch",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Choose groceries for an ordinary shared lunch. Compare ingredients, amounts and tastes. Ask about an unavailable item and choose another. All prices and preferences are fictional; avoid nutrition or allergy-safety advice. Recycle quantities and simple comparisons. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: préférer, choisir, calme.",
+    "opening": "Ask exactly one question in French: Quels ingrédients voudrais-tu acheter pour un déjeuner simple ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Choose at least three ingredients"
+      },
+      {
+        "id": "goal-2",
+        "description": "Give quantities for two ingredients"
+      },
+      {
+        "id": "goal-3",
+        "description": "Explain a comparison and choose an alternative"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "manger",
+        "meaning": "to eat"
+      },
+      {
+        "word": "boire",
+        "meaning": "to drink"
+      },
+      {
+        "word": "goûter",
+        "meaning": "to taste"
+      },
+      {
+        "word": "peser",
+        "meaning": "to weigh"
+      },
+      {
+        "word": "ajouter",
+        "meaning": "to add"
+      },
+      {
+        "word": "pomme",
+        "meaning": "apple"
+      },
+      {
+        "word": "poire",
+        "meaning": "pear"
+      },
+      {
+        "word": "banane",
+        "meaning": "banana"
+      },
+      {
+        "word": "orange",
+        "meaning": "orange"
+      },
+      {
+        "word": "citron",
+        "meaning": "lemon"
+      },
+      {
+        "word": "carotte",
+        "meaning": "carrot"
+      },
+      {
+        "word": "oignon",
+        "meaning": "onion"
+      },
+      {
+        "word": "salade",
+        "meaning": "salad; lettuce"
+      },
+      {
+        "word": "poisson",
+        "meaning": "fish"
+      },
+      {
+        "word": "oeuf",
+        "meaning": "egg"
+      },
+      {
+        "word": "beurre",
+        "meaning": "butter"
+      },
+      {
+        "word": "sucré",
+        "meaning": "sweet"
+      },
+      {
+        "word": "salé",
+        "meaning": "salty"
+      },
+      {
+        "word": "frais",
+        "meaning": "fresh"
+      },
+      {
+        "word": "mûr",
+        "meaning": "ripe"
+      },
+      {
+        "word": "léger",
+        "meaning": "light"
+      },
+      {
+        "word": "assez",
+        "meaning": "enough; fairly"
+      },
+      {
+        "word": "moins",
+        "meaning": "less"
+      },
+      {
+        "word": "préférer",
+        "meaning": "to prefer"
+      },
+      {
+        "word": "choisir",
+        "meaning": "to choose"
+      },
+      {
+        "word": "calme",
+        "meaning": "quiet"
+      }
+    ],
+    "grammar": [
+      "Use partitive articles and de after quantities.",
+      "Compare amounts and tastes with plus / moins / aussi ... que."
+    ],
+    "phrases": [
+      "Je mange une salade à midi.",
+      "Je bois de l'eau avec le repas.",
+      "Je voudrais goûter cette pomme.",
+      "Pouvez-vous peser les carottes ?"
+    ],
+    "recommendations": [
+      {
+        "word": "manger",
+        "meaning": "to eat",
+        "kind": "verb",
+        "example": "Je mange une salade à midi."
+      },
+      {
+        "word": "boire",
+        "meaning": "to drink",
+        "kind": "verb",
+        "example": "Je bois de l'eau avec le repas."
+      },
+      {
+        "word": "goûter",
+        "meaning": "to taste",
+        "kind": "verb",
+        "example": "Je voudrais goûter cette pomme."
+      },
+      {
+        "word": "peser",
+        "meaning": "to weigh",
+        "kind": "verb",
+        "example": "Pouvez-vous peser les carottes ?"
+      },
+      {
+        "word": "ajouter",
+        "meaning": "to add",
+        "kind": "verb",
+        "example": "On peut ajouter du citron."
+      },
+      {
+        "word": "pomme",
+        "meaning": "apple",
+        "kind": "noun",
+        "example": "Cette pomme est sucrée."
+      },
+      {
+        "word": "poire",
+        "meaning": "pear",
+        "kind": "noun",
+        "example": "Je voudrais trois poires."
+      },
+      {
+        "word": "banane",
+        "meaning": "banana",
+        "kind": "noun",
+        "example": "Je prends une banane à la place."
+      },
+      {
+        "word": "pomme de terre",
+        "meaning": "potato",
+        "kind": "expression",
+        "example": "Je voudrais deux kilos de pommes de terre."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-04-vocabulary",
+    "version": 1,
+    "level": 29,
+    "cefr": "A2",
+    "unit_title": "Talk about a celebration",
+    "title": "Prepare a small family celebration",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Arrange a small fictional family celebration with a relative. Explain who will come, distribute preparation jobs and describe the mood you want. Recycle invitations and near-future plans; do not request real family names or personal details. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: fêter, préparer, anniversaire.",
+    "opening": "Ask exactly one question in French: Comment voudrais-tu préparer une petite fête en famille ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe who will attend a fictional celebration"
+      },
+      {
+        "id": "goal-2",
+        "description": "Assign two preparation jobs"
+      },
+      {
+        "id": "goal-3",
+        "description": "Explain a gift or decoration choice"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "décorer",
+        "meaning": "to decorate"
+      },
+      {
+        "word": "offrir",
+        "meaning": "to give a gift"
+      },
+      {
+        "word": "recevoir",
+        "meaning": "to receive; host"
+      },
+      {
+        "word": "apporter",
+        "meaning": "to bring"
+      },
+      {
+        "word": "remercier",
+        "meaning": "to thank"
+      },
+      {
+        "word": "famille",
+        "meaning": "family"
+      },
+      {
+        "word": "parent",
+        "meaning": "parent; relative"
+      },
+      {
+        "word": "cousin",
+        "meaning": "cousin"
+      },
+      {
+        "word": "tante",
+        "meaning": "aunt"
+      },
+      {
+        "word": "oncle",
+        "meaning": "uncle"
+      },
+      {
+        "word": "grand-mère",
+        "meaning": "grandmother"
+      },
+      {
+        "word": "grand-père",
+        "meaning": "grandfather"
+      },
+      {
+        "word": "bougie",
+        "meaning": "candle"
+      },
+      {
+        "word": "fleur",
+        "meaning": "flower"
+      },
+      {
+        "word": "décoration",
+        "meaning": "decoration"
+      },
+      {
+        "word": "invitation",
+        "meaning": "invitation"
+      },
+      {
+        "word": "fête",
+        "meaning": "party; celebration"
+      },
+      {
+        "word": "heureux",
+        "meaning": "happy"
+      },
+      {
+        "word": "content",
+        "meaning": "pleased"
+      },
+      {
+        "word": "joyeux",
+        "meaning": "cheerful"
+      },
+      {
+        "word": "familial",
+        "meaning": "family-related"
+      },
+      {
+        "word": "simple",
+        "meaning": "simple"
+      },
+      {
+        "word": "gentiment",
+        "meaning": "kindly"
+      },
+      {
+        "word": "également",
+        "meaning": "also"
+      },
+      {
+        "word": "fêter",
+        "meaning": "to celebrate"
+      },
+      {
+        "word": "préparer",
+        "meaning": "to prepare"
+      },
+      {
+        "word": "anniversaire",
+        "meaning": "birthday"
+      }
+    ],
+    "grammar": [
+      "Use aller + infinitive to divide preparation jobs.",
+      "Use mon / ma / mes with family nouns."
+    ],
+    "phrases": [
+      "Je vais décorer la table.",
+      "Je voudrais offrir des fleurs.",
+      "Nous allons recevoir ma tante.",
+      "Mon cousin peut apporter le gâteau."
+    ],
+    "recommendations": [
+      {
+        "word": "décorer",
+        "meaning": "to decorate",
+        "kind": "verb",
+        "example": "Je vais décorer la table."
+      },
+      {
+        "word": "offrir",
+        "meaning": "to give a gift",
+        "kind": "verb",
+        "example": "Je voudrais offrir des fleurs."
+      },
+      {
+        "word": "recevoir",
+        "meaning": "to receive; host",
+        "kind": "verb",
+        "example": "Nous allons recevoir ma tante."
+      },
+      {
+        "word": "apporter",
+        "meaning": "to bring",
+        "kind": "verb",
+        "example": "Mon cousin peut apporter le gâteau."
+      },
+      {
+        "word": "remercier",
+        "meaning": "to thank",
+        "kind": "verb",
+        "example": "Je vais remercier les invités."
+      },
+      {
+        "word": "famille",
+        "meaning": "family",
+        "kind": "noun",
+        "example": "Ma famille aime les fêtes simples."
+      },
+      {
+        "word": "parent",
+        "meaning": "parent; relative",
+        "kind": "noun",
+        "example": "Un parent va préparer le repas."
+      },
+      {
+        "word": "cousin",
+        "meaning": "cousin",
+        "kind": "noun",
+        "example": "Mon cousin apporte des bougies."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-05-vocabulary",
+    "version": 1,
+    "level": 30,
+    "cefr": "A2",
+    "unit_title": "Organize a shared outing",
+    "title": "Organize a picnic and share responsibilities",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Organize an outing and picnic with two friends. Discuss where to sit, what to pack, how to carry things and how to tidy up afterwards. Recycle the earlier invitation, scheduling and quantity language. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: organiser, proposer, sortie.",
+    "opening": "Ask exactly one question in French: Qu'est-ce qu'il faut emporter pour un pique-nique entre amis ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Name picnic supplies and quantities"
+      },
+      {
+        "id": "goal-2",
+        "description": "Divide two practical jobs"
+      },
+      {
+        "id": "goal-3",
+        "description": "Explain how to leave the place clean"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "emporter",
+        "meaning": "to take along"
+      },
+      {
+        "word": "partager",
+        "meaning": "to share"
+      },
+      {
+        "word": "remplir",
+        "meaning": "to fill"
+      },
+      {
+        "word": "vider",
+        "meaning": "to empty"
+      },
+      {
+        "word": "ramasser",
+        "meaning": "to pick up"
+      },
+      {
+        "word": "panier",
+        "meaning": "basket"
+      },
+      {
+        "word": "couverture",
+        "meaning": "blanket"
+      },
+      {
+        "word": "nappe",
+        "meaning": "tablecloth"
+      },
+      {
+        "word": "assiette",
+        "meaning": "plate"
+      },
+      {
+        "word": "verre",
+        "meaning": "drinking glass"
+      },
+      {
+        "word": "fourchette",
+        "meaning": "fork"
+      },
+      {
+        "word": "couteau",
+        "meaning": "knife"
+      },
+      {
+        "word": "cuillère",
+        "meaning": "spoon"
+      },
+      {
+        "word": "serviette",
+        "meaning": "napkin; towel"
+      },
+      {
+        "word": "sac",
+        "meaning": "bag"
+      },
+      {
+        "word": "déchet",
+        "meaning": "waste; litter"
+      },
+      {
+        "word": "herbe",
+        "meaning": "grass"
+      },
+      {
+        "word": "propre",
+        "meaning": "clean"
+      },
+      {
+        "word": "sale",
+        "meaning": "dirty"
+      },
+      {
+        "word": "lourd",
+        "meaning": "heavy"
+      },
+      {
+        "word": "plein",
+        "meaning": "full"
+      },
+      {
+        "word": "vide",
+        "meaning": "empty"
+      },
+      {
+        "word": "dehors",
+        "meaning": "outside"
+      },
+      {
+        "word": "dedans",
+        "meaning": "inside"
+      },
+      {
+        "word": "organiser",
+        "meaning": "to organize"
+      },
+      {
+        "word": "proposer",
+        "meaning": "to suggest"
+      },
+      {
+        "word": "sortie",
+        "meaning": "outing"
+      }
+    ],
+    "grammar": [
+      "Use il faut + infinitive to explain shared jobs.",
+      "Use on / nous for a shared plan and common adjective agreement."
+    ],
+    "phrases": [
+      "Je vais emporter une couverture.",
+      "Nous pouvons partager les assiettes.",
+      "Je remplis les bouteilles d'eau.",
+      "On vide le panier après le repas."
+    ],
+    "recommendations": [
+      {
+        "word": "emporter",
+        "meaning": "to take along",
+        "kind": "verb",
+        "example": "Je vais emporter une couverture."
+      },
+      {
+        "word": "partager",
+        "meaning": "to share",
+        "kind": "verb",
+        "example": "Nous pouvons partager les assiettes."
+      },
+      {
+        "word": "remplir",
+        "meaning": "to fill",
+        "kind": "verb",
+        "example": "Je remplis les bouteilles d'eau."
+      },
+      {
+        "word": "vider",
+        "meaning": "to empty",
+        "kind": "verb",
+        "example": "On vide le panier après le repas."
+      },
+      {
+        "word": "ramasser",
+        "meaning": "to pick up",
+        "kind": "verb",
+        "example": "Il faut ramasser les déchets."
+      },
+      {
+        "word": "panier",
+        "meaning": "basket",
+        "kind": "noun",
+        "example": "Le panier est assez lourd."
+      },
+      {
+        "word": "couverture",
+        "meaning": "blanket",
+        "kind": "noun",
+        "example": "Nous pouvons nous asseoir sur la couverture."
+      },
+      {
+        "word": "nappe",
+        "meaning": "tablecloth",
+        "kind": "noun",
+        "example": "La nappe est propre."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-06-vocabulary",
+    "version": 1,
+    "level": 31,
+    "cefr": "A2",
+    "unit_title": "Describe something you did",
+    "title": "Tell a friend how you cooked dinner",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Tell a friend about a simple dinner you prepared yesterday. Describe ingredients, three actions in order and a small cooking problem with its solution. The friend asks clarifications one at a time. No dietary or food-safety guarantees. Recycle familiar food and quantity words. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: visiter, regarder, terminer.",
+    "opening": "Ask exactly one question in French: Qu'est-ce que tu as préparé pour le dîner hier ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Name ingredients for a past meal"
+      },
+      {
+        "id": "goal-2",
+        "description": "Describe three preparation actions in order"
+      },
+      {
+        "id": "goal-3",
+        "description": "Explain a small problem and its solution"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "cuisiner",
+        "meaning": "to cook"
+      },
+      {
+        "word": "couper",
+        "meaning": "to cut"
+      },
+      {
+        "word": "cuire",
+        "meaning": "to cook with heat"
+      },
+      {
+        "word": "mélanger",
+        "meaning": "to mix"
+      },
+      {
+        "word": "servir",
+        "meaning": "to serve"
+      },
+      {
+        "word": "casserole",
+        "meaning": "saucepan"
+      },
+      {
+        "word": "poêle",
+        "meaning": "frying pan"
+      },
+      {
+        "word": "four",
+        "meaning": "oven"
+      },
+      {
+        "word": "recette",
+        "meaning": "recipe"
+      },
+      {
+        "word": "ingrédient",
+        "meaning": "ingredient"
+      },
+      {
+        "word": "farine",
+        "meaning": "flour"
+      },
+      {
+        "word": "sucre",
+        "meaning": "sugar"
+      },
+      {
+        "word": "sel",
+        "meaning": "salt"
+      },
+      {
+        "word": "huile",
+        "meaning": "oil"
+      },
+      {
+        "word": "soupe",
+        "meaning": "soup"
+      },
+      {
+        "word": "sauce",
+        "meaning": "sauce"
+      },
+      {
+        "word": "dessert",
+        "meaning": "dessert"
+      },
+      {
+        "word": "chaud",
+        "meaning": "hot"
+      },
+      {
+        "word": "délicieux",
+        "meaning": "delicious"
+      },
+      {
+        "word": "facile",
+        "meaning": "easy"
+      },
+      {
+        "word": "difficile",
+        "meaning": "difficult"
+      },
+      {
+        "word": "cuit",
+        "meaning": "cooked"
+      },
+      {
+        "word": "d'abord",
+        "meaning": "first"
+      },
+      {
+        "word": "ensuite",
+        "meaning": "then"
+      },
+      {
+        "word": "visiter",
+        "meaning": "to visit"
+      },
+      {
+        "word": "regarder",
+        "meaning": "to watch"
+      },
+      {
+        "word": "terminer",
+        "meaning": "to finish"
+      }
+    ],
+    "grammar": [
+      "Sequence actions using the passé composé and d'abord / ensuite / puis.",
+      "Use common cooking chunks: faire cuire / mettre au four."
+    ],
+    "phrases": [
+      "J'ai cuisiné une soupe hier.",
+      "J'ai coupé les légumes.",
+      "J'ai fait cuire les pommes de terre.",
+      "J'ai mélangé la sauce."
+    ],
+    "recommendations": [
+      {
+        "word": "cuisiner",
+        "meaning": "to cook",
+        "kind": "verb",
+        "example": "J'ai cuisiné une soupe hier."
+      },
+      {
+        "word": "couper",
+        "meaning": "to cut",
+        "kind": "verb",
+        "example": "J'ai coupé les légumes."
+      },
+      {
+        "word": "cuire",
+        "meaning": "to cook with heat",
+        "kind": "verb",
+        "example": "J'ai fait cuire les pommes de terre."
+      },
+      {
+        "word": "mélanger",
+        "meaning": "to mix",
+        "kind": "verb",
+        "example": "J'ai mélangé la sauce."
+      },
+      {
+        "word": "servir",
+        "meaning": "to serve",
+        "kind": "verb",
+        "example": "J'ai servi le dîner à sept heures."
+      },
+      {
+        "word": "casserole",
+        "meaning": "saucepan",
+        "kind": "noun",
+        "example": "J'ai utilisé une grande casserole."
+      },
+      {
+        "word": "poêle",
+        "meaning": "frying pan",
+        "kind": "noun",
+        "example": "La poêle était trop petite."
+      },
+      {
+        "word": "four",
+        "meaning": "oven",
+        "kind": "noun",
+        "example": "J'ai mis le plat dans le four."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-07-vocabulary",
+    "version": 1,
+    "level": 32,
+    "cefr": "A2",
+    "unit_title": "Tell someone about your weekend",
+    "title": "Describe a day in the countryside",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Recount a fictional weekend walk in the countryside. Describe where you went, natural features you saw and a simple event such as getting tired or changing route. Recycle weekend narration and outing supplies. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: aller, partir, rentrer.",
+    "opening": "Ask exactly one question in French: Qu'est-ce que tu as vu pendant une promenade à la campagne ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe three features of a countryside outing"
+      },
+      {
+        "id": "goal-2",
+        "description": "Tell two actions in their order"
+      },
+      {
+        "id": "goal-3",
+        "description": "Explain a route change or stopping point"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "observer",
+        "meaning": "to observe"
+      },
+      {
+        "word": "traverser",
+        "meaning": "to cross"
+      },
+      {
+        "word": "suivre",
+        "meaning": "to follow"
+      },
+      {
+        "word": "arrêter",
+        "meaning": "to stop (reflexive: s'arrêter)"
+      },
+      {
+        "word": "respirer",
+        "meaning": "to breathe"
+      },
+      {
+        "word": "campagne",
+        "meaning": "countryside"
+      },
+      {
+        "word": "forêt",
+        "meaning": "forest"
+      },
+      {
+        "word": "arbre",
+        "meaning": "tree"
+      },
+      {
+        "word": "rivière",
+        "meaning": "river"
+      },
+      {
+        "word": "lac",
+        "meaning": "lake"
+      },
+      {
+        "word": "champ",
+        "meaning": "field"
+      },
+      {
+        "word": "chemin",
+        "meaning": "path"
+      },
+      {
+        "word": "colline",
+        "meaning": "hill"
+      },
+      {
+        "word": "oiseau",
+        "meaning": "bird"
+      },
+      {
+        "word": "animal",
+        "meaning": "animal"
+      },
+      {
+        "word": "ferme",
+        "meaning": "farm"
+      },
+      {
+        "word": "village",
+        "meaning": "village"
+      },
+      {
+        "word": "vert",
+        "meaning": "green"
+      },
+      {
+        "word": "tranquille",
+        "meaning": "quiet; peaceful"
+      },
+      {
+        "word": "naturel",
+        "meaning": "natural"
+      },
+      {
+        "word": "long",
+        "meaning": "long"
+      },
+      {
+        "word": "court",
+        "meaning": "short"
+      },
+      {
+        "word": "lentement",
+        "meaning": "slowly"
+      },
+      {
+        "word": "rapidement",
+        "meaning": "quickly"
+      },
+      {
+        "word": "aller",
+        "meaning": "to go"
+      },
+      {
+        "word": "partir",
+        "meaning": "to leave"
+      },
+      {
+        "word": "rentrer",
+        "meaning": "to return home"
+      }
+    ],
+    "grammar": [
+      "Use être with a familiar reflexive past form: nous nous sommes arrêtés.",
+      "Describe a past setting with c'était / il y avait."
+    ],
+    "phrases": [
+      "J'ai observé des oiseaux.",
+      "Nous avons traversé le village.",
+      "J'ai suivi le chemin près du lac.",
+      "Nous nous sommes arrêtés près d'un arbre."
+    ],
+    "recommendations": [
+      {
+        "word": "observer",
+        "meaning": "to observe",
+        "kind": "verb",
+        "example": "J'ai observé des oiseaux."
+      },
+      {
+        "word": "traverser",
+        "meaning": "to cross",
+        "kind": "verb",
+        "example": "Nous avons traversé le village."
+      },
+      {
+        "word": "suivre",
+        "meaning": "to follow",
+        "kind": "verb",
+        "example": "J'ai suivi le chemin près du lac."
+      },
+      {
+        "word": "s'arrêter",
+        "meaning": "to stop",
+        "kind": "expression",
+        "example": "Nous nous sommes arrêtés près d'un arbre."
+      },
+      {
+        "word": "respirer",
+        "meaning": "to breathe",
+        "kind": "verb",
+        "example": "J'aime respirer l'air de la campagne."
+      },
+      {
+        "word": "campagne",
+        "meaning": "countryside",
+        "kind": "noun",
+        "example": "La campagne était tranquille."
+      },
+      {
+        "word": "forêt",
+        "meaning": "forest",
+        "kind": "noun",
+        "example": "La forêt était très verte."
+      },
+      {
+        "word": "arbre",
+        "meaning": "tree",
+        "kind": "noun",
+        "example": "Nous avons vu un grand arbre."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-08-vocabulary",
+    "version": 1,
+    "level": 33,
+    "cefr": "A2",
+    "unit_title": "Describe a holiday",
+    "title": "Recall a holiday by the sea",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Tell a friend about an invented seaside holiday. Explain travel, accommodation, beach activities and one memorable moment. Ask or answer a practical clarification. Recycle weather, transport and weekend narration. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: voyager, découvrir, vacances.",
+    "opening": "Ask exactly one question in French: Qu'est-ce que tu as aimé pendant des vacances au bord de la mer ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe a holiday place and accommodation"
+      },
+      {
+        "id": "goal-2",
+        "description": "Recount two holiday activities"
+      },
+      {
+        "id": "goal-3",
+        "description": "Explain why one moment was memorable"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "baigner",
+        "meaning": "to bathe; go swimming (reflexive: se baigner)"
+      },
+      {
+        "word": "promener",
+        "meaning": "to go for a walk (reflexive: se promener)"
+      },
+      {
+        "word": "reposer",
+        "meaning": "to rest (reflexive: se reposer)"
+      },
+      {
+        "word": "profiter",
+        "meaning": "to enjoy; make the most of"
+      },
+      {
+        "word": "photographier",
+        "meaning": "to photograph"
+      },
+      {
+        "word": "mer",
+        "meaning": "sea"
+      },
+      {
+        "word": "sable",
+        "meaning": "sand"
+      },
+      {
+        "word": "vague",
+        "meaning": "wave"
+      },
+      {
+        "word": "île",
+        "meaning": "island"
+      },
+      {
+        "word": "port",
+        "meaning": "harbour"
+      },
+      {
+        "word": "bateau",
+        "meaning": "boat"
+      },
+      {
+        "word": "tente",
+        "meaning": "tent"
+      },
+      {
+        "word": "camping",
+        "meaning": "campsite; camping"
+      },
+      {
+        "word": "valise",
+        "meaning": "suitcase"
+      },
+      {
+        "word": "touriste",
+        "meaning": "tourist"
+      },
+      {
+        "word": "carte",
+        "meaning": "map; card"
+      },
+      {
+        "word": "paysage",
+        "meaning": "landscape"
+      },
+      {
+        "word": "magnifique",
+        "meaning": "magnificent; beautiful"
+      },
+      {
+        "word": "bleu",
+        "meaning": "blue"
+      },
+      {
+        "word": "ensoleillé",
+        "meaning": "sunny"
+      },
+      {
+        "word": "confortable",
+        "meaning": "comfortable"
+      },
+      {
+        "word": "humide",
+        "meaning": "damp"
+      },
+      {
+        "word": "partout",
+        "meaning": "everywhere"
+      },
+      {
+        "word": "ailleurs",
+        "meaning": "elsewhere"
+      },
+      {
+        "word": "voyager",
+        "meaning": "to travel"
+      },
+      {
+        "word": "découvrir",
+        "meaning": "to discover"
+      },
+      {
+        "word": "vacances",
+        "meaning": "holidays"
+      }
+    ],
+    "grammar": [
+      "Use familiar reflexive verbs in the passé composé.",
+      "Give a simple reason with parce que and describe a setting with il y avait."
+    ],
+    "phrases": [
+      "Je me suis baigné dans la mer.",
+      "Nous nous sommes promenés près du port.",
+      "Je me suis reposé au camping.",
+      "J'ai profité du beau temps."
+    ],
+    "recommendations": [
+      {
+        "word": "se baigner",
+        "meaning": "to bathe; go swimming",
+        "kind": "expression",
+        "example": "Je me suis baigné dans la mer."
+      },
+      {
+        "word": "se promener",
+        "meaning": "to go for a walk",
+        "kind": "expression",
+        "example": "Nous nous sommes promenés près du port."
+      },
+      {
+        "word": "se reposer",
+        "meaning": "to rest",
+        "kind": "expression",
+        "example": "Je me suis reposé au camping."
+      },
+      {
+        "word": "profiter",
+        "meaning": "to enjoy; make the most of",
+        "kind": "verb",
+        "example": "J'ai profité du beau temps."
+      },
+      {
+        "word": "photographier",
+        "meaning": "to photograph",
+        "kind": "verb",
+        "example": "J'ai photographié le paysage."
+      },
+      {
+        "word": "mer",
+        "meaning": "sea",
+        "kind": "noun",
+        "example": "La mer était calme."
+      },
+      {
+        "word": "sable",
+        "meaning": "sand",
+        "kind": "noun",
+        "example": "Il y avait du sable dans ma valise."
+      },
+      {
+        "word": "vague",
+        "meaning": "wave",
+        "kind": "noun",
+        "example": "Les vagues étaient petites."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-09-vocabulary",
+    "version": 1,
+    "level": 34,
+    "cefr": "A2",
+    "unit_title": "Describe a past routine",
+    "title": "Compare school life then and now",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Discuss a fictional former school routine and compare it with life today. Describe subjects, materials, classmates and what you liked or found difficult. Recycle past routines and preference words. Do not request a real school name or childhood details. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: habiter, jouer, enfance.",
+    "opening": "Ask exactly one question in French: Comment était une journée d'école pour toi autrefois ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe two parts of a former school routine"
+      },
+      {
+        "id": "goal-2",
+        "description": "Explain a subject preference or difficulty"
+      },
+      {
+        "id": "goal-3",
+        "description": "Compare one past habit with today"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "étudier",
+        "meaning": "to study"
+      },
+      {
+        "word": "lire",
+        "meaning": "to read"
+      },
+      {
+        "word": "écrire",
+        "meaning": "to write"
+      },
+      {
+        "word": "comprendre",
+        "meaning": "to understand"
+      },
+      {
+        "word": "réviser",
+        "meaning": "to revise; review lessons"
+      },
+      {
+        "word": "classe",
+        "meaning": "class; classroom"
+      },
+      {
+        "word": "élève",
+        "meaning": "pupil"
+      },
+      {
+        "word": "professeur",
+        "meaning": "teacher"
+      },
+      {
+        "word": "cahier",
+        "meaning": "exercise book"
+      },
+      {
+        "word": "livre",
+        "meaning": "book"
+      },
+      {
+        "word": "stylo",
+        "meaning": "pen"
+      },
+      {
+        "word": "crayon",
+        "meaning": "pencil"
+      },
+      {
+        "word": "tableau",
+        "meaning": "board"
+      },
+      {
+        "word": "devoir",
+        "meaning": "homework assignment"
+      },
+      {
+        "word": "examen",
+        "meaning": "exam"
+      },
+      {
+        "word": "matière",
+        "meaning": "school subject"
+      },
+      {
+        "word": "récréation",
+        "meaning": "school break"
+      },
+      {
+        "word": "attentif",
+        "meaning": "attentive"
+      },
+      {
+        "word": "sérieux",
+        "meaning": "serious"
+      },
+      {
+        "word": "intéressant",
+        "meaning": "interesting"
+      },
+      {
+        "word": "ennuyeux",
+        "meaning": "boring"
+      },
+      {
+        "word": "patient",
+        "meaning": "patient"
+      },
+      {
+        "word": "autrefois",
+        "meaning": "in the past"
+      },
+      {
+        "word": "maintenant",
+        "meaning": "now"
+      },
+      {
+        "word": "habiter",
+        "meaning": "to live somewhere"
+      },
+      {
+        "word": "jouer",
+        "meaning": "to play"
+      },
+      {
+        "word": "enfance",
+        "meaning": "childhood"
+      }
+    ],
+    "grammar": [
+      "Use the imparfait for a repeated former routine.",
+      "Contrast autrefois / maintenant with simple present forms."
+    ],
+    "phrases": [
+      "J'étudiais le français le matin.",
+      "Je lisais un livre après les cours.",
+      "J'écrivais dans mon cahier.",
+      "Je comprenais mieux avec des exemples."
+    ],
+    "recommendations": [
+      {
+        "word": "étudier",
+        "meaning": "to study",
+        "kind": "verb",
+        "example": "J'étudiais le français le matin."
+      },
+      {
+        "word": "lire",
+        "meaning": "to read",
+        "kind": "verb",
+        "example": "Je lisais un livre après les cours."
+      },
+      {
+        "word": "écrire",
+        "meaning": "to write",
+        "kind": "verb",
+        "example": "J'écrivais dans mon cahier."
+      },
+      {
+        "word": "comprendre",
+        "meaning": "to understand",
+        "kind": "verb",
+        "example": "Je comprenais mieux avec des exemples."
+      },
+      {
+        "word": "réviser",
+        "meaning": "to revise; review lessons",
+        "kind": "verb",
+        "example": "Je révisais avec une amie."
+      },
+      {
+        "word": "classe",
+        "meaning": "class; classroom",
+        "kind": "noun",
+        "example": "La classe était petite."
+      },
+      {
+        "word": "élève",
+        "meaning": "pupil",
+        "kind": "noun",
+        "example": "Les élèves travaillaient ensemble."
+      },
+      {
+        "word": "professeur",
+        "meaning": "teacher",
+        "kind": "noun",
+        "example": "Mon professeur était patient."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-10-vocabulary",
+    "version": 1,
+    "level": 35,
+    "cefr": "A2",
+    "unit_title": "Tell a short personal story",
+    "title": "Tell the story of a lost object",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Tell a simple fictional story about losing and recovering an everyday object. Describe what you were doing, when you noticed the problem, who helped and how it ended. Recycle sequence words and passé composé / imparfait contrasts. Use invented details, not real identifying information. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: rencontrer, raconter, moment.",
+    "opening": "Ask exactly one question in French: Qu'est-ce qui s'est passé quand tu as perdu un objet ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe the lost object and setting"
+      },
+      {
+        "id": "goal-2",
+        "description": "Narrate the loss and recovery in order"
+      },
+      {
+        "id": "goal-3",
+        "description": "Explain how a person helped"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "perdre",
+        "meaning": "to lose"
+      },
+      {
+        "word": "trouver",
+        "meaning": "to find"
+      },
+      {
+        "word": "oublier",
+        "meaning": "to forget"
+      },
+      {
+        "word": "reconnaître",
+        "meaning": "to recognise"
+      },
+      {
+        "word": "rendre",
+        "meaning": "to give back"
+      },
+      {
+        "word": "objet",
+        "meaning": "object"
+      },
+      {
+        "word": "portefeuille",
+        "meaning": "wallet"
+      },
+      {
+        "word": "lunettes",
+        "meaning": "glasses"
+      },
+      {
+        "word": "parapluie",
+        "meaning": "umbrella"
+      },
+      {
+        "word": "poche",
+        "meaning": "pocket"
+      },
+      {
+        "word": "banc",
+        "meaning": "bench"
+      },
+      {
+        "word": "passant",
+        "meaning": "passer-by"
+      },
+      {
+        "word": "message",
+        "meaning": "message"
+      },
+      {
+        "word": "appel",
+        "meaning": "call"
+      },
+      {
+        "word": "police",
+        "meaning": "police"
+      },
+      {
+        "word": "accueil",
+        "meaning": "reception; welcome"
+      },
+      {
+        "word": "chance",
+        "meaning": "luck"
+      },
+      {
+        "word": "inquiet",
+        "meaning": "worried"
+      },
+      {
+        "word": "rassuré",
+        "meaning": "reassured"
+      },
+      {
+        "word": "surpris",
+        "meaning": "surprised"
+      },
+      {
+        "word": "honnête",
+        "meaning": "honest"
+      },
+      {
+        "word": "important",
+        "meaning": "important"
+      },
+      {
+        "word": "soudain",
+        "meaning": "suddenly"
+      },
+      {
+        "word": "heureusement",
+        "meaning": "fortunately"
+      },
+      {
+        "word": "rencontrer",
+        "meaning": "to meet"
+      },
+      {
+        "word": "raconter",
+        "meaning": "to tell a story"
+      },
+      {
+        "word": "moment",
+        "meaning": "moment"
+      }
+    ],
+    "grammar": [
+      "Use imparfait for the setting and passé composé for main events.",
+      "Use simple object pronouns in familiar chunks: elle me l'a rendu."
+    ],
+    "phrases": [
+      "J'ai perdu mon parapluie.",
+      "Une passante a trouvé mon portefeuille.",
+      "J'ai oublié mes lunettes sur le banc.",
+      "J'ai reconnu mon sac."
+    ],
+    "recommendations": [
+      {
+        "word": "perdre",
+        "meaning": "to lose",
+        "kind": "verb",
+        "example": "J'ai perdu mon parapluie."
+      },
+      {
+        "word": "trouver",
+        "meaning": "to find",
+        "kind": "verb",
+        "example": "Une passante a trouvé mon portefeuille."
+      },
+      {
+        "word": "oublier",
+        "meaning": "to forget",
+        "kind": "verb",
+        "example": "J'ai oublié mes lunettes sur le banc."
+      },
+      {
+        "word": "reconnaître",
+        "meaning": "to recognise",
+        "kind": "verb",
+        "example": "J'ai reconnu mon sac."
+      },
+      {
+        "word": "rendre",
+        "meaning": "to give back",
+        "kind": "verb",
+        "example": "Elle m'a rendu mon portefeuille."
+      },
+      {
+        "word": "objet",
+        "meaning": "object",
+        "kind": "noun",
+        "example": "L'objet était dans ma poche."
+      },
+      {
+        "word": "portefeuille",
+        "meaning": "wallet",
+        "kind": "noun",
+        "example": "Mon portefeuille était noir."
+      },
+      {
+        "word": "lunettes",
+        "meaning": "glasses",
+        "kind": "noun",
+        "example": "J'ai retrouvé mes lunettes à l'accueil."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-11-vocabulary",
+    "version": 1,
+    "level": 36,
+    "cefr": "A2",
+    "unit_title": "Plan a short trip",
+    "title": "Ask for information at a visitor centre",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Plan an invented short visit from a tourist information desk. Ask about attractions, a walking route, opening hours and a useful ticket. Compare options and explain your choice. Recycle directions and transport words; never claim to provide live travel information. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: prévoir, partir, trajet.",
+    "opening": "Ask exactly one question in French: Qu'aimerais-tu visiter pendant une journée dans une nouvelle ville ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Ask about two places to visit"
+      },
+      {
+        "id": "goal-2",
+        "description": "Explain a route or transport choice"
+      },
+      {
+        "id": "goal-3",
+        "description": "Choose an attraction and give a reason"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "explorer",
+        "meaning": "to explore"
+      },
+      {
+        "word": "conseiller",
+        "meaning": "to advise"
+      },
+      {
+        "word": "indiquer",
+        "meaning": "to indicate; show"
+      },
+      {
+        "word": "monter",
+        "meaning": "to go up; climb"
+      },
+      {
+        "word": "descendre",
+        "meaning": "to go down; get off"
+      },
+      {
+        "word": "monument",
+        "meaning": "monument"
+      },
+      {
+        "word": "église",
+        "meaning": "church"
+      },
+      {
+        "word": "château",
+        "meaning": "castle"
+      },
+      {
+        "word": "place",
+        "meaning": "square; place"
+      },
+      {
+        "word": "fontaine",
+        "meaning": "fountain"
+      },
+      {
+        "word": "avenue",
+        "meaning": "avenue"
+      },
+      {
+        "word": "pont",
+        "meaning": "bridge"
+      },
+      {
+        "word": "office",
+        "meaning": "office"
+      },
+      {
+        "word": "brochure",
+        "meaning": "brochure"
+      },
+      {
+        "word": "plan",
+        "meaning": "map; plan"
+      },
+      {
+        "word": "visite",
+        "meaning": "visit; tour"
+      },
+      {
+        "word": "guide",
+        "meaning": "guide"
+      },
+      {
+        "word": "ancien",
+        "meaning": "old; historic"
+      },
+      {
+        "word": "moderne",
+        "meaning": "modern"
+      },
+      {
+        "word": "central",
+        "meaning": "central"
+      },
+      {
+        "word": "accessible",
+        "meaning": "accessible"
+      },
+      {
+        "word": "local",
+        "meaning": "local"
+      },
+      {
+        "word": "ici",
+        "meaning": "here"
+      },
+      {
+        "word": "là-bas",
+        "meaning": "over there"
+      },
+      {
+        "word": "prévoir",
+        "meaning": "to plan"
+      },
+      {
+        "word": "partir",
+        "meaning": "to leave"
+      },
+      {
+        "word": "trajet",
+        "meaning": "journey"
+      }
+    ],
+    "grammar": [
+      "Ask polite information questions with pouvez-vous / où est-ce que.",
+      "Use simple directions and position expressions."
+    ],
+    "phrases": [
+      "Je voudrais explorer le centre.",
+      "Quel monument me conseillez-vous ?",
+      "Pouvez-vous indiquer le château sur le plan ?",
+      "On peut monter à pied."
+    ],
+    "recommendations": [
+      {
+        "word": "explorer",
+        "meaning": "to explore",
+        "kind": "verb",
+        "example": "Je voudrais explorer le centre."
+      },
+      {
+        "word": "conseiller",
+        "meaning": "to advise",
+        "kind": "verb",
+        "example": "Quel monument me conseillez-vous ?"
+      },
+      {
+        "word": "indiquer",
+        "meaning": "to indicate; show",
+        "kind": "verb",
+        "example": "Pouvez-vous indiquer le château sur le plan ?"
+      },
+      {
+        "word": "monter",
+        "meaning": "to go up; climb",
+        "kind": "verb",
+        "example": "On peut monter à pied."
+      },
+      {
+        "word": "descendre",
+        "meaning": "to go down; get off",
+        "kind": "verb",
+        "example": "Il faut descendre près de la fontaine."
+      },
+      {
+        "word": "monument",
+        "meaning": "monument",
+        "kind": "noun",
+        "example": "Le monument est au centre."
+      },
+      {
+        "word": "église",
+        "meaning": "church",
+        "kind": "noun",
+        "example": "L'église est près du pont."
+      },
+      {
+        "word": "château",
+        "meaning": "castle",
+        "kind": "noun",
+        "example": "Je voudrais visiter le château."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-12-vocabulary",
+    "version": 1,
+    "level": 37,
+    "cefr": "A2",
+    "unit_title": "Book somewhere to stay",
+    "title": "Arrange meals and services at a hotel",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Role-play a guest discussing hotel services and a simple meal. Ask about breakfast, room facilities and a practical request, then handle one unavailable service. All facilities and prices are invented. Recycle polite ordering, quantities and alternative choices. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: réserver, confirmer, chambre.",
+    "opening": "Ask exactly one question in French: De quels services as-tu besoin pendant un séjour à l'hôtel ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Ask about two hotel services"
+      },
+      {
+        "id": "goal-2",
+        "description": "Politely order a breakfast item or request a facility"
+      },
+      {
+        "id": "goal-3",
+        "description": "Choose an alternative when a service is unavailable"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "commander",
+        "meaning": "to order"
+      },
+      {
+        "word": "payer",
+        "meaning": "to pay"
+      },
+      {
+        "word": "utiliser",
+        "meaning": "to use"
+      },
+      {
+        "word": "dormir",
+        "meaning": "to sleep"
+      },
+      {
+        "word": "souhaiter",
+        "meaning": "to wish; would like"
+      },
+      {
+        "word": "réception",
+        "meaning": "reception desk"
+      },
+      {
+        "word": "ascenseur",
+        "meaning": "lift; elevator"
+      },
+      {
+        "word": "étage",
+        "meaning": "floor; storey"
+      },
+      {
+        "word": "restaurant",
+        "meaning": "restaurant"
+      },
+      {
+        "word": "buffet",
+        "meaning": "buffet"
+      },
+      {
+        "word": "café",
+        "meaning": "coffee; café"
+      },
+      {
+        "word": "thé",
+        "meaning": "tea"
+      },
+      {
+        "word": "jus",
+        "meaning": "juice"
+      },
+      {
+        "word": "lait",
+        "meaning": "milk"
+      },
+      {
+        "word": "confiture",
+        "meaning": "jam"
+      },
+      {
+        "word": "yaourt",
+        "meaning": "yogurt"
+      },
+      {
+        "word": "fromage",
+        "meaning": "cheese"
+      },
+      {
+        "word": "inclus",
+        "meaning": "included"
+      },
+      {
+        "word": "payant",
+        "meaning": "requiring payment"
+      },
+      {
+        "word": "double",
+        "meaning": "double"
+      },
+      {
+        "word": "individuel",
+        "meaning": "individual"
+      },
+      {
+        "word": "complet",
+        "meaning": "full; complete"
+      },
+      {
+        "word": "directement",
+        "meaning": "directly"
+      },
+      {
+        "word": "séparément",
+        "meaning": "separately"
+      },
+      {
+        "word": "réserver",
+        "meaning": "to book"
+      },
+      {
+        "word": "confirmer",
+        "meaning": "to confirm"
+      },
+      {
+        "word": "chambre",
+        "meaning": "room"
+      }
+    ],
+    "grammar": [
+      "Use est-ce que je peux / je voudrais for guest requests.",
+      "Refer to an item with en in a familiar chunk: j'en voudrais un."
+    ],
+    "phrases": [
+      "Je voudrais commander un thé.",
+      "Est-ce que je peux payer séparément ?",
+      "Peut-on utiliser l'ascenseur ?",
+      "Je dors dans une chambre individuelle."
+    ],
+    "recommendations": [
+      {
+        "word": "commander",
+        "meaning": "to order",
+        "kind": "verb",
+        "example": "Je voudrais commander un thé."
+      },
+      {
+        "word": "payer",
+        "meaning": "to pay",
+        "kind": "verb",
+        "example": "Est-ce que je peux payer séparément ?"
+      },
+      {
+        "word": "utiliser",
+        "meaning": "to use",
+        "kind": "verb",
+        "example": "Peut-on utiliser l'ascenseur ?"
+      },
+      {
+        "word": "dormir",
+        "meaning": "to sleep",
+        "kind": "verb",
+        "example": "Je dors dans une chambre individuelle."
+      },
+      {
+        "word": "souhaiter",
+        "meaning": "to wish; would like",
+        "kind": "verb",
+        "example": "Je souhaite un petit-déjeuner simple."
+      },
+      {
+        "word": "réception",
+        "meaning": "reception desk",
+        "kind": "noun",
+        "example": "La réception est au rez-de-chaussée."
+      },
+      {
+        "word": "ascenseur",
+        "meaning": "lift; elevator",
+        "kind": "noun",
+        "example": "L'ascenseur est à gauche."
+      },
+      {
+        "word": "étage",
+        "meaning": "floor; storey",
+        "kind": "noun",
+        "example": "Ma chambre est au deuxième étage."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-13-vocabulary",
+    "version": 1,
+    "level": 38,
+    "cefr": "A2",
+    "unit_title": "Handle a transport problem",
+    "title": "Solve a city transport mix-up",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Role-play a traveller who has taken the wrong city bus. Ask a driver or passenger where to get off, find an alternative route and explain a ticket question. Timetables, fares and routes are invented. Recycle asking directions, sequence words and clarifications. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: rater, attendre, train.",
+    "opening": "Ask exactly one question in French: Que fais-tu si tu prends le mauvais bus dans une ville ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Explain the transport mistake"
+      },
+      {
+        "id": "goal-2",
+        "description": "Ask where to change or get off"
+      },
+      {
+        "id": "goal-3",
+        "description": "Clarify a ticket or route detail"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "conduire",
+        "meaning": "to drive"
+      },
+      {
+        "word": "rouler",
+        "meaning": "to travel on wheels"
+      },
+      {
+        "word": "changer",
+        "meaning": "to change"
+      },
+      {
+        "word": "valider",
+        "meaning": "to validate a ticket"
+      },
+      {
+        "word": "manquer",
+        "meaning": "to miss"
+      },
+      {
+        "word": "bus",
+        "meaning": "bus"
+      },
+      {
+        "word": "métro",
+        "meaning": "metro"
+      },
+      {
+        "word": "tramway",
+        "meaning": "tram"
+      },
+      {
+        "word": "arrêt",
+        "meaning": "stop"
+      },
+      {
+        "word": "station",
+        "meaning": "station"
+      },
+      {
+        "word": "ligne",
+        "meaning": "line; route"
+      },
+      {
+        "word": "quai",
+        "meaning": "platform"
+      },
+      {
+        "word": "guichet",
+        "meaning": "ticket counter"
+      },
+      {
+        "word": "ticket",
+        "meaning": "ticket"
+      },
+      {
+        "word": "abonnement",
+        "meaning": "travel pass; subscription"
+      },
+      {
+        "word": "conducteur",
+        "meaning": "driver"
+      },
+      {
+        "word": "passager",
+        "meaning": "passenger"
+      },
+      {
+        "word": "direct",
+        "meaning": "direct"
+      },
+      {
+        "word": "dernier",
+        "meaning": "last"
+      },
+      {
+        "word": "premier",
+        "meaning": "first"
+      },
+      {
+        "word": "bondé",
+        "meaning": "crowded"
+      },
+      {
+        "word": "ponctuel",
+        "meaning": "on time"
+      },
+      {
+        "word": "normalement",
+        "meaning": "normally"
+      },
+      {
+        "word": "environ",
+        "meaning": "approximately"
+      },
+      {
+        "word": "rater",
+        "meaning": "to miss"
+      },
+      {
+        "word": "attendre",
+        "meaning": "to wait"
+      },
+      {
+        "word": "train",
+        "meaning": "train"
+      }
+    ],
+    "grammar": [
+      "Use devoir + infinitive for a necessary change.",
+      "Use ordinal and destination chunks: le premier arrêt / jusqu'à la gare."
+    ],
+    "phrases": [
+      "Le conducteur conduit le bus.",
+      "Le tramway roule jusqu'au centre.",
+      "Je dois changer à la prochaine station.",
+      "Où faut-il valider le ticket ?"
+    ],
+    "recommendations": [
+      {
+        "word": "conduire",
+        "meaning": "to drive",
+        "kind": "verb",
+        "example": "Le conducteur conduit le bus."
+      },
+      {
+        "word": "rouler",
+        "meaning": "to travel on wheels",
+        "kind": "verb",
+        "example": "Le tramway roule jusqu'au centre."
+      },
+      {
+        "word": "changer",
+        "meaning": "to change",
+        "kind": "verb",
+        "example": "Je dois changer à la prochaine station."
+      },
+      {
+        "word": "valider",
+        "meaning": "to validate a ticket",
+        "kind": "verb",
+        "example": "Où faut-il valider le ticket ?"
+      },
+      {
+        "word": "manquer",
+        "meaning": "to miss",
+        "kind": "verb",
+        "example": "J'ai manqué le dernier métro."
+      },
+      {
+        "word": "bus",
+        "meaning": "bus",
+        "kind": "noun",
+        "example": "Ce bus va au centre."
+      },
+      {
+        "word": "métro",
+        "meaning": "metro",
+        "kind": "noun",
+        "example": "Je préfère prendre le métro."
+      },
+      {
+        "word": "tramway",
+        "meaning": "tram",
+        "kind": "noun",
+        "example": "Le tramway arrive dans dix minutes."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-14-vocabulary",
+    "version": 1,
+    "level": 39,
+    "cefr": "A2",
+    "unit_title": "Talk about the weather",
+    "title": "Choose clothes for changing weather",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Prepare a fictional day out when the weather changes. Discuss what to wear, what to carry and an indoor alternative. Recycle weather forecasts, clothing and simple comparisons; no emergency weather guidance. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: pleuvoir, neiger, soleil.",
+    "opening": "Ask exactly one question in French: Qu'est-ce que tu vas porter si le temps change pendant la journée ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe expected weather"
+      },
+      {
+        "id": "goal-2",
+        "description": "Choose two suitable clothes or objects"
+      },
+      {
+        "id": "goal-3",
+        "description": "Explain an alternative plan if the weather changes"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "porter",
+        "meaning": "to wear; carry"
+      },
+      {
+        "word": "mettre",
+        "meaning": "to put on; put"
+      },
+      {
+        "word": "enlever",
+        "meaning": "to take off; remove"
+      },
+      {
+        "word": "protéger",
+        "meaning": "to protect"
+      },
+      {
+        "word": "geler",
+        "meaning": "to freeze"
+      },
+      {
+        "word": "manteau",
+        "meaning": "coat"
+      },
+      {
+        "word": "veste",
+        "meaning": "jacket"
+      },
+      {
+        "word": "pull",
+        "meaning": "jumper; sweater"
+      },
+      {
+        "word": "écharpe",
+        "meaning": "scarf"
+      },
+      {
+        "word": "gant",
+        "meaning": "glove"
+      },
+      {
+        "word": "bonnet",
+        "meaning": "winter hat"
+      },
+      {
+        "word": "botte",
+        "meaning": "boot"
+      },
+      {
+        "word": "chapeau",
+        "meaning": "hat"
+      },
+      {
+        "word": "température",
+        "meaning": "temperature"
+      },
+      {
+        "word": "nuage",
+        "meaning": "cloud"
+      },
+      {
+        "word": "brouillard",
+        "meaning": "fog"
+      },
+      {
+        "word": "orage",
+        "meaning": "thunderstorm"
+      },
+      {
+        "word": "sec",
+        "meaning": "dry"
+      },
+      {
+        "word": "mouillé",
+        "meaning": "wet"
+      },
+      {
+        "word": "nuageux",
+        "meaning": "cloudy"
+      },
+      {
+        "word": "doux",
+        "meaning": "mild; soft"
+      },
+      {
+        "word": "épais",
+        "meaning": "thick"
+      },
+      {
+        "word": "probablement",
+        "meaning": "probably"
+      },
+      {
+        "word": "parfois",
+        "meaning": "sometimes"
+      },
+      {
+        "word": "pleuvoir",
+        "meaning": "to rain"
+      },
+      {
+        "word": "neiger",
+        "meaning": "to snow"
+      },
+      {
+        "word": "soleil",
+        "meaning": "sun"
+      }
+    ],
+    "grammar": [
+      "Use si + present with a simple future plan: s'il pleut, je vais rester dedans.",
+      "Use il fait / il y a for ordinary weather descriptions."
+    ],
+    "phrases": [
+      "Je vais porter un manteau.",
+      "Je mets un bonnet quand il fait froid.",
+      "J'enlève ma veste à l'intérieur.",
+      "Le chapeau protège du soleil."
+    ],
+    "recommendations": [
+      {
+        "word": "porter",
+        "meaning": "to wear; carry",
+        "kind": "verb",
+        "example": "Je vais porter un manteau."
+      },
+      {
+        "word": "mettre",
+        "meaning": "to put on; put",
+        "kind": "verb",
+        "example": "Je mets un bonnet quand il fait froid."
+      },
+      {
+        "word": "enlever",
+        "meaning": "to take off; remove",
+        "kind": "verb",
+        "example": "J'enlève ma veste à l'intérieur."
+      },
+      {
+        "word": "protéger",
+        "meaning": "to protect",
+        "kind": "verb",
+        "example": "Le chapeau protège du soleil."
+      },
+      {
+        "word": "geler",
+        "meaning": "to freeze",
+        "kind": "verb",
+        "example": "Il gèle ce matin."
+      },
+      {
+        "word": "manteau",
+        "meaning": "coat",
+        "kind": "noun",
+        "example": "Mon manteau est épais."
+      },
+      {
+        "word": "veste",
+        "meaning": "jacket",
+        "kind": "noun",
+        "example": "Je prends une veste à la place."
+      },
+      {
+        "word": "pull",
+        "meaning": "jumper; sweater",
+        "kind": "noun",
+        "example": "Ce pull est assez chaud."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-15-vocabulary",
+    "version": 1,
+    "level": 40,
+    "cefr": "A2",
+    "unit_title": "Adapt a travel plan",
+    "title": "Change a cinema plan without losing the evening",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Plan an evening at a cinema or performance venue. The first showing is sold out or cancelled. Discuss another time, compare programmes, book seats and tell a friend about the new plan. All programmes and availability are fictional. Recycle invitations and transport. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: changer, annuler, solution.",
+    "opening": "Ask exactly one question in French: Que proposes-tu si la séance de cinéma que tu voulais est complète ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Explain why the original evening plan cannot work"
+      },
+      {
+        "id": "goal-2",
+        "description": "Compare two possible alternatives"
+      },
+      {
+        "id": "goal-3",
+        "description": "Confirm a new time and practical arrangement"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "réserver",
+        "meaning": "to book"
+      },
+      {
+        "word": "annuler",
+        "meaning": "to cancel"
+      },
+      {
+        "word": "reporter",
+        "meaning": "to postpone"
+      },
+      {
+        "word": "patienter",
+        "meaning": "to wait patiently"
+      },
+      {
+        "word": "vérifier",
+        "meaning": "to check"
+      },
+      {
+        "word": "cinéma",
+        "meaning": "cinema"
+      },
+      {
+        "word": "théâtre",
+        "meaning": "theatre"
+      },
+      {
+        "word": "concert",
+        "meaning": "concert"
+      },
+      {
+        "word": "spectacle",
+        "meaning": "show"
+      },
+      {
+        "word": "séance",
+        "meaning": "showing; session"
+      },
+      {
+        "word": "programme",
+        "meaning": "programme"
+      },
+      {
+        "word": "affiche",
+        "meaning": "poster"
+      },
+      {
+        "word": "scène",
+        "meaning": "stage"
+      },
+      {
+        "word": "acteur",
+        "meaning": "actor"
+      },
+      {
+        "word": "chanteur",
+        "meaning": "singer"
+      },
+      {
+        "word": "public",
+        "meaning": "audience"
+      },
+      {
+        "word": "siège",
+        "meaning": "seat"
+      },
+      {
+        "word": "drôle",
+        "meaning": "funny"
+      },
+      {
+        "word": "romantique",
+        "meaning": "romantic"
+      },
+      {
+        "word": "récent",
+        "meaning": "recent"
+      },
+      {
+        "word": "bruyant",
+        "meaning": "noisy"
+      },
+      {
+        "word": "intérieur",
+        "meaning": "indoor; inside"
+      },
+      {
+        "word": "peut-être",
+        "meaning": "perhaps"
+      },
+      {
+        "word": "déjà",
+        "meaning": "already"
+      },
+      {
+        "word": "changer",
+        "meaning": "to change"
+      },
+      {
+        "word": "solution",
+        "meaning": "solution"
+      }
+    ],
+    "grammar": [
+      "Use on peut / on pourrait as familiar proposal chunks.",
+      "Explain a change with parce que / alors / à la place."
+    ],
+    "phrases": [
+      "Je voudrais réserver deux sièges.",
+      "On a annulé la première séance.",
+      "Nous pouvons reporter la sortie.",
+      "Je vais patienter devant le cinéma."
+    ],
+    "recommendations": [
+      {
+        "word": "réserver",
+        "meaning": "to book",
+        "kind": "verb",
+        "example": "Je voudrais réserver deux sièges."
+      },
+      {
+        "word": "annuler",
+        "meaning": "to cancel",
+        "kind": "verb",
+        "example": "On a annulé la première séance."
+      },
+      {
+        "word": "reporter",
+        "meaning": "to postpone",
+        "kind": "verb",
+        "example": "Nous pouvons reporter la sortie."
+      },
+      {
+        "word": "patienter",
+        "meaning": "to wait patiently",
+        "kind": "verb",
+        "example": "Je vais patienter devant le cinéma."
+      },
+      {
+        "word": "vérifier",
+        "meaning": "to check",
+        "kind": "verb",
+        "example": "Peux-tu vérifier le programme ?"
+      },
+      {
+        "word": "cinéma",
+        "meaning": "cinema",
+        "kind": "noun",
+        "example": "Le cinéma est près du métro."
+      },
+      {
+        "word": "théâtre",
+        "meaning": "theatre",
+        "kind": "noun",
+        "example": "Je préfère aller au théâtre."
+      },
+      {
+        "word": "concert",
+        "meaning": "concert",
+        "kind": "noun",
+        "example": "Il y a un concert ce soir."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-16-vocabulary",
+    "version": 1,
+    "level": 41,
+    "cefr": "A2",
+    "unit_title": "Describe the home you need",
+    "title": "Furnish a small apartment",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Arrange an invented small apartment with a housemate. Describe furniture, where to put it, what will fit and how to move it. Compare two arrangements and explain a preference. Recycle rooms, dimensions and location expressions. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: chercher, louer, appartement.",
+    "opening": "Ask exactly one question in French: Comment voudrais-tu meubler un petit appartement ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Name three pieces of furniture and their positions"
+      },
+      {
+        "id": "goal-2",
+        "description": "Compare two room arrangements"
+      },
+      {
+        "id": "goal-3",
+        "description": "Explain how to fit or move an object"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "installer",
+        "meaning": "to install; set up"
+      },
+      {
+        "word": "déplacer",
+        "meaning": "to move an object"
+      },
+      {
+        "word": "mesurer",
+        "meaning": "to measure"
+      },
+      {
+        "word": "ranger",
+        "meaning": "to put away; tidy"
+      },
+      {
+        "word": "accrocher",
+        "meaning": "to hang up"
+      },
+      {
+        "word": "meuble",
+        "meaning": "piece of furniture"
+      },
+      {
+        "word": "canapé",
+        "meaning": "sofa"
+      },
+      {
+        "word": "fauteuil",
+        "meaning": "armchair"
+      },
+      {
+        "word": "chaise",
+        "meaning": "chair"
+      },
+      {
+        "word": "table",
+        "meaning": "table"
+      },
+      {
+        "word": "bureau",
+        "meaning": "desk; office"
+      },
+      {
+        "word": "lit",
+        "meaning": "bed"
+      },
+      {
+        "word": "armoire",
+        "meaning": "wardrobe"
+      },
+      {
+        "word": "étagère",
+        "meaning": "shelf"
+      },
+      {
+        "word": "lampe",
+        "meaning": "lamp"
+      },
+      {
+        "word": "rideau",
+        "meaning": "curtain"
+      },
+      {
+        "word": "tapis",
+        "meaning": "rug"
+      },
+      {
+        "word": "petit",
+        "meaning": "small"
+      },
+      {
+        "word": "grand",
+        "meaning": "big"
+      },
+      {
+        "word": "étroit",
+        "meaning": "narrow"
+      },
+      {
+        "word": "large",
+        "meaning": "wide"
+      },
+      {
+        "word": "rond",
+        "meaning": "round"
+      },
+      {
+        "word": "dessus",
+        "meaning": "on top"
+      },
+      {
+        "word": "dessous",
+        "meaning": "underneath"
+      },
+      {
+        "word": "chercher",
+        "meaning": "to look for"
+      },
+      {
+        "word": "louer",
+        "meaning": "to rent"
+      },
+      {
+        "word": "appartement",
+        "meaning": "flat"
+      }
+    ],
+    "grammar": [
+      "Locate objects with à côté de / entre / sous / devant.",
+      "Compare sizes with trop / assez and common adjective agreement."
+    ],
+    "phrases": [
+      "Nous allons installer le canapé près de la fenêtre.",
+      "Je voudrais déplacer la table.",
+      "Il faut mesurer la chambre.",
+      "Je range les livres sur l'étagère."
+    ],
+    "recommendations": [
+      {
+        "word": "installer",
+        "meaning": "to install; set up",
+        "kind": "verb",
+        "example": "Nous allons installer le canapé près de la fenêtre."
+      },
+      {
+        "word": "déplacer",
+        "meaning": "to move an object",
+        "kind": "verb",
+        "example": "Je voudrais déplacer la table."
+      },
+      {
+        "word": "mesurer",
+        "meaning": "to measure",
+        "kind": "verb",
+        "example": "Il faut mesurer la chambre."
+      },
+      {
+        "word": "ranger",
+        "meaning": "to put away; tidy",
+        "kind": "verb",
+        "example": "Je range les livres sur l'étagère."
+      },
+      {
+        "word": "accrocher",
+        "meaning": "to hang up",
+        "kind": "verb",
+        "example": "On peut accrocher un rideau."
+      },
+      {
+        "word": "meuble",
+        "meaning": "piece of furniture",
+        "kind": "noun",
+        "example": "Ce meuble est trop large."
+      },
+      {
+        "word": "canapé",
+        "meaning": "sofa",
+        "kind": "noun",
+        "example": "Le canapé est confortable."
+      },
+      {
+        "word": "fauteuil",
+        "meaning": "armchair",
+        "kind": "noun",
+        "example": "Je mets le fauteuil près du lit."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-17-vocabulary",
+    "version": 1,
+    "level": 42,
+    "cefr": "A2",
+    "unit_title": "Explain a work or study routine",
+    "title": "Balance study, work and household tasks",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Discuss a fictional weekday routine with a housemate. Explain morning habits, work or study hours, chores and a small routine change. Agree on how to share a task. Recycle school words, time expressions and reflexive verbs. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: commencer, finir, lever.",
+    "opening": "Ask exactly one question in French: Comment organises-tu les tâches de la maison pendant une journée chargée ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe three routine actions in order"
+      },
+      {
+        "id": "goal-2",
+        "description": "Explain a work or study time constraint"
+      },
+      {
+        "id": "goal-3",
+        "description": "Agree on a shared household task"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "réveiller",
+        "meaning": "to wake up (reflexive: se réveiller)"
+      },
+      {
+        "word": "lever",
+        "meaning": "to get up (reflexive: se lever)"
+      },
+      {
+        "word": "laver",
+        "meaning": "to wash oneself (reflexive: se laver)"
+      },
+      {
+        "word": "habiller",
+        "meaning": "to get dressed (reflexive: s'habiller)"
+      },
+      {
+        "word": "travailler",
+        "meaning": "to work"
+      },
+      {
+        "word": "réveil",
+        "meaning": "alarm clock; waking"
+      },
+      {
+        "word": "douche",
+        "meaning": "shower"
+      },
+      {
+        "word": "savon",
+        "meaning": "soap"
+      },
+      {
+        "word": "brosse",
+        "meaning": "brush"
+      },
+      {
+        "word": "dent",
+        "meaning": "tooth"
+      },
+      {
+        "word": "linge",
+        "meaning": "laundry; linen"
+      },
+      {
+        "word": "lessive",
+        "meaning": "laundry washing"
+      },
+      {
+        "word": "aspirateur",
+        "meaning": "vacuum cleaner"
+      },
+      {
+        "word": "vaisselle",
+        "meaning": "dishes"
+      },
+      {
+        "word": "ménage",
+        "meaning": "housework"
+      },
+      {
+        "word": "tâche",
+        "meaning": "task"
+      },
+      {
+        "word": "occupé",
+        "meaning": "busy"
+      },
+      {
+        "word": "fatigué",
+        "meaning": "tired"
+      },
+      {
+        "word": "matinal",
+        "meaning": "early-rising; morning"
+      },
+      {
+        "word": "régulier",
+        "meaning": "regular"
+      },
+      {
+        "word": "quotidien",
+        "meaning": "daily"
+      },
+      {
+        "word": "habituellement",
+        "meaning": "usually"
+      },
+      {
+        "word": "rarement",
+        "meaning": "rarely"
+      },
+      {
+        "word": "commencer",
+        "meaning": "to start"
+      },
+      {
+        "word": "finir",
+        "meaning": "to finish"
+      }
+    ],
+    "grammar": [
+      "Use present reflexive verbs to describe a routine.",
+      "Use avant de / après + noun and simple frequency adverbs."
+    ],
+    "phrases": [
+      "Je me réveille à sept heures.",
+      "Je me lève après le réveil.",
+      "Je me lave avant le petit-déjeuner.",
+      "Je m'habille rapidement."
+    ],
+    "recommendations": [
+      {
+        "word": "se réveiller",
+        "meaning": "to wake up",
+        "kind": "expression",
+        "example": "Je me réveille à sept heures."
+      },
+      {
+        "word": "se lever",
+        "meaning": "to get up",
+        "kind": "expression",
+        "example": "Je me lève après le réveil."
+      },
+      {
+        "word": "se laver",
+        "meaning": "to wash oneself",
+        "kind": "expression",
+        "example": "Je me lave avant le petit-déjeuner."
+      },
+      {
+        "word": "s'habiller",
+        "meaning": "to get dressed",
+        "kind": "expression",
+        "example": "Je m'habille rapidement."
+      },
+      {
+        "word": "travailler",
+        "meaning": "to work",
+        "kind": "verb",
+        "example": "Je travaille jusqu'à cinq heures."
+      },
+      {
+        "word": "réveil",
+        "meaning": "alarm clock; waking",
+        "kind": "noun",
+        "example": "Mon réveil sonne à sept heures."
+      },
+      {
+        "word": "douche",
+        "meaning": "shower",
+        "kind": "noun",
+        "example": "Je prends une douche le matin."
+      },
+      {
+        "word": "savon",
+        "meaning": "soap",
+        "kind": "noun",
+        "example": "Il faut acheter du savon."
+      },
+      {
+        "word": "emploi du temps",
+        "meaning": "timetable; schedule",
+        "kind": "expression",
+        "example": "Mon emploi du temps est assez chargé."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-18-vocabulary",
+    "version": 1,
+    "level": 43,
+    "cefr": "A2",
+    "unit_title": "Make an appointment",
+    "title": "Explain a simple symptom when making an appointment",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Practise a fictional appointment call, explaining a mild symptom, its duration and appointment availability. Ask what administrative item to bring. Stay with language practice: do not diagnose, recommend treatments or provide medical triage. Recycle appointment times, body words and polite questions. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: prendre, reporter, médecin.",
+    "opening": "Ask exactly one question in French: Comment expliquerais-tu un petit problème de santé pour demander un rendez-vous ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe a fictional symptom and body part"
+      },
+      {
+        "id": "goal-2",
+        "description": "State when it began"
+      },
+      {
+        "id": "goal-3",
+        "description": "Request an appointment and ask what to bring"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "tousser",
+        "meaning": "to cough"
+      },
+      {
+        "word": "éternuer",
+        "meaning": "to sneeze"
+      },
+      {
+        "word": "souffrir",
+        "meaning": "to suffer; be in pain"
+      },
+      {
+        "word": "sentir",
+        "meaning": "to feel; smell"
+      },
+      {
+        "word": "consulter",
+        "meaning": "to consult"
+      },
+      {
+        "word": "tête",
+        "meaning": "head"
+      },
+      {
+        "word": "gorge",
+        "meaning": "throat"
+      },
+      {
+        "word": "dos",
+        "meaning": "back"
+      },
+      {
+        "word": "ventre",
+        "meaning": "belly"
+      },
+      {
+        "word": "bras",
+        "meaning": "arm"
+      },
+      {
+        "word": "jambe",
+        "meaning": "leg"
+      },
+      {
+        "word": "pied",
+        "meaning": "foot"
+      },
+      {
+        "word": "main",
+        "meaning": "hand"
+      },
+      {
+        "word": "rhume",
+        "meaning": "cold illness"
+      },
+      {
+        "word": "fièvre",
+        "meaning": "fever"
+      },
+      {
+        "word": "symptôme",
+        "meaning": "symptom"
+      },
+      {
+        "word": "ordonnance",
+        "meaning": "prescription"
+      },
+      {
+        "word": "malade",
+        "meaning": "ill"
+      },
+      {
+        "word": "faible",
+        "meaning": "weak"
+      },
+      {
+        "word": "léger",
+        "meaning": "mild; light"
+      },
+      {
+        "word": "douloureux",
+        "meaning": "painful"
+      },
+      {
+        "word": "urgent",
+        "meaning": "urgent"
+      },
+      {
+        "word": "depuis",
+        "meaning": "since; for"
+      },
+      {
+        "word": "encore",
+        "meaning": "still; again"
+      },
+      {
+        "word": "prendre",
+        "meaning": "to arrange or take"
+      },
+      {
+        "word": "reporter",
+        "meaning": "to postpone"
+      },
+      {
+        "word": "médecin",
+        "meaning": "doctor"
+      }
+    ],
+    "grammar": [
+      "Use avoir mal à with body parts.",
+      "Use depuis with the present to describe an ongoing symptom."
+    ],
+    "phrases": [
+      "Je tousse depuis lundi.",
+      "J'éternue souvent.",
+      "Je souffre du dos depuis hier.",
+      "Je me sens un peu fatigué."
+    ],
+    "recommendations": [
+      {
+        "word": "tousser",
+        "meaning": "to cough",
+        "kind": "verb",
+        "example": "Je tousse depuis lundi."
+      },
+      {
+        "word": "éternuer",
+        "meaning": "to sneeze",
+        "kind": "verb",
+        "example": "J'éternue souvent."
+      },
+      {
+        "word": "souffrir",
+        "meaning": "to suffer; be in pain",
+        "kind": "verb",
+        "example": "Je souffre du dos depuis hier."
+      },
+      {
+        "word": "sentir",
+        "meaning": "to feel; smell",
+        "kind": "verb",
+        "example": "Je me sens un peu fatigué."
+      },
+      {
+        "word": "consulter",
+        "meaning": "to consult",
+        "kind": "verb",
+        "example": "Je voudrais consulter un médecin."
+      },
+      {
+        "word": "tête",
+        "meaning": "head",
+        "kind": "noun",
+        "example": "J'ai mal à la tête."
+      },
+      {
+        "word": "gorge",
+        "meaning": "throat",
+        "kind": "noun",
+        "example": "J'ai mal à la gorge."
+      },
+      {
+        "word": "dos",
+        "meaning": "back",
+        "kind": "noun",
+        "example": "Mon dos me fait mal."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-19-vocabulary",
+    "version": 1,
+    "level": 44,
+    "cefr": "A2",
+    "unit_title": "Ask for a practical service",
+    "title": "Send a parcel and ask about delivery",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Role-play sending a fictional parcel at a post office. Explain contents in general terms, ask about delivery and complete invented address details. Clarify a price or form question. No real personal addresses or official legal advice. Recycle service requests, quantities and object pronouns. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: réparer, nettoyer, vélo.",
+    "opening": "Ask exactly one question in French: Comment voudrais-tu envoyer un petit colis à un ami ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Explain a parcel and desired delivery"
+      },
+      {
+        "id": "goal-2",
+        "description": "Give or clarify invented form details"
+      },
+      {
+        "id": "goal-3",
+        "description": "Ask about a price or delivery condition"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "envoyer",
+        "meaning": "to send"
+      },
+      {
+        "word": "livrer",
+        "meaning": "to deliver"
+      },
+      {
+        "word": "signer",
+        "meaning": "to sign"
+      },
+      {
+        "word": "coller",
+        "meaning": "to stick; glue"
+      },
+      {
+        "word": "emballer",
+        "meaning": "to wrap; pack"
+      },
+      {
+        "word": "colis",
+        "meaning": "parcel"
+      },
+      {
+        "word": "lettre",
+        "meaning": "letter"
+      },
+      {
+        "word": "enveloppe",
+        "meaning": "envelope"
+      },
+      {
+        "word": "timbre",
+        "meaning": "stamp"
+      },
+      {
+        "word": "adresse",
+        "meaning": "address"
+      },
+      {
+        "word": "code",
+        "meaning": "code"
+      },
+      {
+        "word": "destinataire",
+        "meaning": "recipient"
+      },
+      {
+        "word": "expéditeur",
+        "meaning": "sender"
+      },
+      {
+        "word": "formulaire",
+        "meaning": "form"
+      },
+      {
+        "word": "signature",
+        "meaning": "signature"
+      },
+      {
+        "word": "livraison",
+        "meaning": "delivery"
+      },
+      {
+        "word": "carton",
+        "meaning": "cardboard box"
+      },
+      {
+        "word": "postal",
+        "meaning": "postal"
+      },
+      {
+        "word": "fragile",
+        "meaning": "fragile"
+      },
+      {
+        "word": "correct",
+        "meaning": "correct"
+      },
+      {
+        "word": "lisible",
+        "meaning": "readable"
+      },
+      {
+        "word": "complet",
+        "meaning": "complete"
+      },
+      {
+        "word": "précisément",
+        "meaning": "precisely"
+      },
+      {
+        "word": "bientôt",
+        "meaning": "soon"
+      },
+      {
+        "word": "réparer",
+        "meaning": "to repair"
+      },
+      {
+        "word": "nettoyer",
+        "meaning": "to clean"
+      },
+      {
+        "word": "vélo",
+        "meaning": "bicycle"
+      }
+    ],
+    "grammar": [
+      "Use le / la / les to refer back to a parcel or letter.",
+      "Ask a practical question with où / combien / quand."
+    ],
+    "phrases": [
+      "Je voudrais envoyer ce colis.",
+      "Est-ce qu'on peut le livrer vendredi ?",
+      "Où dois-je signer ?",
+      "Je colle le timbre sur l'enveloppe."
+    ],
+    "recommendations": [
+      {
+        "word": "envoyer",
+        "meaning": "to send",
+        "kind": "verb",
+        "example": "Je voudrais envoyer ce colis."
+      },
+      {
+        "word": "livrer",
+        "meaning": "to deliver",
+        "kind": "verb",
+        "example": "Est-ce qu'on peut le livrer vendredi ?"
+      },
+      {
+        "word": "signer",
+        "meaning": "to sign",
+        "kind": "verb",
+        "example": "Où dois-je signer ?"
+      },
+      {
+        "word": "coller",
+        "meaning": "to stick; glue",
+        "kind": "verb",
+        "example": "Je colle le timbre sur l'enveloppe."
+      },
+      {
+        "word": "emballer",
+        "meaning": "to wrap; pack",
+        "kind": "verb",
+        "example": "Il faut emballer le cadeau."
+      },
+      {
+        "word": "colis",
+        "meaning": "parcel",
+        "kind": "noun",
+        "example": "Le colis est assez léger."
+      },
+      {
+        "word": "lettre",
+        "meaning": "letter",
+        "kind": "noun",
+        "example": "Je voudrais envoyer une lettre."
+      },
+      {
+        "word": "enveloppe",
+        "meaning": "envelope",
+        "kind": "noun",
+        "example": "Cette enveloppe est trop petite."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-20-vocabulary",
+    "version": 1,
+    "level": 45,
+    "cefr": "A2",
+    "unit_title": "Resolve an everyday problem",
+    "title": "Describe a small problem in your building",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Explain an invented minor maintenance problem to a caretaker. Describe where it is, what no longer works and a convenient time for a visit. Ask a practical clarification and agree on next steps. Do not provide electrical, gas or hazardous repair instructions. Recycle room descriptions and appointment language. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: fonctionner, expliquer, problème.",
+    "opening": "Ask exactly one question in French: Qu'est-ce qui ne fonctionne plus dans ton immeuble ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe the problem and its location"
+      },
+      {
+        "id": "goal-2",
+        "description": "Explain what no longer works"
+      },
+      {
+        "id": "goal-3",
+        "description": "Arrange a visit and clarify a practical detail"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "ouvrir",
+        "meaning": "to open"
+      },
+      {
+        "word": "fermer",
+        "meaning": "to close"
+      },
+      {
+        "word": "allumer",
+        "meaning": "to turn on"
+      },
+      {
+        "word": "éteindre",
+        "meaning": "to turn off"
+      },
+      {
+        "word": "couler",
+        "meaning": "to flow; leak"
+      },
+      {
+        "word": "porte",
+        "meaning": "door"
+      },
+      {
+        "word": "fenêtre",
+        "meaning": "window"
+      },
+      {
+        "word": "mur",
+        "meaning": "wall"
+      },
+      {
+        "word": "sol",
+        "meaning": "floor; ground"
+      },
+      {
+        "word": "plafond",
+        "meaning": "ceiling"
+      },
+      {
+        "word": "robinet",
+        "meaning": "tap; faucet"
+      },
+      {
+        "word": "évier",
+        "meaning": "sink"
+      },
+      {
+        "word": "radiateur",
+        "meaning": "radiator"
+      },
+      {
+        "word": "chauffage",
+        "meaning": "heating"
+      },
+      {
+        "word": "ampoule",
+        "meaning": "light bulb"
+      },
+      {
+        "word": "interrupteur",
+        "meaning": "switch"
+      },
+      {
+        "word": "prise",
+        "meaning": "electrical socket"
+      },
+      {
+        "word": "cassé",
+        "meaning": "broken"
+      },
+      {
+        "word": "abîmé",
+        "meaning": "damaged"
+      },
+      {
+        "word": "bloqué",
+        "meaning": "stuck; blocked"
+      },
+      {
+        "word": "froid",
+        "meaning": "cold"
+      },
+      {
+        "word": "éteint",
+        "meaning": "turned off"
+      },
+      {
+        "word": "complètement",
+        "meaning": "completely"
+      },
+      {
+        "word": "toujours",
+        "meaning": "always; still"
+      },
+      {
+        "word": "fonctionner",
+        "meaning": "to work or function"
+      },
+      {
+        "word": "expliquer",
+        "meaning": "to explain"
+      },
+      {
+        "word": "problème",
+        "meaning": "problem"
+      }
+    ],
+    "grammar": [
+      "Explain loss of function with ne ... plus and ne pas arriver à.",
+      "Locate a fault with dans / près de / à côté de."
+    ],
+    "phrases": [
+      "Je n'arrive pas à ouvrir la fenêtre.",
+      "La porte ferme mal.",
+      "Je ne peux pas allumer la lampe.",
+      "J'ai éteint la lumière."
+    ],
+    "recommendations": [
+      {
+        "word": "ouvrir",
+        "meaning": "to open",
+        "kind": "verb",
+        "example": "Je n'arrive pas à ouvrir la fenêtre."
+      },
+      {
+        "word": "fermer",
+        "meaning": "to close",
+        "kind": "verb",
+        "example": "La porte ferme mal."
+      },
+      {
+        "word": "allumer",
+        "meaning": "to turn on",
+        "kind": "verb",
+        "example": "Je ne peux pas allumer la lampe."
+      },
+      {
+        "word": "éteindre",
+        "meaning": "to turn off",
+        "kind": "verb",
+        "example": "J'ai éteint la lumière."
+      },
+      {
+        "word": "couler",
+        "meaning": "to flow; leak",
+        "kind": "verb",
+        "example": "Le robinet coule toujours."
+      },
+      {
+        "word": "porte",
+        "meaning": "door",
+        "kind": "noun",
+        "example": "La porte est bloquée."
+      },
+      {
+        "word": "fenêtre",
+        "meaning": "window",
+        "kind": "noun",
+        "example": "La fenêtre ferme mal."
+      },
+      {
+        "word": "mur",
+        "meaning": "wall",
+        "kind": "noun",
+        "example": "Le mur est humide."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-21-vocabulary",
+    "version": 1,
+    "level": 46,
+    "cefr": "A2",
+    "unit_title": "Return or exchange a purchase",
+    "title": "Exchange shoes and compare materials",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Role-play returning an invented pair of shoes that does not fit. Describe the item, size, colour and material, ask to try an alternative and confirm the exchange conditions. Recycle polite requests and comparisons; use fictional receipts and prices. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: échanger, rembourser, reçu.",
+    "opening": "Ask exactly one question in French: Comment expliquerais-tu que des chaussures achetées ne te vont pas ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe an item and the fit problem"
+      },
+      {
+        "id": "goal-2",
+        "description": "Compare or try a suitable alternative"
+      },
+      {
+        "id": "goal-3",
+        "description": "Clarify an exchange or refund condition"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "essayer",
+        "meaning": "to try on; try"
+      },
+      {
+        "word": "échanger",
+        "meaning": "to exchange"
+      },
+      {
+        "word": "rembourser",
+        "meaning": "to refund"
+      },
+      {
+        "word": "serrer",
+        "meaning": "to be tight; squeeze"
+      },
+      {
+        "word": "coûter",
+        "meaning": "to cost"
+      },
+      {
+        "word": "chaussure",
+        "meaning": "shoe"
+      },
+      {
+        "word": "pantalon",
+        "meaning": "trousers"
+      },
+      {
+        "word": "robe",
+        "meaning": "dress"
+      },
+      {
+        "word": "jupe",
+        "meaning": "skirt"
+      },
+      {
+        "word": "chemise",
+        "meaning": "shirt"
+      },
+      {
+        "word": "chaussette",
+        "meaning": "sock"
+      },
+      {
+        "word": "ceinture",
+        "meaning": "belt"
+      },
+      {
+        "word": "coton",
+        "meaning": "cotton"
+      },
+      {
+        "word": "laine",
+        "meaning": "wool"
+      },
+      {
+        "word": "cuir",
+        "meaning": "leather"
+      },
+      {
+        "word": "pointure",
+        "meaning": "shoe size"
+      },
+      {
+        "word": "étiquette",
+        "meaning": "label"
+      },
+      {
+        "word": "noir",
+        "meaning": "black"
+      },
+      {
+        "word": "blanc",
+        "meaning": "white"
+      },
+      {
+        "word": "rouge",
+        "meaning": "red"
+      },
+      {
+        "word": "serré",
+        "meaning": "tight"
+      },
+      {
+        "word": "souple",
+        "meaning": "flexible; soft"
+      },
+      {
+        "word": "plutôt",
+        "meaning": "rather"
+      },
+      {
+        "word": "trop",
+        "meaning": "too much; too"
+      },
+      {
+        "word": "reçu",
+        "meaning": "receipt"
+      }
+    ],
+    "grammar": [
+      "Use ce / cette / ces to point to a purchase.",
+      "Compare fit with trop / assez and plus ... que."
+    ],
+    "phrases": [
+      "Je voudrais essayer une autre pointure.",
+      "Est-ce que je peux échanger ces chaussures ?",
+      "Pouvez-vous me rembourser ?",
+      "Ces chaussures serrent un peu."
+    ],
+    "recommendations": [
+      {
+        "word": "essayer",
+        "meaning": "to try on; try",
+        "kind": "verb",
+        "example": "Je voudrais essayer une autre pointure."
+      },
+      {
+        "word": "échanger",
+        "meaning": "to exchange",
+        "kind": "verb",
+        "example": "Est-ce que je peux échanger ces chaussures ?"
+      },
+      {
+        "word": "rembourser",
+        "meaning": "to refund",
+        "kind": "verb",
+        "example": "Pouvez-vous me rembourser ?"
+      },
+      {
+        "word": "serrer",
+        "meaning": "to be tight; squeeze",
+        "kind": "verb",
+        "example": "Ces chaussures serrent un peu."
+      },
+      {
+        "word": "coûter",
+        "meaning": "to cost",
+        "kind": "verb",
+        "example": "Combien coûte ce modèle ?"
+      },
+      {
+        "word": "chaussure",
+        "meaning": "shoe",
+        "kind": "noun",
+        "example": "Cette chaussure est trop petite."
+      },
+      {
+        "word": "pantalon",
+        "meaning": "trousers",
+        "kind": "noun",
+        "example": "Le pantalon est en coton."
+      },
+      {
+        "word": "robe",
+        "meaning": "dress",
+        "kind": "noun",
+        "example": "Cette robe est rouge."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-22-vocabulary",
+    "version": 1,
+    "level": 47,
+    "cefr": "A2",
+    "unit_title": "Give simple practical advice",
+    "title": "Help someone practise French regularly",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Discuss a fictional friend's difficulty keeping a French study routine. Ask what is difficult, give simple practical suggestions and agree on a small practice plan. Recycle routines, school vocabulary and frequency words; do not claim a guaranteed exam result. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: conseiller, essayer, conseil.",
+    "opening": "Ask exactly one question in French: Quel conseil simple donnerais-tu à un ami qui veut pratiquer le français ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe a study difficulty"
+      },
+      {
+        "id": "goal-2",
+        "description": "Give two practical language-learning suggestions"
+      },
+      {
+        "id": "goal-3",
+        "description": "Agree on a regular practice plan"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "écouter",
+        "meaning": "to listen"
+      },
+      {
+        "word": "répéter",
+        "meaning": "to repeat"
+      },
+      {
+        "word": "prononcer",
+        "meaning": "to pronounce"
+      },
+      {
+        "word": "traduire",
+        "meaning": "to translate"
+      },
+      {
+        "word": "entraîner",
+        "meaning": "to practise; train (reflexive: s'entraîner)"
+      },
+      {
+        "word": "mot",
+        "meaning": "word"
+      },
+      {
+        "word": "phrase",
+        "meaning": "sentence; phrase"
+      },
+      {
+        "word": "langue",
+        "meaning": "language"
+      },
+      {
+        "word": "conversation",
+        "meaning": "conversation"
+      },
+      {
+        "word": "question",
+        "meaning": "question"
+      },
+      {
+        "word": "réponse",
+        "meaning": "answer"
+      },
+      {
+        "word": "erreur",
+        "meaning": "mistake"
+      },
+      {
+        "word": "accent",
+        "meaning": "accent"
+      },
+      {
+        "word": "dictionnaire",
+        "meaning": "dictionary"
+      },
+      {
+        "word": "exercice",
+        "meaning": "exercise"
+      },
+      {
+        "word": "cours",
+        "meaning": "lesson; course"
+      },
+      {
+        "word": "progrès",
+        "meaning": "progress"
+      },
+      {
+        "word": "clair",
+        "meaning": "clear"
+      },
+      {
+        "word": "précis",
+        "meaning": "precise"
+      },
+      {
+        "word": "oral",
+        "meaning": "spoken; oral"
+      },
+      {
+        "word": "écrit",
+        "meaning": "written"
+      },
+      {
+        "word": "nouveau",
+        "meaning": "new"
+      },
+      {
+        "word": "régulièrement",
+        "meaning": "regularly"
+      },
+      {
+        "word": "doucement",
+        "meaning": "gently; softly"
+      },
+      {
+        "word": "conseiller",
+        "meaning": "to recommend"
+      },
+      {
+        "word": "essayer",
+        "meaning": "to try"
+      },
+      {
+        "word": "conseil",
+        "meaning": "advice"
+      }
+    ],
+    "grammar": [
+      "Use tu peux / il faut / tu devrais for simple suggestions.",
+      "Use an infinitive after a modal expression and explain a reason."
+    ],
+    "phrases": [
+      "Tu peux écouter une conversation courte.",
+      "Je répète les nouveaux mots.",
+      "Comment prononcer ce mot ?",
+      "Je voudrais traduire cette phrase."
+    ],
+    "recommendations": [
+      {
+        "word": "écouter",
+        "meaning": "to listen",
+        "kind": "verb",
+        "example": "Tu peux écouter une conversation courte."
+      },
+      {
+        "word": "répéter",
+        "meaning": "to repeat",
+        "kind": "verb",
+        "example": "Je répète les nouveaux mots."
+      },
+      {
+        "word": "prononcer",
+        "meaning": "to pronounce",
+        "kind": "verb",
+        "example": "Comment prononcer ce mot ?"
+      },
+      {
+        "word": "traduire",
+        "meaning": "to translate",
+        "kind": "verb",
+        "example": "Je voudrais traduire cette phrase."
+      },
+      {
+        "word": "s'entraîner",
+        "meaning": "to practise; train",
+        "kind": "expression",
+        "example": "On peut s'entraîner ensemble."
+      },
+      {
+        "word": "mot",
+        "meaning": "word",
+        "kind": "noun",
+        "example": "Ce mot est nouveau pour moi."
+      },
+      {
+        "word": "phrase",
+        "meaning": "sentence; phrase",
+        "kind": "noun",
+        "example": "La phrase est assez courte."
+      },
+      {
+        "word": "langue",
+        "meaning": "language",
+        "kind": "noun",
+        "example": "J'apprends une nouvelle langue."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-23-vocabulary",
+    "version": 1,
+    "level": 48,
+    "cefr": "A2",
+    "unit_title": "Talk about future plans",
+    "title": "Talk about a realistic work project",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Describe a fictional small work project for the coming months. Explain the team, jobs, tools and timetable, and compare two simple ways to prepare. Use familiar work language, not specialist business advice. Recycle future plans and practical service questions. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: apprendre, continuer, projet.",
+    "opening": "Ask exactly one question in French: Quel petit projet voudrais-tu réaliser au travail dans les prochains mois ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Describe a fictional work goal"
+      },
+      {
+        "id": "goal-2",
+        "description": "Explain two preparation steps"
+      },
+      {
+        "id": "goal-3",
+        "description": "Compare options and state a practical constraint"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "devenir",
+        "meaning": "to become"
+      },
+      {
+        "word": "créer",
+        "meaning": "to create"
+      },
+      {
+        "word": "améliorer",
+        "meaning": "to improve"
+      },
+      {
+        "word": "gagner",
+        "meaning": "to earn; win"
+      },
+      {
+        "word": "réussir",
+        "meaning": "to succeed"
+      },
+      {
+        "word": "métier",
+        "meaning": "occupation"
+      },
+      {
+        "word": "entreprise",
+        "meaning": "company"
+      },
+      {
+        "word": "collègue",
+        "meaning": "colleague"
+      },
+      {
+        "word": "chef",
+        "meaning": "boss; manager"
+      },
+      {
+        "word": "réunion",
+        "meaning": "meeting"
+      },
+      {
+        "word": "contrat",
+        "meaning": "contract"
+      },
+      {
+        "word": "salaire",
+        "meaning": "salary"
+      },
+      {
+        "word": "candidature",
+        "meaning": "application"
+      },
+      {
+        "word": "formation",
+        "meaning": "training course"
+      },
+      {
+        "word": "compétence",
+        "meaning": "skill"
+      },
+      {
+        "word": "expérience",
+        "meaning": "experience"
+      },
+      {
+        "word": "objectif",
+        "meaning": "goal"
+      },
+      {
+        "word": "professionnel",
+        "meaning": "professional"
+      },
+      {
+        "word": "personnel",
+        "meaning": "personal"
+      },
+      {
+        "word": "motivé",
+        "meaning": "motivated"
+      },
+      {
+        "word": "responsable",
+        "meaning": "responsible"
+      },
+      {
+        "word": "indépendant",
+        "meaning": "independent"
+      },
+      {
+        "word": "progressivement",
+        "meaning": "gradually"
+      },
+      {
+        "word": "sérieusement",
+        "meaning": "seriously"
+      },
+      {
+        "word": "apprendre",
+        "meaning": "to learn"
+      },
+      {
+        "word": "continuer",
+        "meaning": "to continue"
+      },
+      {
+        "word": "projet",
+        "meaning": "plan or project"
+      }
+    ],
+    "grammar": [
+      "Use je voudrais / je vais / j'espère + infinitive for ordinary future intentions.",
+      "Sequence a plan with d'abord / ensuite and give a simple reason."
+    ],
+    "phrases": [
+      "Je voudrais devenir responsable d'une petite équipe.",
+      "Nous allons créer un nouveau projet.",
+      "Je veux améliorer mon français au travail.",
+      "Je voudrais gagner du temps."
+    ],
+    "recommendations": [
+      {
+        "word": "devenir",
+        "meaning": "to become",
+        "kind": "verb",
+        "example": "Je voudrais devenir responsable d'une petite équipe."
+      },
+      {
+        "word": "créer",
+        "meaning": "to create",
+        "kind": "verb",
+        "example": "Nous allons créer un nouveau projet."
+      },
+      {
+        "word": "améliorer",
+        "meaning": "to improve",
+        "kind": "verb",
+        "example": "Je veux améliorer mon français au travail."
+      },
+      {
+        "word": "gagner",
+        "meaning": "to earn; win",
+        "kind": "verb",
+        "example": "Je voudrais gagner du temps."
+      },
+      {
+        "word": "réussir",
+        "meaning": "to succeed",
+        "kind": "verb",
+        "example": "J'espère réussir cette formation."
+      },
+      {
+        "word": "métier",
+        "meaning": "occupation",
+        "kind": "noun",
+        "example": "Ce métier m'intéresse."
+      },
+      {
+        "word": "entreprise",
+        "meaning": "company",
+        "kind": "noun",
+        "example": "L'entreprise est près de chez moi."
+      },
+      {
+        "word": "collègue",
+        "meaning": "colleague",
+        "kind": "noun",
+        "example": "Ma collègue peut m'aider."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-24-vocabulary",
+    "version": 1,
+    "level": 49,
+    "cefr": "A2",
+    "unit_title": "Explain a choice clearly",
+    "title": "Compare ways to shop and pay",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Compare buying a simple household item in a shop or online. Discuss price, payment, delivery, packaging and a practical preference. Ask a clarification about a fictional offer. No financial advice or real account details. Recycle quantities, comparisons and consumer vocabulary. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: décider, expliquer, raison.",
+    "opening": "Ask exactly one question in French: Préfères-tu acheter un objet en magasin ou sur internet, et pourquoi ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Compare two ways to buy the same item"
+      },
+      {
+        "id": "goal-2",
+        "description": "Ask about price, payment or delivery"
+      },
+      {
+        "id": "goal-3",
+        "description": "Explain a choice with two simple reasons"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "comparer",
+        "meaning": "to compare"
+      },
+      {
+        "word": "économiser",
+        "meaning": "to save money"
+      },
+      {
+        "word": "dépenser",
+        "meaning": "to spend"
+      },
+      {
+        "word": "compter",
+        "meaning": "to count"
+      },
+      {
+        "word": "acheter",
+        "meaning": "to buy"
+      },
+      {
+        "word": "magasin",
+        "meaning": "shop"
+      },
+      {
+        "word": "marché",
+        "meaning": "market"
+      },
+      {
+        "word": "supermarché",
+        "meaning": "supermarket"
+      },
+      {
+        "word": "caisse",
+        "meaning": "checkout; till"
+      },
+      {
+        "word": "monnaie",
+        "meaning": "change; currency"
+      },
+      {
+        "word": "espèce",
+        "meaning": "cash in the phrase en espèces"
+      },
+      {
+        "word": "réduction",
+        "meaning": "discount"
+      },
+      {
+        "word": "promotion",
+        "meaning": "special offer"
+      },
+      {
+        "word": "emballage",
+        "meaning": "packaging"
+      },
+      {
+        "word": "facture",
+        "meaning": "invoice; bill"
+      },
+      {
+        "word": "commande",
+        "meaning": "order"
+      },
+      {
+        "word": "produit",
+        "meaning": "product"
+      },
+      {
+        "word": "économique",
+        "meaning": "economical"
+      },
+      {
+        "word": "pratique",
+        "meaning": "practical"
+      },
+      {
+        "word": "durable",
+        "meaning": "durable"
+      },
+      {
+        "word": "réutilisable",
+        "meaning": "reusable"
+      },
+      {
+        "word": "inutile",
+        "meaning": "unnecessary; useless"
+      },
+      {
+        "word": "davantage",
+        "meaning": "more"
+      },
+      {
+        "word": "seulement",
+        "meaning": "only"
+      },
+      {
+        "word": "décider",
+        "meaning": "to decide"
+      },
+      {
+        "word": "expliquer",
+        "meaning": "to explain"
+      },
+      {
+        "word": "raison",
+        "meaning": "reason"
+      }
+    ],
+    "grammar": [
+      "Compare two options with plus / moins ... que and parce que.",
+      "Practise quantities and en in a familiar chunk: j'en achète deux."
+    ],
+    "phrases": [
+      "Je compare les prix avant d'acheter.",
+      "Je voudrais économiser un peu d'argent.",
+      "Je ne veux pas dépenser trop.",
+      "Je compte la monnaie."
+    ],
+    "recommendations": [
+      {
+        "word": "comparer",
+        "meaning": "to compare",
+        "kind": "verb",
+        "example": "Je compare les prix avant d'acheter."
+      },
+      {
+        "word": "économiser",
+        "meaning": "to save money",
+        "kind": "verb",
+        "example": "Je voudrais économiser un peu d'argent."
+      },
+      {
+        "word": "dépenser",
+        "meaning": "to spend",
+        "kind": "verb",
+        "example": "Je ne veux pas dépenser trop."
+      },
+      {
+        "word": "compter",
+        "meaning": "to count",
+        "kind": "verb",
+        "example": "Je compte la monnaie."
+      },
+      {
+        "word": "acheter",
+        "meaning": "to buy",
+        "kind": "verb",
+        "example": "Je préfère acheter au marché."
+      },
+      {
+        "word": "magasin",
+        "meaning": "shop",
+        "kind": "noun",
+        "example": "Ce magasin est près de chez moi."
+      },
+      {
+        "word": "marché",
+        "meaning": "market",
+        "kind": "noun",
+        "example": "Le marché est ouvert le samedi."
+      },
+      {
+        "word": "supermarché",
+        "meaning": "supermarket",
+        "kind": "noun",
+        "example": "Le supermarché propose une réduction."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  },
+  {
+    "id": "fr-a2-25-vocabulary",
+    "version": 1,
+    "level": 50,
+    "cefr": "A2",
+    "unit_title": "Everyday independence checkpoint",
+    "title": "Handle an everyday digital problem",
+    "subtitle": "Vocabulary practice · new words, familiar skills",
+    "type": "Vocabulary practice",
+    "category": "conversation",
+    "minimum_replies": 5,
+    "scenario": "Explain a fictional minor problem using a phone or computer while organizing an ordinary outing. Ask for clarification, describe what you have already tried and choose a simple alternative such as calling instead of sending a message. Never request passwords or provide security bypass instructions. Recycle invitations, time, service questions and future plans. This is an A2 vocabulary-building conversation, not a vocabulary quiz. Across at least five learner replies, introduce small groups of two or three relevant target words through natural questions and short examples. Revisit a few words in later turns and invite a clarification, preference or reason. Do not recite all 24 words at once, provide a full learner answer or demand every word. Accept valid synonyms and simple answers; evaluate objectives from the learner's own evidence, not your examples. Use short connected A2 sentences; avoid technical explanations or advanced grammar. Recycle these familiar words where appropriate: demander, confirmer, solution.",
+    "opening": "Ask exactly one question in French: Que fais-tu si tu n'arrives pas à envoyer un message pour organiser une sortie ?",
+    "objectives": [
+      {
+        "id": "goal-1",
+        "description": "Explain a minor digital problem"
+      },
+      {
+        "id": "goal-2",
+        "description": "Describe an attempted action and ask for clarification"
+      },
+      {
+        "id": "goal-3",
+        "description": "Choose an alternative and confirm the outing plan"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "téléphoner",
+        "meaning": "to telephone"
+      },
+      {
+        "word": "cliquer",
+        "meaning": "to click"
+      },
+      {
+        "word": "télécharger",
+        "meaning": "to download"
+      },
+      {
+        "word": "enregistrer",
+        "meaning": "to save; record"
+      },
+      {
+        "word": "brancher",
+        "meaning": "to plug in"
+      },
+      {
+        "word": "téléphone",
+        "meaning": "telephone"
+      },
+      {
+        "word": "ordinateur",
+        "meaning": "computer"
+      },
+      {
+        "word": "écran",
+        "meaning": "screen"
+      },
+      {
+        "word": "clavier",
+        "meaning": "keyboard"
+      },
+      {
+        "word": "souris",
+        "meaning": "computer mouse; mouse"
+      },
+      {
+        "word": "batterie",
+        "meaning": "battery"
+      },
+      {
+        "word": "chargeur",
+        "meaning": "charger"
+      },
+      {
+        "word": "réseau",
+        "meaning": "network"
+      },
+      {
+        "word": "connexion",
+        "meaning": "connection"
+      },
+      {
+        "word": "application",
+        "meaning": "app; application"
+      },
+      {
+        "word": "fichier",
+        "meaning": "file"
+      },
+      {
+        "word": "document",
+        "meaning": "document"
+      },
+      {
+        "word": "numérique",
+        "meaning": "digital"
+      },
+      {
+        "word": "lent",
+        "meaning": "slow"
+      },
+      {
+        "word": "rapide",
+        "meaning": "fast"
+      },
+      {
+        "word": "portable",
+        "meaning": "portable"
+      },
+      {
+        "word": "connecté",
+        "meaning": "connected"
+      },
+      {
+        "word": "automatiquement",
+        "meaning": "automatically"
+      },
+      {
+        "word": "facilement",
+        "meaning": "easily"
+      },
+      {
+        "word": "demander",
+        "meaning": "to ask"
+      },
+      {
+        "word": "confirmer",
+        "meaning": "to confirm"
+      },
+      {
+        "word": "solution",
+        "meaning": "solution"
+      }
+    ],
+    "grammar": [
+      "Explain an attempt with j'ai essayé de + infinitive.",
+      "Use ne ... plus / pas encore and choose an alternative with alors."
+    ],
+    "phrases": [
+      "Je vais téléphoner à mon ami.",
+      "Je clique sur le message.",
+      "Je voudrais télécharger le document.",
+      "J'ai enregistré le fichier."
+    ],
+    "recommendations": [
+      {
+        "word": "téléphoner",
+        "meaning": "to telephone",
+        "kind": "verb",
+        "example": "Je vais téléphoner à mon ami."
+      },
+      {
+        "word": "cliquer",
+        "meaning": "to click",
+        "kind": "verb",
+        "example": "Je clique sur le message."
+      },
+      {
+        "word": "télécharger",
+        "meaning": "to download",
+        "kind": "verb",
+        "example": "Je voudrais télécharger le document."
+      },
+      {
+        "word": "enregistrer",
+        "meaning": "to save; record",
+        "kind": "verb",
+        "example": "J'ai enregistré le fichier."
+      },
+      {
+        "word": "brancher",
+        "meaning": "to plug in",
+        "kind": "verb",
+        "example": "Il faut brancher le chargeur."
+      },
+      {
+        "word": "téléphone",
+        "meaning": "telephone",
+        "kind": "noun",
+        "example": "Mon téléphone est lent."
+      },
+      {
+        "word": "ordinateur",
+        "meaning": "computer",
+        "kind": "noun",
+        "example": "L'ordinateur est près de la fenêtre."
+      },
+      {
+        "word": "écran",
+        "meaning": "screen",
+        "kind": "noun",
+        "example": "L'écran est éteint."
+      }
+    ],
+    "source_urls": [
+      "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2",
+      "https://en.wikibooks.org/wiki/French",
+      "https://www.lexique.org/"
+    ],
+    "review_status": "Original A2 vocabulary practice informed by licensed local references; educator review pending. Words are editorial choices, not official CEFR word labels. Fictional scenarios are language practice, not professional advice."
+  }
+]

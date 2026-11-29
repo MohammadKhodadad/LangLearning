@@ -3,6 +3,8 @@ import { ApiError, post, request, setCsrfToken } from "./api";
 import { accountScreen } from "./account";
 import type { Account } from "./account";
 import { VoiceRecorder } from "./audio";
+import { LiveConversation } from "./live";
+import type { LivePilot } from "./live";
 import { adjustmentDialog, messageTools } from "./conversation-controls";
 import type { Adjustment } from "./conversation-controls";
 import { escape } from "./ui";
@@ -65,13 +67,17 @@ let curriculum: Curriculum | null = null;
 let session: Session | null = null;
 let view: "home" | "path" | "progress" = "home";
 let selectedBand = preference("band", "A1");
-const selectedCategories = new Map<number, Lesson["category"]>();
-const categories: { id: Lesson["category"]; label: string }[] = [
+const selectedCategories = new Map<number, Lesson["category"] | "live">();
+const categories: { id: Lesson["category"] | "live"; label: string }[] = [
   { id: "conversation", label: "Conversation" },
   { id: "qa", label: "Q&A" },
   { id: "explanation", label: "Explain something" },
   { id: "image-description", label: "Describe a photo" },
+  { id: "live", label: "Live conversation" },
 ];
+const live = new LiveConversation(message => { errorMessage = message; render(); });
+window.addEventListener("pagehide", () => live.leave());
+let livePilot: LivePilot | null = null;
 let selectedModel = preference("model", "");
 let speed = Number(preference("speed", "1"));
 let busy = "";
@@ -104,8 +110,29 @@ const supportLoading = new Set<string>();
 const supportErrors = new Map<string, string>();
 const revealed = new Set<string>();
 const player = new Audio();
+let playbackContext: AudioContext | null = null;
 const recorder = new VoiceRecorder();
 let unlockingAudio = false;
+
+async function preparePlayback(): Promise<void> {
+  if (!playbackContext) {
+    const context = new AudioContext();
+    const source = context.createMediaElementSource(player);
+    const gain = context.createGain();
+    const limiter = context.createDynamicsCompressor();
+    gain.gain.value = 1.25;
+    limiter.threshold.value = -2;
+    limiter.knee.value = 0;
+    limiter.ratio.value = 20;
+    limiter.attack.value = 0.003;
+    limiter.release.value = 0.1;
+    source.connect(gain);
+    gain.connect(limiter);
+    limiter.connect(context.destination);
+    playbackContext = context;
+  }
+  await playbackContext.resume();
+}
 
 function disabled(): string {
   return busy || recording || audioLoading ? "disabled" : "";
@@ -155,7 +182,7 @@ function header(): string {
     <button class="icon-button mobile-menu" data-action="menu" aria-label="Toggle navigation">${icon("menu")}</button>
     <div class="model-control"><label for="model-select">Conversation model</label><select id="model-select" aria-label="Conversation model for new lessons" ${disabled()}>${modelOptions()}</select>${session ? '<span class="next-model">for new lessons</span>' : ""}</div>
     <div class="topbar-right"><span class="language-pill"><span class="flag"><i></i><i></i><i></i></span>French</span>
-      ${session ? `<button id="support-toggle" class="support-toggle" data-action="support" aria-controls="language-support" aria-expanded="${supportOpen}" aria-label="${supportOpen ? "Close" : "Open"} word recommendations">${icon("book")}<span>Words</span></button>` : ""}
+      ${session || livePilot ? `<button id="support-toggle" class="support-toggle" data-action="support" aria-controls="language-support" aria-expanded="${supportOpen}" aria-label="${supportOpen ? "Close" : "Open"} word recommendations">${icon("book")}<span>Words</span></button>` : ""}
       <label class="speed-control">${icon("volume")}<span class="sr-only">Conversation playback speed</span><select id="speed-select" aria-label="Conversation playback speed">${speedOptions()}</select></label>
     </div>
   </header>`;
@@ -190,12 +217,14 @@ function categoryTasks(lessons: Lesson[]): string {
   if (level === undefined) return "";
   const selected = selectedCategories.get(level) ?? "conversation";
   const available = lessons.filter((lesson) => lesson.category === selected);
+  const pilots = (curriculum?.live_pilots ?? []).filter(pilot => pilot.level === level && pilot.cefr === selectedBand);
   return `<div class="task-categories" role="group" aria-label="Task category for level ${level}">${categories.map((category) => {
     const tasks = lessons.filter((lesson) => lesson.category === category.id);
     return `<button class="task-category ${selected === category.id ? "current" : ""}" data-action="category" data-level="${level}" data-id="${category.id}" aria-pressed="${selected === category.id}" ${disabled()}>
-      ${category.label}<small>${tasks.length ? levelCompletion(tasks) : "Coming later"}</small></button>`;
+      ${category.label}<small>${category.id === "live" ? pilots.length ? `${pilots.length} live scenario · not graded` : "Coming later" : tasks.length ? levelCompletion(tasks) : "Coming later"}</small></button>`;
   }).join("")}</div>
-  ${available.length ? `<div class="lesson-grid ${available.length === 1 ? "single-task" : ""}">${available.map(lessonCard).join("")}</div>` : '<p class="category-planned">This task category is coming later for this level. Choose another category to practice now.</p>'}`;
+    ${selected === "live" ? pilots.length ? `<div class="lesson-grid">${pilots.map(pilot => `<button class="lesson-card" data-action="live" data-id="${escape(pilot.id)}"><span class="lesson-kind">Live conversation</span><strong>${escape(pilot.title)}</strong><span class="lesson-subtitle">A2 voice role-play · corrections, repeat and Words help</span><span class="lesson-meta">Up to 10 minutes · not graded</span></button>`).join("")}</div>` : '<p class="muted">Live scenarios are available at every A2 level (26–50). They do not count toward level completion.</p>' : ""}
+  ${selected === "live" ? "" : available.length ? `<div class="lesson-grid ${available.length === 1 ? "single-task" : ""}">${available.map(lessonCard).join("")}</div>` : '<p class="category-planned">This task category is coming later for this level. Choose another category to practice now.</p>'}`;
 }
 
 function taskPhoto(lesson: Lesson, id: string): string {
@@ -266,7 +295,7 @@ function pathView(): string {
       <summary class="path-level"><span class="level-number">${String(level).padStart(2, "0")}</span><div><span class="eyebrow">${escape(selectedBand)} · LEVEL ${level}</span><h2>${escape(first.unit_title || first.title)}</h2><p>${escape(objective.description)}</p></div><span class="tag">${levelCompletion(lessons)} · Expand</span></summary>
       ${categoryTasks(lessons)}</details>`;
     }).join("")}
-    <p class="muted callout">Conversation practice has 75 A2 lessons and three A1 pilots. Q&A, explanation and photo tasks are available at A1 level 1 and A2 levels 26–28 only. More categories and B1–C2 come later. Educator review is pending; progress is not CEFR certification.</p>
+    <p class="muted callout">A2 has 100 conversation lessons across 25 levels, including a vocabulary practice at every level. Q&A and explanation include focused A2 tasks; photo tasks are available at A1 level 1 and A2 levels 26–28. More categories and B1–C2 come later. Educator review is pending; progress is not CEFR certification.</p>
   </section>`;
 }
 
@@ -324,16 +353,16 @@ function recordingLimit(): number {
 }
 
 function recommendationPanel(): string {
-  if (!supportOpen || !session) return "";
-  const data = supportCache.get(session.id);
-  const error = supportErrors.get(session.id);
+  if (!supportOpen || (!session && !livePilot)) return "";
+  const data = livePilot ? livePilot.support : session ? supportCache.get(session.id) : undefined;
+  const error = session ? supportErrors.get(session.id) : undefined;
   const groups = [
     ["verb", "Verbs"], ["noun", "Nouns"], ["adjective", "Adjectives"],
     ["adverb", "Adverbs"], ["connector", "Connectors"], ["expression", "Useful expressions"],
   ] as const;
   return `<aside id="language-support" class="language-panel" aria-label="French word recommendations">
     <div class="language-panel-heading"><h2>Words you can use</h2><button id="support-close" class="icon-button" data-action="support" aria-label="Close word recommendations">${icon("close")}</button></div>
-    <p class="support-context">${escape(session.lesson.cefr)} · ${escape(data?.scope ?? "Loading local support")}</p>
+    <p class="support-context">${escape(livePilot?.cefr ?? session?.lesson.cefr ?? "")} · ${escape(data?.scope ?? "Loading local support")}${livePilot ? ` · ${escape(livePilot.title)}` : ""}</p>
     <p class="support-note">Ideas, not a script. Use your own words too. No AI request is needed to open this panel.</p>
     ${error ? `<p role="alert">${escape(error)}</p><button class="secondary small" data-action="support-retry">Retry word recommendations</button>` : !data ? '<p role="status">Loading word recommendations…</p>' : !data.items.length ? '<p>No word recommendations are available for this level yet.</p>' : groups.map(([kind, label]) => {
       const items = data.items.filter((item) => item.kind === kind);
@@ -368,6 +397,7 @@ function feedbackView(attempt: Attempt, actionable: boolean): string {
   }
   const actualCorrections = feedback.corrections.filter((correction) => correction.kind !== "optional");
   const speaking = feedback.speaking;
+  const suggestions = feedback.suggestions ?? [];
   const qa = session && singleAnswer(session.lesson);
   return `<div class="feedback ${actualCorrections.length ? "has-corrections" : "well-done"}">
     ${speaking ? `<section class="speaking-review" aria-label="Speaking practice feedback"><h3>Build a stronger spoken answer · ${escape(session?.lesson.cefr ?? "")}</h3>
@@ -378,6 +408,7 @@ function feedbackView(attempt: Attempt, actionable: boolean): string {
       <p class="muted">Transcript-based practice feedback, not a pronunciation or fluency assessment. NCLC and CEFR are separate scales; this is not an official exam score.</p></section>` : ""}
     <div class="feedback-heading">${icon(actualCorrections.length ? "spark" : "check")} ${actualCorrections.length ? "A little adjustment" : "Nicely said"}</div><p>${escape(feedback.encouragement)}</p>
     ${feedback.corrections.length ? `<span class="feedback-caption">${actualCorrections.length ? "TRY SAYING" : "ANOTHER WAY TO SAY IT"}</span><p class="corrected" lang="fr">${escape(feedback.corrected)}</p>${feedback.corrections.map((correction) => `<p class="explanation">${correction.kind === "optional" ? "<strong>Optional:</strong> " : ""}${escape(correction.explanation)}</p>`).join("")}<button class="text-button correction-audio" data-action="play" data-kind="correction" data-id="${attempt.id}" ${audioLoading ? "disabled" : ""}>${icon("volume")}${audioLoading === attempt.id ? "Loading…" : playing === attempt.id ? "Pause correction" : "Listen to correction"}</button>` : ""}
+    ${suggestions.length ? `<details id="response-suggestions-${escape(attempt.id)}" class="response-suggestions"><summary><span>Ideas for your next try · ${escape(session?.lesson.cefr ?? "")}</span><span class="suggestions-toggle" aria-hidden="true"></span></summary><p class="muted">Optional words and phrases, not mistakes. Use any that fit your meaning, or continue as you are.</p><ul>${suggestions.map((item) => `<li><strong lang="fr">${escape(item.word)}</strong> <span class="muted">· ${escape(item.kind)}</span><p>${escape(item.meaning)}</p><p lang="fr" class="suggestion-example">${escape(item.example)}</p></li>`).join("")}</ul></details>` : ""}
     ${actionable ? `<div class="feedback-actions"><button class="secondary small" data-action="retry" ${disabled()}>${icon("refresh")} ${qa ? "Redo answer" : "Try again"}</button><button class="primary small" data-action="continue" data-id="${attempt.id}" ${disabled()}>${qa ? "Accept & finish" : "Continue"} ${icon("arrow")}</button></div>` : ""}
   </div>`;
 }
@@ -448,7 +479,7 @@ function modal(): string {
       ${lessonFocus(briefing, "briefing-focus")}<div class="briefing-settings"><span>${icon("spark")}${escape(selectedModel)}</span><span>${icon("volume")}${speed}× playback</span><span>${singleAnswer(briefing) ? "2–3 minute answer" : "5–10 minutes"}</span></div><p class="privacy-note">Your audio and conversation text${briefing.image ? ", plus this task photo," : ""} are sent to OpenAI when you use AI features. Text history stays in this local app; recordings are not saved by the backend. Provider retention policies apply.</p>${!config?.configured ? '<p class="setup-notice">Add OPENAI_API_KEY to the root .env file and restart the backend to begin.</p>' : ""}<p class="muted pilot-note">${escape(briefing.review_status)}</p><button class="primary modal-start" data-action="start" ${!config?.configured || busy ? "disabled" : ""}>${busy ? escape(busy) : "Let's talk"} ${icon("arrow")}</button>${errorMessage ? `<p class="modal-error" role="alert">${escape(errorMessage)}</p>` : ""}</dialog>`;
   }
   if (settingsOpen) {
-    return `<dialog id="modal" aria-labelledby="modal-title"><button class="icon-button modal-close" data-action="close-modal" aria-label="Close preferences">${icon("close")}</button><span class="modal-symbol">${icon("settings")}</span><h2 id="modal-title">Your pace. Your space.</h2><p>Choose the AI model in the header before starting a new lesson. Existing conversations keep their original model.</p><h3>Listening speed</h3><p>Use the header's speed control anytime. Playback changes immediately, without changing your lesson difficulty or recording speed. Your choice is remembered on this device.</p><h3>Privacy & storage</h3><p>Conversation text and progress are stored in the local SQLite database. Audio is sent to OpenAI for transcription, then discarded by this server. Speech is AI-generated. OpenAI's retention policies apply.</p><p>Delete individual conversations from My progress. Browser preferences stay on this device. Accounts keep practice private, but public hosting is not enabled.</p><h3>About this pilot</h3><p>Three A1 conversations and 75 A2 conversations are available, plus 12 starter tasks and 10 focused A2 gap-practice tasks. Use Words during a conversation for local language suggestions. Educator review is pending. AI feedback can be wrong and does not certify your CEFR level.</p></dialog>`;
+    return `<dialog id="modal" aria-labelledby="modal-title"><button class="icon-button modal-close" data-action="close-modal" aria-label="Close preferences">${icon("close")}</button><span class="modal-symbol">${icon("settings")}</span><h2 id="modal-title">Your pace. Your space.</h2><p>Choose the AI model in the header before starting a new lesson. Existing conversations keep their original model.</p><h3>Listening speed</h3><p>Use the header's speed control anytime. Playback changes immediately, without changing your lesson difficulty or recording speed. Your choice is remembered on this device.</p><h3>Privacy & storage</h3><p>Conversation text and progress are stored in the local SQLite database. Audio is sent to OpenAI for transcription, then discarded by this server. Speech is AI-generated. OpenAI's retention policies apply.</p><p>Delete individual conversations from My progress. Browser preferences stay on this device. Accounts keep practice private, but public hosting is not enabled.    </p><h3>About this pilot</h3><p>Three A1 conversations and 100 A2 conversations are available, plus 12 starter tasks and 10 focused A2 gap-practice tasks. Each A2 level includes a vocabulary practice. Use Words during a conversation for local language suggestions. Educator review is pending. AI feedback can be wrong and does not certify your CEFR level.</p></dialog>`;
   }
   return "";
 }
@@ -472,12 +503,14 @@ function render(): void {
     ${errorMessage ? `<div class="error-banner" role="alert"><span>${escape(errorMessage)}</span><button class="text-button" data-action="dismiss-error">Dismiss</button></div>` : ""}
     ${storageWarning ? '<div class="setup-banner">Browser preferences cannot be saved. Your conversations are still stored by the backend.</div>' : ""}
     ${config && !config.configured ? '<div class="setup-banner">Your space is ready. Add an OpenAI API key to the root .env file and restart the backend to start a real conversation.</div>' : ""}
-    ${session ? '<div class="conversation-layout"><div class="conversation-main">' : ""}
-    <div class="workspace">${session ? conversationView() : view === "path" ? pathView() : view === "progress" ? progressView() : home()}</div>
-    ${session || view === "home" ? composer() : '<footer class="page-footer">Made for the joy of finding your words.</footer>'}
-    ${session ? `</div>${recommendationPanel()}</div>` : ""}
+    ${session || livePilot ? '<div class="conversation-layout"><div class="conversation-main">' : ""}
+    <div class="workspace">${livePilot ? '<div id="live-workspace"></div>' : session ? conversationView() : view === "path" ? pathView() : view === "progress" ? progressView() : home()}</div>
+    ${!livePilot && (session || view === "home") ? composer() : '<footer class="page-footer">Made for the joy of finding your words.</footer>'}
+    ${session || livePilot ? `</div>${recommendationPanel()}</div>` : ""}
   </main>${modal()}`;
   const updatedScroll = root.querySelector(".workspace");
+  const liveHost = root.querySelector<HTMLElement>("#live-workspace");
+  if (livePilot && liveHost) live.show(liveHost, livePilot);
   expanded.forEach((id) => {
     const detail = document.getElementById(id);
     if (detail instanceof HTMLDetailsElement) detail.open = true;
@@ -523,6 +556,7 @@ function discardRecording(): void {
 }
 
 function setSession(next: Session): void {
+  if (livePilot) { live.leave(); livePilot = null; }
   if (session?.id !== next.id || session.history_version !== next.history_version) {
     continueRequests.clear();
     pendingRequest = crypto.randomUUID();
@@ -589,6 +623,7 @@ async function playAudio(kind: string, id: string): Promise<void> {
     else player.src = source;
     player.playbackRate = speed;
     player.preservesPitch = true;
+    await preparePlayback();
     await player.play();
     playing = id;
   } catch (error) {
@@ -608,6 +643,8 @@ player.addEventListener("error", () => {
 });
 
 function clearAccountState(): void {
+  live.leave();
+  livePilot = null;
   recorder.cancel();
   if (clock) clearInterval(clock);
   clock = null;
@@ -664,6 +701,7 @@ async function unlockAudio(): Promise<void> {
   const url = URL.createObjectURL(new Blob([buffer], { type: "audio/wav" }));
   try {
     player.src = url;
+    await preparePlayback();
     await player.play();
     player.pause();
   } catch (error) {
@@ -689,6 +727,8 @@ async function sendRecording(): Promise<void> {
 }
 
 function navigate(next: "home" | "path" | "progress"): void {
+  live.leave();
+  livePilot = null;
   stopAudio();
   discardRecording();
   session = null;
@@ -708,7 +748,7 @@ root.addEventListener("click", async (event) => {
   const action = target.dataset.action;
   const id = target.dataset.id ?? "";
   if (action === "menu") { mobileOpen = !mobileOpen; render(); return; }
-  if (action === "support" && session) {
+  if (action === "support" && (session || livePilot)) {
     supportOpen = !supportOpen;
     render();
     document.getElementById(supportOpen ? "support-close" : "support-toggle")?.focus({ preventScroll: true });
@@ -741,6 +781,7 @@ root.addEventListener("click", async (event) => {
     errorMessage = "";
     render();
   } else if (action === "logout") {
+    if (livePilot) { await live.end(); live.leave(); livePilot = null; }
     await run("Signing out…", async () => {
       await post<void>("/auth/logout");
       clearAccountState();
@@ -755,10 +796,19 @@ root.addEventListener("click", async (event) => {
     });
   } else if (action === "home" || action === "path" || action === "progress") {
     event.preventDefault();
+    if (livePilot) { live.leave(); livePilot = null; }
     await run("Updating your progress…", async () => {
       await refreshHistory();
       navigate(action);
     });
+  } else if (action === "live") {
+    const pilot = curriculum?.live_pilots?.find(item => item.id === id);
+    if (!pilot) { errorMessage = "This live scenario is unavailable."; render(); return; }
+    stopAudio();
+    session = null;
+    livePilot = pilot;
+    mobileOpen = false;
+    render();
   } else if (action === "category") {
     const category = categories.find((item) => item.id === id);
     const level = Number(target.dataset.level);

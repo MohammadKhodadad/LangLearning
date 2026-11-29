@@ -117,11 +117,13 @@ Use **25 app levels per CEFR band**, meeting the proposed 20-30 range:
 | C1 | 101-125 | Communicate flexibly, precisely, and appropriately across demanding situations. |
 | C2 | 126-150 | Handle nuance, implicit meaning, register, and complex discussion with high precision. |
 
-Each app level contains **three conversation lessons**:
+The baseline for each app level is **three conversation lessons**:
 
 1. **Guided practice:** Model phrases, hints, and a narrow task.
 2. **Scenario practice:** A realistic task with less support.
 3. **Transfer challenge:** A new variation demonstrating the same skills independently.
+
+A2 also has one **Vocabulary practice** conversation at each of its 25 levels, for 100 conversations in total. These 25 additional lessons introduce thematic vocabulary in small groups with contextual verb examples and review, while preserving the original level IDs and saved practices. The current A2 inventory is 780 distinct lexical targets across 119 tasks; 125 verb lemmas have examples in the new lessons. Vocabulary practices require five accepted replies and three communication goals, not recitation of every word. Counts describe draft content, not vocabulary mastery or complete CEFR coverage; educator review remains pending.
 
 The complete roadmap therefore contains **150 levels and 450 lessons**, not 450 lessons to generate and ship immediately.
 
@@ -568,7 +570,9 @@ Do not add real-time infrastructure merely to meet an unmeasured latency assumpt
 
 ## 12. Current implementation checkpoint
 
-The current development slice includes the responsive chat shell, a model allowlist picker, independent playback-speed control, SQLite session history, three original A1 level-1 lessons, and the complete 25-level A2 draft practice band (75 lessons at app levels 26-50). The recording/transcription/feedback/retry/continue pipeline is implemented with explicit provider errors and offline test fixtures.
+The current development slice includes the responsive chat shell, a model allowlist picker, independent playback-speed control, SQLite session history, three original A1 level-1 lessons, and the complete 25-level A2 draft practice band (100 conversation lessons at app levels 26-50). The recording/transcription/feedback/retry/continue pipeline is implemented with explicit provider errors and offline test fixtures.
+
+An optional live pilot provides one original role-play at every A2 level (26–50), for 25 scenarios, through native browser WebRTC and the OpenAI Realtime API. Café ordering (level 28) and hotel check-in (level 37) retain their original IDs; the remaining contexts follow the A2 vocabulary themes. It uses scenario-specific A2 instructions, semantic turn detection, interruption support, spoken correction/repetition, mute/repeat/end controls and an optional in-page transcript. The existing collapsible Words panel is available before and during calls, reusing authored vocabulary/level support with meanings and French examples; opening it requires no model call and does not restart live media. Authentication/CSRF protect call creation and hangup; calls are limited to one per account and ten minutes. This pilot intentionally stays outside saved turn-based history and graded task completion until trusted live assessment/persistence is designed. No additional frontend runtime dependencies are required; provider cost, access and retention apply. Scenario coverage is not exhaustive CEFR certification.
 
 The homepage also supports starting a topic conversation at a selected CEFR practice level, independently of the curriculum. Accepted learner messages can be edited or redone, and coach messages can be regenerated with easier/harder difficulty and custom guidance. Revisions replace the selected point onward instead of creating branches. Retained accepted responses determine recalculated objectives; earlier retry history is preserved. Failed replacement generation leaves the original conversation intact, and history-version guards reject stale submissions.
 

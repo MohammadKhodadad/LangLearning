@@ -65,6 +65,7 @@ export interface Feedback {
     kind: "grammar" | "vocabulary" | "optional";
   }[];
   demonstrated: string[];
+  suggestions?: Recommendation[];
   speaking?: {
     level_comparison: string;
     strengths: string;
@@ -131,6 +132,7 @@ export interface Config {
 }
 
 export interface Curriculum {
+  live_pilots?: import("./live").LivePilot[];
   lessons: Lesson[];
   sessions: SessionSummary[];
   bands: string[];

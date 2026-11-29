@@ -55,6 +55,19 @@ class TaskProgressTests(unittest.TestCase):
         self.assertFalse(task_progress(lesson, self.goals[:2], 1).complete)
         self.assertTrue(task_progress(lesson, self.goals, 1).complete)
 
+    def test_new_vocabulary_practice_requires_five_replies_without_replacing_old_progress(self):
+        vocabulary = self.lessons["fr-a2-01-vocabulary"]
+        goals = [goal.id for goal in vocabulary.objectives]
+        self.assertFalse(task_progress(vocabulary, goals, 4).complete)
+        self.assertTrue(task_progress(vocabulary, goals, 5).complete)
+        original = self.lessons["fr-a2-01-guided"]
+        practice = self.practice(3, [goal.id for goal in original.objectives])
+        practice.lesson = original
+        self.storage.save(practice)
+        progress = self.storage.task_progress(self.lessons)
+        self.assertTrue(progress[original.id].complete)
+        self.assertEqual(progress[vocabulary.id].percent, 0)
+
     def test_best_single_practice_does_not_combine_disjoint_goals(self):
         self.storage.save(self.practice(6, self.goals[:1]))
         self.storage.save(self.practice(6, self.goals[1:]))

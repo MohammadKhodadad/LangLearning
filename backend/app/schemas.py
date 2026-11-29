@@ -120,6 +120,7 @@ class Feedback(StrictModel):
     corrections: list[Correction] = Field(max_length=2)
     demonstrated: list[str]
     speaking: SpeakingReview | None = None
+    suggestions: list[Recommendation] = Field(default_factory=list, max_length=3)
 
 
 class ExtendedFeedback(Feedback):

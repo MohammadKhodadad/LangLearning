@@ -12,8 +12,13 @@ from backend.tests.test_conversation import ROOT
 
 class CurriculumTests(unittest.TestCase):
     def test_a2_has_three_distinct_practice_modes_in_all_25_levels(self):
+        original_ids = {
+            lesson["id"] for lesson in json.loads(
+                (ROOT / "curriculum" / "fr" / "a2" / "lessons.json").read_text(encoding="utf-8")
+            )
+        }
         lessons = [lesson for lesson in load_lessons(ROOT / "curriculum").values()
-                   if lesson.cefr == "A2" and lesson.category == "conversation"]
+                   if lesson.id in original_ids]
         levels = defaultdict(list)
         for lesson in lessons:
             levels[lesson.level].append(lesson)
@@ -33,6 +38,41 @@ class CurriculumTests(unittest.TestCase):
         challenges = [lesson for lesson in lessons if "Review checkpoint" in lesson.subtitle]
         self.assertEqual({lesson.level for lesson in challenges}, {30, 35, 40, 45, 50})
         self.assertTrue(all(len(lesson.objectives) >= 4 for lesson in challenges))
+
+    def test_vocabulary_expansion_adds_one_lesson_per_level_and_many_new_words(self):
+        catalog = load_lessons(ROOT / "curriculum")
+        raw = json.loads((ROOT / "curriculum" / "fr" / "a2" / "vocabulary-lessons.json").read_text(encoding="utf-8"))
+        new_ids = {lesson["id"] for lesson in raw}
+        self.assertEqual(len(raw), 25)
+        self.assertEqual(len(new_ids), 25)
+        self.assertEqual({lesson["level"] for lesson in raw}, set(range(26, 51)))
+        words = {item.word.casefold() for lesson in catalog.values()
+                 if lesson.cefr == "A2" for item in lesson.vocabulary}
+        previous = {item.word.casefold() for lesson in catalog.values()
+                    if lesson.cefr == "A2" and lesson.id not in new_ids for item in lesson.vocabulary}
+        self.assertGreaterEqual(len(words), 750)
+        self.assertGreaterEqual(len(words - previous), 450)
+        verb_lemmas = {item["word"] for lesson in raw for item in lesson["vocabulary"][:5]}
+        self.assertGreaterEqual(len(verb_lemmas), 100)
+        with gzip.open(ROOT / "resources" / "french" / "lexique-4.15.tsv.gz", "rt", encoding="utf-8-sig") as source:
+            verbs = {row["4_Lemme"] for row in csv.DictReader(source, delimiter="\t") if row["5_Cgram"] == "VER"}
+        self.assertFalse(verb_lemmas - verbs)
+        for lesson in raw:
+            loaded = catalog[lesson["id"]]
+            self.assertEqual(loaded.category, "conversation")
+            self.assertEqual(loaded.type, "Vocabulary practice")
+            self.assertEqual(loaded.minimum_replies, 5)
+            self.assertGreaterEqual(len(lesson["vocabulary"]), 24)
+            self.assertGreaterEqual(len(lesson["recommendations"]), 8)
+            self.assertEqual(len(loaded.objectives), 3)
+            self.assertTrue(loaded.grammar and loaded.phrases and loaded.source_urls)
+            self.assertIn("Revisit a few words", loaded.scenario)
+            self.assertIn("Do not recite all 24", loaded.scenario)
+            self.assertIn("Accept valid synonyms", loaded.scenario)
+            original = catalog[f"fr-a2-{loaded.level - 25:02d}-guided"]
+            self.assertEqual(loaded.unit_title, original.unit_title)
+        self.assertEqual(sum(lesson.cefr == "A2" and lesson.category == "conversation"
+                             for lesson in catalog.values()), 100)
 
     def test_target_vocabulary_exists_in_the_local_lexical_reference(self):
         with gzip.open(ROOT / "resources" / "french" / "lexique-4.15.tsv.gz", "rt", encoding="utf-8-sig") as source:

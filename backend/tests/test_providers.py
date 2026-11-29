@@ -7,7 +7,7 @@ import httpx
 
 from backend.app.providers import OpenAIProvider, ProviderError
 from backend.app.schemas import Attempt, Message, Reply, Session
-from backend.app.curriculum import load_lessons
+from backend.app.curriculum import load_lessons, topic_lesson
 from backend.tests.test_conversation import ROOT
 
 
@@ -82,6 +82,106 @@ class ProviderTests(unittest.IsolatedAsyncioTestCase):
         ))
         with self.assertRaises(ProviderError):
             await self.provider.feedback(self.session, "Bonjour")
+
+    async def test_conversation_and_topic_feedback_offer_optional_level_matched_words(self):
+        calls = []
+        suggestions = [
+            {"word": "parce que", "kind": "connector", "meaning": "because; give a reason",
+             "example": "J'aime le café parce que c'est bon."},
+            {"word": "souvent", "kind": "adverb", "meaning": "often",
+             "example": "Je bois souvent du café."},
+        ]
+        text = "J'aime le café."
+
+        def handler(request):
+            body = json.loads(request.content)
+            calls.append(body)
+            instruction = body["messages"][-1]["content"]
+            self.assertIn(f"learner's {self.session.lesson.cefr} level", instruction)
+            self.assertIn("even if coaching preferences ask for harder language", instruction)
+            self.assertIn("Offer them even when the response is already correct", instruction)
+            self.assertIn("do not insert these suggestions into it", instruction)
+            self.assertIn("suggestions", body["response_format"]["json_schema"]["schema"]["required"])
+            self.assertGreater(body["max_completion_tokens"], 700)
+            result = {"encouragement": "A clear preference.", "corrected": text,
+                      "corrections": [], "demonstrated": [], "speaking": None,
+                      "suggestions": suggestions}
+            return httpx.Response(200, json={"choices": [{"message": {"content": json.dumps(result)}}]})
+
+        self.transport(handler)
+        self.session.coach_settings.difficulty = "harder"
+        for lesson in (load_lessons(ROOT / "curriculum")["fr-a2-01-guided"],
+                       topic_lesson("Coffee", "A1")):
+            with self.subTest(lesson=lesson.id):
+                self.session.lesson = lesson
+                feedback = await self.provider.feedback(self.session, text)
+                self.assertEqual([item.model_dump() for item in feedback.suggestions], suggestions)
+                self.assertEqual(feedback.corrected, text)
+                self.assertEqual(feedback.corrections, [])
+                self.assertEqual(feedback.demonstrated, [])
+                self.assertIsNone(feedback.speaking)
+        self.assertEqual(len(calls), 2)
+
+    async def test_grammar_check_is_required_before_praise_for_conversation_and_qa(self):
+        for lesson_id in ("fr-a2-03-guided", "fr-a2-01-qa"):
+            self.session.lesson = load_lessons(ROOT / "curriculum")[lesson_id]
+
+            def handler(request):
+                body = json.loads(request.content)
+                policy = body["messages"][0]["content"]
+                instruction = body["messages"][-1]["content"]
+                self.assertIn("Clear meaning does not make incorrect grammar acceptable", policy)
+                self.assertIn("not whether you flag it", policy)
+                self.assertIn("Before praise or optional ideas, check every clause", instruction)
+                self.assertIn("kind 'grammar'", instruction)
+                self.assertIn("Never hide it", instruction)
+                self.assertIn("Accept grammatical spoken French", instruction)
+                self.assertIn("missing written accents", instruction)
+                result = {
+                    "encouragement": "Your preference is clear; adjust the relative clause.",
+                    "corrected": "Je préfère un endroit qui est animé.",
+                    "corrections": [{
+                        "original": "quelque part ce qui est animé",
+                        "corrected": "un endroit qui est animé",
+                        "explanation": "Use a noun for the place and qui to describe it.",
+                        "kind": "grammar",
+                    }],
+                    "demonstrated": [], "suggestions": [],
+                }
+                if self.session.lesson.single_answer:
+                    result["speaking"] = {
+                        "level_comparison": "Your preference is clear at A2; fix the relative clause.",
+                        "strengths": "You expressed a preference.",
+                        "next_steps": ["Use un endroit qui to describe the place."],
+                        "upgrades": [], "connectors": [],
+                    }
+                return httpx.Response(200, json={"choices": [{"message": {"content": json.dumps(result)}}]})
+
+            with self.subTest(lesson=lesson_id):
+                await self.provider.close()
+                self.transport(handler)
+                feedback = await self.provider.feedback(
+                    self.session, "Je préfère quelque part ce qui est animé.",
+                )
+                self.assertEqual(feedback.corrections[0].kind, "grammar")
+                self.assertEqual(feedback.suggestions, [])
+
+    async def test_too_many_feedback_suggestions_are_retried(self):
+        calls = []
+        item = {"word": "aussi", "kind": "adverb", "meaning": "also",
+                "example": "J'aime aussi le thé."}
+
+        def handler(request):
+            calls.append(request)
+            result = {"encouragement": "Clear.", "corrected": "J'aime le café.",
+                      "corrections": [], "demonstrated": [],
+                      "suggestions": [item] * (4 if len(calls) == 1 else 2)}
+            return httpx.Response(200, json={"choices": [{"message": {"content": json.dumps(result)}}]})
+
+        self.transport(handler)
+        feedback = await self.provider.feedback(self.session, "J'aime le café.")
+        self.assertEqual(len(feedback.suggestions), 2)
+        self.assertEqual(len(calls), 2)
 
     async def test_provider_errors_do_not_expose_raw_response_or_key(self):
         self.transport(lambda request: httpx.Response(401, text="sensitive provider detail"))

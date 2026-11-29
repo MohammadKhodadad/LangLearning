@@ -110,8 +110,9 @@ class ApiTests(unittest.TestCase):
     def test_a2_catalog_and_saved_language_focus_are_available(self):
         catalog = self.client.get("/api/curriculum").json()
         a2 = [lesson for lesson in catalog["lessons"] if lesson["cefr"] == "A2" and lesson["category"] == "conversation"]
-        self.assertEqual(len(a2), 75)
-        for lesson_id in ("fr-a2-01-guided", "fr-a2-10-challenge", "fr-a2-25-challenge"):
+        self.assertEqual(len(a2), 100)
+        for lesson_id in ("fr-a2-01-guided", "fr-a2-10-challenge", "fr-a2-25-challenge",
+                          "fr-a2-01-vocabulary", "fr-a2-25-vocabulary"):
             response = self.client.post("/api/sessions", json={
                 "request_id": str(uuid4()), "lesson_id": lesson_id, "model": MODELS[0],
             })
@@ -127,7 +128,44 @@ class ApiTests(unittest.TestCase):
             self.assertEqual(result.status_code, 200, result.text)
             self.assertEqual(len(result.json()["messages"]), 1)
             self.assertTrue(result.json()["attempts"][0]["feedback"])
+            if lesson_id.endswith("-vocabulary"):
+                self.assertEqual(restored["lesson"]["minimum_replies"], 5)
+                self.assertGreaterEqual(len(restored["lesson"]["vocabulary"]), 24)
+                self.assertGreaterEqual(len(restored["lesson"]["recommendations"]), 8)
 
+    def test_live_pilots_are_separate_and_creation_requires_auth_and_csrf(self):
+        catalog = self.client.get("/api/curriculum").json()
+        self.assertEqual(len(catalog["live_pilots"]), 25)
+        self.assertEqual({p["level"] for p in catalog["live_pilots"]}, set(range(26, 51)))
+        self.assertEqual(len({p["id"] for p in catalog["live_pilots"]}), 25)
+        self.assertFalse({p["id"] for p in catalog["live_pilots"]} & set(catalog["task_progress"]))
+        for pilot in catalog["live_pilots"]:
+            self.assertEqual(pilot["cefr"], "A2")
+            support = pilot["support"]
+            self.assertEqual(support["scope"], "Scenario and level support")
+            self.assertEqual({item["kind"] for item in support["items"]}, {
+                "verb", "noun", "adjective", "adverb", "connector", "expression",
+            })
+            self.assertTrue(all(item["word"] and item["meaning"] and item["example"]
+                                for item in support["items"]))
+            keys = [(item["kind"], item["word"].casefold()) for item in support["items"]]
+            self.assertEqual(len(keys), len(set(keys)))
+            self.assertNotIn("scenario", pilot)
+        cafe = next(p for p in catalog["live_pilots"] if p["id"] == "fr-a2-live-cafe")
+        hotel = next(p for p in catalog["live_pilots"] if p["id"] == "fr-a2-live-hotel")
+        self.assertEqual((cafe["level"], hotel["level"]), (28, 37))
+        self.assertIn("à emporter", {item["word"] for item in cafe["support"]["items"]})
+        first = next(p for p in catalog["live_pilots"] if p["level"] == 26)
+        last = next(p for p in catalog["live_pilots"] if p["level"] == 50)
+        self.assertIn("club", {item["word"] for item in first["support"]["items"]})
+        self.assertNotEqual(first["support"]["items"], last["support"]["items"])
+        self.assertEqual(self.provider.reply_count, 0)
+        offer = {"pilot_id": "fr-a2-live-cafe", "sdp": "v=0\r\nfixture"}
+        self.assertEqual(self.client.post("/api/live-calls", json={**offer, "sdp": "invalid"}).status_code, 422)
+        self.client.headers.pop("X-CSRF-Token")
+        self.assertEqual(self.client.post("/api/live-calls", json=offer).status_code, 403)
+        self.client.cookies.clear()
+        self.assertEqual(self.client.post("/api/live-calls", json=offer).status_code, 401)
     def test_task_photo_and_progress_catalog_require_authentication(self):
         catalog = self.client.get("/api/curriculum").json()
         self.assertEqual(set(catalog["task_progress"]), {lesson["id"] for lesson in catalog["lessons"]})

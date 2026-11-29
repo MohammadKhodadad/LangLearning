@@ -110,6 +110,28 @@ class ConversationTests(unittest.IsolatedAsyncioTestCase):
         self.assertFalse(advanced.attempts[0].accepted)
         self.assertTrue(advanced.attempts[1].accepted)
 
+    async def test_optional_suggestions_survive_retry_and_restore_without_awarding_goals(self):
+        feedback = Feedback.model_validate({
+            "encouragement": "Clear.", "corrected": "Bonjour.", "corrections": [],
+            "demonstrated": [], "suggestions": [
+                {"word": "aussi", "kind": "adverb", "meaning": "also",
+                 "example": "J'aime aussi le café."},
+            ],
+        })
+        self.provider.feedback = AsyncMock(side_effect=[
+            feedback, feedback.model_copy(update={"suggestions": []}),
+        ])
+        first = await self.submit("Bonjour.")
+        retried = await self.submit("Bonjour, je m'appelle Jo.")
+        restored = self.engine.get(retried.id)
+        self.assertEqual(restored.attempts[0].feedback.suggestions, feedback.suggestions)
+        self.assertEqual(restored.attempts[1].feedback.suggestions, [])
+        self.assertEqual(restored.achieved, [])
+        self.assertEqual(restored.turn, 0)
+        legacy = first.model_dump()
+        del legacy["attempts"][0]["feedback"]["suggestions"]
+        self.assertEqual(Session.model_validate(legacy).attempts[0].feedback.suggestions, [])
+
     async def test_continue_is_idempotent_after_database_reload(self):
         submitted = await self.submit()
         request_id = str(uuid4())

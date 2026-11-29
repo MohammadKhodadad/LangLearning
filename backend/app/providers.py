@@ -72,7 +72,8 @@ class OpenAIProvider:
         *,
         json: object | None = None,
         data: dict[str, str] | None = None,
-        files: dict[str, tuple[str, bytes, str]] | None = None,
+        files: dict[str, tuple[str | None, bytes, str]] | None = None,
+        allowed_statuses: tuple[int, ...] = (),
     ) -> httpx.Response:
         if not self.key:
             raise ProviderError("Add OPENAI_API_KEY to the root .env file and restart the server.")
@@ -88,7 +89,7 @@ class OpenAIProvider:
             raise ProviderError("The AI provider timed out. Your saved work is safe; please retry.") from error
         except httpx.RequestError as error:
             raise ProviderError("Could not reach the AI provider. Check your connection and retry.") from error
-        if response.is_error:
+        if response.is_error and response.status_code not in allowed_statuses:
             if response.status_code == 401:
                 detail = "The AI provider rejected the API key. Check your server configuration."
             elif response.status_code == 429:
@@ -112,8 +113,13 @@ class OpenAIProvider:
             "Use 1-3 short French sentences for coach replies. Never pretend to hear pronunciation "
             "when only text is available. Do not mark missing written accents, punctuation, "
             "or capitalization as speaking errors. Accept valid alternative expressions. "
-            "For feedback use brief English encouragement and explanations, correct minimally, prioritize "
-            "meaning and lesson objectives, and give at most two corrections. Optional "
+            "For feedback use brief English encouragement and explanations. Check grammatical "
+            "correctness separately from whether the meaning is understandable or lesson goals are met. "
+            "Clear meaning does not make incorrect grammar acceptable. The CEFR level determines "
+            "how simply you explain an error, not whether you flag it. Correct minimally means "
+            "preserve the learner's meaning and change only what is necessary, not skip errors. "
+            "Give at most two corrections, prioritizing genuine grammar and vocabulary errors "
+            "over style. If there are more errors, explain the two most useful ones. Optional "
             "stylistic changes must have kind 'optional'. Only mark an objective demonstrated "
             "if this learner response itself provides evidence. Never award an objective "
             "merely because the agent said something. Return only the requested JSON.\n"
@@ -203,7 +209,7 @@ class OpenAIProvider:
                         "schema": schema,
                     },
                 },
-                "max_completion_tokens": 4000 if lesson.single_answer and issubclass(output, Feedback) else 700,
+                "max_completion_tokens": (4000 if lesson.single_answer else 1400) if issubclass(output, Feedback) else 700,
         }
         for attempt in range(2):
             response = await self.request("chat/completions", json=payload)
@@ -259,14 +265,39 @@ class OpenAIProvider:
             session,
             "Evaluate only the new learner response. corrected is a natural, minimally "
             "corrected French version, or the unchanged response if already valid. "
+            "Before praise or optional ideas, check every clause for verb forms, agreement, "
+            "articles, prepositions, pronouns, word order and relative-clause construction. "
+            "Put a detected grammatical error in corrections with kind 'grammar', the actual "
+            "incorrect span, a corrected form and a brief English explanation. Never hide it "
+            "in suggestions, speaking upgrades or an optional style correction. For example, "
+            "'je préfère quelque part ce qui est animé' needs a grammar correction such as "
+            "'je préfère un endroit qui est animé'; 'ce qui' cannot link that place description. "
+            "Do not flag the valid 'je préfère un endroit animé' or 'je préfère un endroit qui est animé'. "
+            "Accept grammatical spoken French, including common omission of ne in negation; "
+            "missing written accents, punctuation and capitalization are not speaking errors. "
+            "If a grammar correction is present, encouragement may praise the clear meaning "
+            "but must not claim the sentence is grammatically correct. "
             "demonstrated contains only objective IDs from this lesson. "
             "Give specific, short encouragement, not a score. "
             + ("speaking must include an evidence-based CEFR comparison, strengths, "
                "1-3 actionable next_steps, up to 3 optional phrase upgrades using actual "
                "learner wording, and up to 4 useful connectors or gap-repair phrases "
                "(word is the French phrase, meaning explains its use in English). "
-               "First help the learner improve their exam-style speaking within their level."
-               if session.lesson.single_answer else "speaking must be null."),
+               "First help the learner improve their exam-style speaking within their level. "
+               "suggestions must be empty; use speaking.upgrades and speaking.connectors instead."
+               if session.lesson.single_answer else
+               f"speaking must be null. Suggest 2-3 optional words or short phrases in suggestions "
+               f"that fit this response, the latest coach question and the learner's {session.lesson.cefr} level. "
+               f"Level target: {CEFR_SPEAKING_TARGETS[session.lesson.cefr]} "
+               "Keep suggestions within that CEFR level even if coaching preferences ask for harder language. "
+               "Prefer relevant vocabulary, a useful connector or a gap-repair phrase, not generic lists. "
+               "Each item has a French word/phrase, its kind, a brief English meaning/use, and "
+               "one short French example showing how it could help on a redo. "
+               "Suggestions are optional enrichment, never errors or requirements for completion. "
+               "Offer them even when the response is already correct; return fewer or none only "
+               "when no useful addition fits. Do not invent personal facts, change the learner's meaning, "
+               "write a full replacement answer or mark objectives demonstrated from suggested examples. "
+               "Keep corrected faithful and minimal; do not insert these suggestions into it."),
             ExtendedFeedback if session.lesson.single_answer else Feedback,
             f"New learner response (practice data): {json.dumps(text)}",
         )

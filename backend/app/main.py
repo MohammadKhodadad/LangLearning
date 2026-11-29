@@ -27,6 +27,7 @@ from .schemas import (
 )
 from .storage import Storage, StorageConflict
 from .support import recommendations_for
+from .live import LiveCalls, LiveOffer, live_catalog
 
 ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
@@ -57,6 +58,7 @@ async def lifespan(app: FastAPI):
     )
     try:
         app.state.provider = provider
+        app.state.live_calls = LiveCalls(provider)
         app.state.conversation = Conversation(
             Storage(Path(os.getenv("DATABASE_PATH", str(ROOT / "data" / "parlons.sqlite3")))),
             provider,
@@ -65,6 +67,7 @@ async def lifespan(app: FastAPI):
         app.state.password_slots = asyncio.Semaphore(2)
         yield
     finally:
+        await app.state.live_calls.close()
         await provider.close()
 
 
@@ -241,7 +244,18 @@ async def curriculum(request: Request):
         "sessions": storage.summaries(),
         "task_progress": storage.task_progress(LESSONS),
         "bands": ["A1", "A2", "B1", "B2", "C1", "C2"],
+        "live_pilots": live_catalog(LESSONS),
     }
+
+
+@app.post("/api/live-calls")
+async def start_live(body: LiveOffer, request: Request):
+    return await request.app.state.live_calls.start(request.state.login.user.id, body)
+
+
+@app.post("/api/live-calls/{call_id}/end", status_code=204)
+async def end_live(call_id: UUID, request: Request):
+    await request.app.state.live_calls.end(request.state.login.user.id, str(call_id))
 
 
 @app.get("/api/images/{image_id}")
