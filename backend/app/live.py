@@ -230,6 +230,14 @@ def live_catalog(lessons: dict[str, Lesson]) -> list[dict]:
 class LiveOffer(StrictModel):
     pilot_id: str
     sdp: str = Field(min_length=1, max_length=65536, pattern=r"^v=0")
+    model: str | None = Field(default=None, min_length=1, max_length=120)
+
+
+def realtime_models() -> list[str]:
+    return list(dict.fromkeys([
+        os.getenv("REALTIME_MODEL", "gpt-realtime"),
+        "gpt-realtime", "gpt-realtime-2.1-mini",
+    ]))
 
 
 @dataclass
@@ -239,10 +247,10 @@ class Call:
     expiry: asyncio.Task[None] | None = None
 
 
-def live_config(pilot: dict) -> dict:
+def live_config(pilot: dict, model: str | None = None) -> dict:
     return {
         "type": "realtime",
-        "model": os.getenv("REALTIME_MODEL", "gpt-realtime"),
+        "model": model if model is not None else os.getenv("REALTIME_MODEL", "gpt-realtime"),
         "output_modalities": ["audio"],
         "max_output_tokens": 600,
         "instructions": (
@@ -258,6 +266,17 @@ def live_config(pilot: dict) -> dict:
             "to continue rather than trap them in endless repetition. Correct one important issue "
             "per turn. Never invent an error, mark a valid alternative wrong, or treat omitted ne "
             "as a speaking error. Do not assess written accents from speech. "
+            "Before saying 'On dit plutôt...' or asking for a corrective retry, identify an actual "
+            "grammar or vocabulary error in what the learner said. Written transcription formatting "
+            "is not a spoken error: ignore punctuation, capitalization, abbreviations and numbers "
+            "written as digits. '6h', '6 h', '6:00' and 'six heures' are equivalent time expressions; "
+            "'5h30', '5 h 30', 'cinq heures trente' and 'cinq heures et demie' are also equivalent. "
+            "The sentence 'La séance à la piscine commence à 6h, alors on peut se retrouver à 5h30.' "
+            "is already correct. Accept it and continue the role-play without a corrective retry. "
+            "Expanding digits into words, changing time notation or preferring an equally valid "
+            "phrase is not a correction. If your proposed correction changes only these things, "
+            "do not present it as an error or request repetition. Genuine grammar errors still need "
+            "correction, for example 'on peut se retrouve' must become 'on peut se retrouver'. "
             "If the learner asks to repeat, repeat your last question or correction without moving on. "
             "They may interrupt you or ask for simpler language. No official CEFR/NCLC score or "
             "guaranteed grammar/ pronunciation assessment. Use invented details for the role-play. "
@@ -288,6 +307,9 @@ class LiveCalls:
         pilot = next((p for p in PILOTS if p["id"] == offer.pilot_id), None)
         if pilot is None:
             raise HTTPException(404, "This live scenario is not available.")
+        model = offer.model if offer.model is not None else os.getenv("REALTIME_MODEL", "gpt-realtime")
+        if model not in realtime_models():
+            raise HTTPException(422, "Choose one of the available live voice models.")
         if owner in self.connecting or any(call.owner == owner for call in self.calls.values()):
             raise HTTPException(409, "End your current live call before starting another.")
         self.connecting.add(owner)
@@ -296,7 +318,7 @@ class LiveCalls:
                 "realtime/calls",
                 files={
                     "sdp": (None, offer.sdp.encode(), "application/sdp"),
-                    "session": (None, json.dumps(live_config(pilot)).encode(), "application/json"),
+                    "session": (None, json.dumps(live_config(pilot, model)).encode(), "application/json"),
                 },
             )
             location = response.headers.get("location", "")

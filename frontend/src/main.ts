@@ -75,10 +75,14 @@ const categories: { id: Lesson["category"] | "live"; label: string }[] = [
   { id: "image-description", label: "Describe a photo" },
   { id: "live", label: "Live conversation" },
 ];
-const live = new LiveConversation(message => { errorMessage = message; render(); });
+const live = new LiveConversation(
+  message => { errorMessage = message; render(); },
+  model => { selectedLiveModel = model; remember("live-model", model); },
+);
 window.addEventListener("pagehide", () => live.leave());
 let livePilot: LivePilot | null = null;
 let selectedModel = preference("model", "");
+let selectedLiveModel = preference("live-model", "");
 let speed = Number(preference("speed", "1"));
 let busy = "";
 let errorMessage = "";
@@ -510,7 +514,7 @@ function render(): void {
   </main>${modal()}`;
   const updatedScroll = root.querySelector(".workspace");
   const liveHost = root.querySelector<HTMLElement>("#live-workspace");
-  if (livePilot && liveHost) live.show(liveHost, livePilot);
+  if (livePilot && liveHost && config) live.show(liveHost, livePilot, config.realtime_models, selectedLiveModel);
   expanded.forEach((id) => {
     const detail = document.getElementById(id);
     if (detail instanceof HTMLDetailsElement) detail.open = true;
@@ -1114,6 +1118,7 @@ async function initialize(): Promise<void> {
     setCsrfToken(account.csrf_token);
     accountReady = true;
     if (!config.models.includes(selectedModel)) selectedModel = config.models[0] ?? "";
+    if (!config.realtime_models.includes(selectedLiveModel)) selectedLiveModel = config.realtime_default_model;
     if (!config.speeds.includes(speed)) speed = 1;
     if (!account.user) return;
     await refreshHistory();

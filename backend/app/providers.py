@@ -211,6 +211,8 @@ class OpenAIProvider:
                 },
                 "max_completion_tokens": (4000 if lesson.single_answer else 1400) if issubclass(output, Feedback) else 700,
         }
+        if session.model == "gpt-6-luna":
+            payload["reasoning_effort"] = "none"
         for attempt in range(2):
             response = await self.request("chat/completions", json=payload)
             try:

@@ -77,6 +77,24 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(progress["accepted_replies"], 1)
         self.assertFalse(progress["complete"])
 
+    def test_budget_models_are_available_and_luna_is_saved_for_new_practice(self):
+        config = self.client.get("/api/config").json()
+        self.assertIn("gpt-6-luna", config["models"])
+        self.assertEqual(config["models"][0], MODELS[0])
+        self.assertIn("gpt-realtime-2.1-mini", config["realtime_models"])
+        self.assertIn(config["realtime_default_model"], config["realtime_models"])
+        response = self.client.post("/api/sessions", json={
+            "request_id": str(uuid4()), "lesson_id": "fr-a1-01-guided", "model": "gpt-6-luna",
+        })
+        self.assertEqual(response.status_code, 200, response.text)
+        current = response.json()
+        self.assertEqual(current["model"], "gpt-6-luna")
+        self.assertEqual(self.client.get(f"/api/sessions/{current['id']}").json()["model"], "gpt-6-luna")
+        invalid = self.client.post("/api/live-calls", json={
+            "pilot_id": "fr-a2-live-cafe", "sdp": "v=0\r\nfixture", "model": "gpt-6-luna",
+        })
+        self.assertEqual(invalid.status_code, 422)
+
     def test_recommendations_are_local_private_and_work_for_legacy_snapshots(self):
         current = self.start()
         route = f"/api/sessions/{current['id']}/recommendations"

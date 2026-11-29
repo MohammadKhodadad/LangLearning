@@ -63,6 +63,27 @@ class LiveTests(unittest.IsolatedAsyncioTestCase):
         result = await self.calls.start("alice", self.offer)
         self.assertIn(result["id"], self.calls.calls)
 
+    async def test_live_model_selection_reaches_provider_and_rejects_text_models(self):
+        for model in ("gpt-6-luna", "unknown-model"):
+            with self.assertRaises(HTTPException) as invalid:
+                await self.calls.start("alice", self.offer.model_copy(update={"model": model}))
+            self.assertEqual(invalid.exception.status_code, 422)
+        self.assertFalse(self.requests)
+        self.assertFalse(self.calls.connecting)
+        for selected in ("gpt-realtime-2.1-mini", None):
+            with self.subTest(model=selected), patch.dict("os.environ", {"REALTIME_MODEL": "custom-realtime"}):
+                send = AsyncMock(return_value=httpx.Response(
+                    201, text="v=0\r\nanswer", headers={"Location": "/v1/realtime/calls/rtc_fixture"},
+                ))
+                with patch.object(self.provider, "request", send):
+                    result = await self.calls.start("alice", self.offer.model_copy(update={"model": selected}))
+                    config = json.loads(send.call_args.kwargs["files"]["session"][1])
+                    self.assertEqual(config["model"], selected or "custom-realtime")
+                    self.assertEqual(config["audio"]["output"]["voice"], "marin")
+                    self.assertIn("Written transcription formatting is not a spoken error", config["instructions"])
+                    await self.calls.end("alice", result["id"])
+                self.assertFalse(self.calls.calls)
+
     async def test_expiry_hangs_up_and_failed_end_retains_retry_handle(self):
         result = await self.calls.start("alice", self.offer)
         task = self.calls.calls[result["id"]].expiry
@@ -95,7 +116,11 @@ class LiveTests(unittest.IsolatedAsyncioTestCase):
                     session_json = self.requests[0].content.decode().split(
                         "Content-Type: application/json\r\n\r\n", 1,
                     )[1].split("\r\n--", 1)[0]
-                    self.assertIn(pilot["scenario"], json.loads(session_json)["instructions"])
+                    instructions = json.loads(session_json)["instructions"]
+                    self.assertIn(pilot["scenario"], instructions)
+                    self.assertIn("Written transcription formatting is not a spoken error", instructions)
+                    self.assertIn("is already correct. Accept it and continue", instructions)
+                    self.assertIn("'on peut se retrouve' must become 'on peut se retrouver'", instructions)
                 finally:
                     await self.calls.end("alice", result["id"])
                 self.assertFalse(self.calls.calls)

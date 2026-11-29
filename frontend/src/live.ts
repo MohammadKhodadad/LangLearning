@@ -11,7 +11,10 @@ export interface LivePilot {
 }
 
 export class LiveConversation {
-  constructor(private onError: (message: string) => void = message => console.error(message)) {}
+  constructor(
+    private onError: (message: string) => void = message => console.error(message),
+    private onModelChange: (model: string) => void = () => {},
+  ) {}
 
   private peer: RTCPeerConnection | null = null;
   private channel: RTCDataChannel | null = null;
@@ -31,11 +34,15 @@ export class LiveConversation {
   private host: HTMLElement | null = null;
   private pilot: LivePilot | null = null;
   private transcriptOpen = false;
+  private models: string[] = [];
+  private model = "";
 
-  show(host: HTMLElement, pilot: LivePilot): void {
+  show(host: HTMLElement, pilot: LivePilot, models: string[], model: string): void {
     this.transcriptOpen = this.host?.querySelector<HTMLDetailsElement>("#live-transcript")?.open ?? this.transcriptOpen;
     this.host = host;
     this.pilot = pilot;
+    this.models = models;
+    this.model = model;
     this.paint();
   }
 
@@ -50,6 +57,12 @@ export class LiveConversation {
       <span class="eyebrow">${escape(this.pilot.cefr)} · LEVEL ${this.pilot.level} · LIVE CONVERSATION</span>
       <h1>${escape(this.pilot.title)}</h1>
       <p>Speak naturally, interrupt when needed, and repeat a corrected phrase before continuing.</p>
+      <label class="live-model-control" for="live-model-select">Live voice model
+        <select id="live-model-select" class="outlined-input" ${this.peer || this.callId ? "disabled" : ""}>
+          ${this.models.map(model => `<option value="${escape(model)}" ${model === this.model ? "selected" : ""}>${escape(model)}${model === "gpt-realtime-2.1-mini" ? " · Lower cost" : ""}</option>`).join("")}
+        </select>
+      </label>
+      <p class="muted">Choose before starting a call. The header model is for turn-based lessons; cheaper models may differ in correction quality. Provider access is required.</p>
       <p class="muted">Microphone audio goes directly to OpenAI while connected. Live audio and transcripts are not saved by this app. This pilot does not count toward task completion. Calls end after 10 minutes; usage is billed by your provider.</p>
       <p role="status">${escape(this.status)}</p>
       ${this.error ? `<p class="error-banner" role="alert">${escape(this.error)}</p>` : ""}
@@ -67,6 +80,17 @@ export class LiveConversation {
     </section>`;
     const updatedHistory = this.host.querySelector(".live-transcript");
     if (updatedHistory) updatedHistory.scrollTop = follow ? updatedHistory.scrollHeight : historyTop;
+    const modelSelect = this.host.querySelector<HTMLSelectElement>("#live-model-select");
+    if (modelSelect) modelSelect.onchange = () => {
+      if (this.peer || this.callId) return;
+      if (!this.models.includes(modelSelect.value)) {
+        this.error = "Choose one of the available live voice models.";
+        this.paint();
+        return;
+      }
+      this.model = modelSelect.value;
+      this.onModelChange(this.model);
+    };
     this.host.querySelectorAll<HTMLButtonElement>("[data-live]").forEach(button => {
       button.onclick = () => {
         const action = button.dataset.live;
@@ -145,6 +169,12 @@ export class LiveConversation {
 
   private async start(): Promise<void> {
     if (this.peer || this.callId || !this.pilot) return;
+    const model = this.model;
+    if (!this.models.includes(model)) {
+      this.error = "Choose one of the available live voice models.";
+      this.paint();
+      return;
+    }
     const generation = ++this.generation;
     this.entries.clear();
     this.transcriptOpen = false;
@@ -206,7 +236,7 @@ export class LiveConversation {
       const sdp = peer.localDescription?.sdp;
       if (!sdp) throw new Error("Could not prepare the live connection.");
       const result = await post<{ id: string; sdp: string; max_seconds: number }>("/live-calls", {
-        pilot_id: this.pilot.id, sdp,
+        pilot_id: this.pilot.id, sdp, model,
       });
       if (generation !== this.generation) {
         await post(`/live-calls/${result.id}/end`);

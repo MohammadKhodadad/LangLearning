@@ -27,7 +27,7 @@ from .schemas import (
 )
 from .storage import Storage, StorageConflict
 from .support import recommendations_for
-from .live import LiveCalls, LiveOffer, live_catalog
+from .live import LiveCalls, LiveOffer, live_catalog, realtime_models
 
 ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
@@ -40,6 +40,7 @@ MODELS = list(dict.fromkeys(
 ))
 if not MODELS:
     raise ValueError("CONVERSATION_MODELS must contain at least one model ID")
+MODELS = list(dict.fromkeys([*MODELS, "gpt-6-luna"]))
 LESSONS = load_lessons(ROOT / "curriculum")
 MAX_AUDIO_BYTES = 10 * 1024 * 1024
 AUDIO_TYPES = {
@@ -229,6 +230,8 @@ async def import_history(request: Request):
 async def config():
     return {
         "models": MODELS,
+        "realtime_models": realtime_models(),
+        "realtime_default_model": os.getenv("REALTIME_MODEL", "gpt-realtime"),
         "speeds": [0.65, 0.8, 1, 1.15],
         "configured": bool(os.getenv("OPENAI_API_KEY", "").strip()),
         "max_recording_seconds": 60,

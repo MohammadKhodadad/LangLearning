@@ -335,6 +335,8 @@ progress::-moz-progress-bar { background: var(--green); }
 .feedback .explanation { color: #8a927c; font-size: 10px; }
 .response-suggestions { margin-top: 16px; overflow-wrap: anywhere; }
 .live-controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0; }
+.live-model-control { display: grid; gap: 8px; max-width: 380px; }
+.live-model-control select { width: 100%; min-width: 0; }
 .live-conversation > details > summary { cursor: pointer; padding: 12px 0; }
 .live-transcript { max-height: 420px; overflow-y: auto; }
 .live-transcript article { padding: 12px; border-bottom: 1px solid #dde3d2; overflow-wrap: anywhere; }

@@ -125,6 +125,8 @@ export interface SessionSummary {
 
 export interface Config {
   models: string[];
+  realtime_models: string[];
+  realtime_default_model: string;
   speeds: number[];
   configured: boolean;
   max_recording_seconds: number;

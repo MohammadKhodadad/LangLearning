@@ -38,6 +38,27 @@ class ProviderTests(unittest.IsolatedAsyncioTestCase):
         self.transport(handler)
         self.assertEqual(await self.provider.reply(self.session), "Bonjour ! Comment ça va ?")
 
+    async def test_luna_uses_non_reasoning_structured_reply_and_feedback(self):
+        self.session.model = "gpt-6-luna"
+        calls = []
+
+        def handler(request):
+            body = json.loads(request.content)
+            self.assertEqual(body["model"], "gpt-6-luna")
+            self.assertEqual(body["reasoning_effort"], "none")
+            self.assertTrue(body["response_format"]["json_schema"]["strict"])
+            calls.append(body)
+            result = {"text": "Bonjour ! Comment ça va ?"} if len(calls) == 1 else {
+                "encouragement": "Your greeting is clear.", "corrected": "Bonjour.",
+                "corrections": [], "demonstrated": [],
+            }
+            return httpx.Response(200, json={"choices": [{"message": {"content": json.dumps(result)}}]})
+
+        self.transport(handler)
+        self.assertEqual(await self.provider.reply(self.session), "Bonjour ! Comment ça va ?")
+        self.assertFalse((await self.provider.feedback(self.session, "Bonjour.")).corrections)
+        self.assertEqual(len(calls), 2)
+
     async def test_a2_language_targets_reach_reply_and_feedback_prompts(self):
         self.session.lesson = load_lessons(ROOT / "curriculum")["fr-a2-07-guided"]
         calls = []
