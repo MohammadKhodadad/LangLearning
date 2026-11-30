@@ -121,6 +121,9 @@ class LiveTests(unittest.IsolatedAsyncioTestCase):
                     self.assertIn("Written transcription formatting is not a spoken error", instructions)
                     self.assertIn("is already correct. Accept it and continue", instructions)
                     self.assertIn("'on peut se retrouve' must become 'on peut se retrouver'", instructions)
+                    self.assertIn("Never replace correct inversion", instructions)
+                    self.assertIn("Never ask the learner to say, remove or change a period", instructions)
+                    self.assertIn("not verbatim matching", instructions)
                 finally:
                     await self.calls.end("alice", result["id"])
                 self.assertFalse(self.calls.calls)
