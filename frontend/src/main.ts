@@ -114,6 +114,8 @@ const supportLoading = new Set<string>();
 const supportErrors = new Map<string, string>();
 const revealed = new Set<string>();
 const player = new Audio();
+const recordingPlayer = new Audio();
+const recordingUrls = new Map<string, string>();
 let playbackContext: AudioContext | null = null;
 const recorder = new VoiceRecorder();
 let unlockingAudio = false;
@@ -330,8 +332,8 @@ function messageView(message: Message): string {
   if (message.role === "user") {
     const attempt = session?.attempts.find((item) => item.id === message.attempt_id);
     const earlier = attempt ? session?.attempts.filter((item) => item.turn === attempt.turn && item.id !== attempt.id) ?? [] : [];
-    return `<article class="message user-message"><span class="message-label">YOU ${attempt?.edited ? "· TRANSCRIPT EDITED" : ""}</span><p lang="fr">${escape(message.text)}</p>${attempt ? feedbackView(attempt, false) : ""}
-      ${earlier.length ? `<details id="earlier-${attempt?.id}" class="earlier-attempts"><summary>${earlier.length} earlier ${earlier.length === 1 ? "attempt" : "attempts"} & feedback</summary>${earlier.map((item) => `<div><p lang="fr">${escape(item.text)}</p>${feedbackView(item, false)}</div>`).join("")}</details>` : ""}${messageTools(message, disabled())}</article>`;
+    return `<article class="message user-message"><span class="message-label">YOU ${attempt?.edited ? "· TRANSCRIPT EDITED" : ""}</span><p lang="fr">${escape(message.text)}</p>${attempt ? recordingAudioView(attempt) + feedbackView(attempt, false) : ""}
+      ${earlier.length ? `<details id="earlier-${attempt?.id}" class="earlier-attempts"><summary>${earlier.length} earlier ${earlier.length === 1 ? "attempt" : "attempts"} & feedback</summary>${earlier.map((item) => `<div><p lang="fr">${escape(item.text)}</p>${recordingAudioView(item)}${feedbackView(item, false)}</div>`).join("")}</details>` : ""}${messageTools(message, disabled())}</article>`;
   }
   const show = revealed.has(message.id);
   return `<article class="message assistant-message"><div class="coach-avatar">${icon("spark")}</div><div class="assistant-content"><span class="message-label">YOUR FRENCH COACH</span>
@@ -341,6 +343,14 @@ function messageView(message: Message): string {
     ${show ? `<p class="transcript" lang="fr">${escape(message.text)}</p>` : ""}
     ${messageTools(message, disabled())}
     </div></article>`;
+}
+
+function recordingAudioView(attempt: Attempt): string {
+  if (!recordingUrls.has(attempt.id)) return "";
+  const active = playing === `recording:${attempt.id}`;
+  return `<button class="voice-bubble recording-audio ${active ? "is-playing" : ""}" data-action="play" data-kind="recording" data-id="${attempt.id}" ${audioLoading ? "disabled" : ""} aria-label="${active ? "Pause your recording" : "Play your recording"}">
+    ${icon(active ? "stop" : "play")}<span class="waveform" aria-hidden="true">${"<i></i>".repeat(25)}</span><span>${active ? "Playing" : "Your recording"} <small>${speed}×</small></span>
+    </button><p class="recording-note">${attempt.edited ? "Original audio · transcript edited. " : ""}Available until you leave this conversation or refresh.</p>`;
 }
 
 function singleAnswer(lesson: Lesson): boolean {
@@ -432,6 +442,7 @@ function conversationView(): string {
     ${lessonFocus(session.lesson, "conversation-focus")}
     <div class="chat-messages">${session.messages.map(messageView).join("")}
       ${pending.map((attempt, index) => `<article class="message user-message pending"><span class="message-label">YOU ${index ? "· RETRY" : ""} ${attempt.edited ? "· TRANSCRIPT EDITED" : ""}</span><p lang="fr">${escape(attempt.text)}</p>
+        ${recordingAudioView(attempt)}
         ${current?.id === attempt.id && session?.status === "active" ? `<button class="transcript-button" data-action="edit" data-id="${attempt.id}" ${disabled()}>That's not what I said</button>` : ""}
         ${editing === attempt.id ? `<form class="edit-form" data-id="${attempt.id}"><label for="edit-text">Correct the transcript</label><textarea id="edit-text" name="transcript" maxlength="${responseLimit()}" required lang="fr">${escape(transcriptDraft)}</textarea><button class="primary small" type="submit" ${disabled()}>Save & check again</button><button class="text-button" type="button" data-action="cancel-edit">Cancel</button></form>` : feedbackView(attempt, current?.id === attempt.id && !retrying && session?.status === "active")}
       </article>`).join("")}
@@ -549,8 +560,20 @@ function scrollBottom(): void {
 
 function stopAudio(): void {
   player.pause();
+  recordingPlayer.pause();
   playing = "";
 }
+
+function clearRecordingAudio(): void {
+  recordingPlayer.pause();
+  recordingPlayer.removeAttribute("src");
+  recordingPlayer.load();
+  if (playing.startsWith("recording:")) playing = "";
+  recordingUrls.forEach(url => URL.revokeObjectURL(url));
+  recordingUrls.clear();
+}
+
+window.addEventListener("pagehide", clearRecordingAudio);
 
 function discardRecording(): void {
   recorded = null;
@@ -561,6 +584,17 @@ function discardRecording(): void {
 
 function setSession(next: Session): void {
   if (livePilot) { live.leave(); livePilot = null; }
+  if (session?.id !== next.id) clearRecordingAudio();
+  else {
+    const retained = new Set(next.attempts.map(attempt => attempt.id));
+    recordingUrls.forEach((url, id) => {
+      if (!retained.has(id)) {
+        if (playing === `recording:${id}`) stopAudio();
+        URL.revokeObjectURL(url);
+        recordingUrls.delete(id);
+      }
+    });
+  }
   if (session?.id !== next.id || session.history_version !== next.history_version) {
     continueRequests.clear();
     pendingRequest = crypto.randomUUID();
@@ -616,12 +650,27 @@ async function run(label: string, task: () => Promise<void>): Promise<void> {
 async function playAudio(kind: string, id: string): Promise<void> {
   if (!session || audioLoading) return;
   const sessionId = session.id;
-  if (playing === id) { stopAudio(); render(); return; }
+  const playbackId = kind === "recording" ? `recording:${id}` : id;
+  if (playing === playbackId) { stopAudio(); render(); return; }
   stopAudio();
   audioLoading = id;
   errorMessage = "";
   render();
   try {
+    if (kind === "recording") {
+      const url = recordingUrls.get(id);
+      if (!url) throw new Error("This recording is no longer available.");
+      recordingPlayer.src = url;
+      recordingPlayer.playbackRate = speed;
+      recordingPlayer.preservesPitch = true;
+      await recordingPlayer.play();
+      if (session?.id !== sessionId || !recordingUrls.has(id)) {
+        recordingPlayer.pause();
+        return;
+      }
+      playing = playbackId;
+      return;
+    }
     const source = `/api/sessions/${sessionId}/audio/${id}?kind=${encodeURIComponent(kind)}`;
     if (player.src === new URL(source, location.href).href) player.currentTime = 0;
     else player.src = source;
@@ -639,6 +688,12 @@ async function playAudio(kind: string, id: string): Promise<void> {
 }
 
 player.addEventListener("ended", () => { playing = ""; render(); });
+recordingPlayer.addEventListener("ended", () => { playing = ""; render(); });
+recordingPlayer.addEventListener("error", () => {
+  playing = "";
+  errorMessage = "Your recording could not be played. Its transcript is still available.";
+  render();
+});
 player.addEventListener("error", () => {
   if (unlockingAudio) return;
   playing = "";
@@ -654,6 +709,7 @@ function clearAccountState(): void {
   clock = null;
   recording = false;
   stopAudio();
+  clearRecordingAudio();
   player.removeAttribute("src");
   player.load();
   discardRecording();
@@ -719,6 +775,8 @@ async function unlockAudio(): Promise<void> {
 async function sendRecording(): Promise<void> {
   if (!session || !recorded) return;
   const sessionId = session.id;
+  const audio = recorded;
+  const attemptId = pendingRequest;
   const form = new FormData();
   form.set("request_id", pendingRequest);
   form.set("turn", String(session.turn));
@@ -728,12 +786,18 @@ async function sendRecording(): Promise<void> {
     setSession(await request<Session>(`/sessions/${sessionId}/attempts/audio`, { method: "POST", body: form }));
     discardRecording();
   });
+  if (session?.id === sessionId && session.attempts.some(attempt => attempt.id === attemptId)
+      && !recordingUrls.has(attemptId)) {
+    recordingUrls.set(attemptId, URL.createObjectURL(audio));
+    render();
+  }
 }
 
 function navigate(next: "home" | "path" | "progress"): void {
   live.leave();
   livePilot = null;
   stopAudio();
+  clearRecordingAudio();
   discardRecording();
   session = null;
   remember(`session-${account.user?.id}`, "");
@@ -809,6 +873,7 @@ root.addEventListener("click", async (event) => {
     const pilot = curriculum?.live_pilots?.find(item => item.id === id);
     if (!pilot) { errorMessage = "This live scenario is unavailable."; render(); return; }
     stopAudio();
+    clearRecordingAudio();
     session = null;
     livePilot = pilot;
     mobileOpen = false;
@@ -976,6 +1041,8 @@ root.addEventListener("change", (event) => {
     remember("speed", String(speed));
     player.playbackRate = speed;
     player.preservesPitch = true;
+    recordingPlayer.playbackRate = speed;
+    recordingPlayer.preservesPitch = true;
     root.querySelectorAll(".voice-bubble small").forEach((label) => { label.textContent = `${speed}×`; });
   } else if (event.target.id === "topic-level") {
     topicLevel = event.target.value;

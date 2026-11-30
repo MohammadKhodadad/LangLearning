@@ -325,6 +325,8 @@ progress::-moz-progress-bar { background: var(--green); }
 .transcript { margin: 6px 0 0; color: #425c3b; line-height: 1.9; white-space: pre-wrap; }
 .user-message { margin-left: 55px; border-radius: 11px 2px 11px 11px; background: #f0f1e9; border: 1px solid #e7e9de; padding: 16px 19px; }
 .user-message > p { margin: 0 0 4px; white-space: pre-wrap; }
+.recording-audio { margin: 10px 0 6px; }
+.user-message .recording-note { font-size: 11px; color: var(--muted); margin-bottom: 12px; }
 .feedback { margin-top: 13px; border-top: 1px solid #dde3d2; padding-top: 14px; font-size: 11px; color: #7c8b6f; }
 .feedback-heading { display: flex; gap: 6px; align-items: center; font-size: 11px; color: #688454; font-weight: 550; }
 .feedback-heading .icon { width: 14px; height: 14px; }
